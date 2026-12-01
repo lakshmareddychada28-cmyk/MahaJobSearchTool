@@ -126,15 +126,6 @@
   "desc": ""
  },
  {
-  "company": "Nutanix",
-  "title": "SDET - Python Automation [ 1 - 2 years ]",
-  "location": null,
-  "url": "https://jobs.jobvite.com/nutanix/job/o2zCAfwx",
-  "id": "Nutanix|https://jobs.jobvite.com/nutanix/job/o2zCAfwx",
-  "posted": null,
-  "desc": ""
- },
- {
   "company": "Omnissa",
   "title": "QE Professional - Automation Python",
   "location": "Bengaluru, India",
@@ -176,7 +167,7 @@
   "location": "Hyderabad, India",
   "url": "https://wf.wd1.myworkdayjobs.com/wellsfargojobs/job/Hyderabad-India/Quality-Assurance-Analyst-2_R-589038",
   "id": "Wells Fargo|/job/Hyderabad-India/Quality-Assurance-Analyst-2_R-589038",
-  "posted": "Posted 4 Days Ago",
+  "posted": "Posted 5 Days Ago",
   "desc": ""
  },
  {
@@ -185,16 +176,7 @@
   "location": "Hyderabad, India",
   "url": "https://wf.wd1.myworkdayjobs.com/wellsfargojobs/job/Hyderabad-India/Quality-Assurance-Analyst-2_R-589036",
   "id": "Wells Fargo|/job/Hyderabad-India/Quality-Assurance-Analyst-2_R-589036",
-  "posted": "Posted 4 Days Ago",
-  "desc": ""
- },
- {
-  "company": "Fidelity International",
-  "title": "Test Specialist",
-  "location": null,
-  "url": "https://fil.wd3.myworkdayjobs.com/001/job/Gurgaon-Office/Test-Specialist_J71657-1",
-  "id": "Fidelity International|/job/Gurgaon-Office/Test-Specialist_J71657-1",
-  "posted": null,
+  "posted": "Posted 5 Days Ago",
   "desc": ""
  },
  {
@@ -203,7 +185,7 @@
   "location": "Hyderabad, India",
   "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Quality-Assurance-Engineer--Specialist_182566",
   "id": "Vanguard|/job/Hyderabad-India/Quality-Assurance-Engineer--Specialist_182566",
-  "posted": "Posted 2 Days Ago",
+  "posted": "Posted 3 Days Ago",
   "desc": ""
  },
  {
@@ -227,20 +209,20 @@
  {
   "company": "Nationwide",
   "title": "Specialist, Quality Engineer - India",
-  "location": "Telangana - Hyderabad, Building No. 14, Mindspace Madhapur, HITEC City, India",
+  "location": null,
   "url": "https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career_India/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Specialist--Quality-Engineer---India_101486",
   "id": "Nationwide|/job/Telangana---Hyderabad-Building-No-14-Mindspace-Madhapur-HITEC-City/Specialist--Quality-Engineer---India_101486",
-  "posted": "2026-11-30",
-  "desc": "If you\u2019re passionate about being part of a dynamic organization that enables a Fortune 100 company with nearly $70 billion in annual sales to drive innovation and adopt new technologies that deliver business results, then Nationwide\u2019s Technology team could be the place for you! At Nationwide\u00ae, \u201con your side\u201d goes beyond just words. Our customers are at the center of everything we do and we\u2019re looking for associates who are passionate about delivering extraordinary care. - Required Experience 6\u20138 years of experience in Quality Engineering, Software Testing, or related roles. 3+ years of hands-on experience with Playwright for end-to-end and Web Application UI test automation. Strong experience designing and implementing test automation frameworks and strategies. Strong data validation and testing experience across enterprise data platforms and pipelines. Strong SQL skills and hands-on database testing experience. Experience testing data platforms including Databricks. Working knowledge of Python scripting for test automation and data validation tasks. Experience working in Agile/Scrum environments. Experience handling production defects and driving issues through to resolution. Technical Skills Test Automation \u2013 Playwright (Primary) Proficiency in Playwright for end-to-end, UI, and API test automation. Experience designing, building, and maintaining scalable test automation frameworks. Ability to develop and manage regression suites, smoke tests, and release validation pipelines. Experience integrating Playwright automation into CI/CD pipelines (GitHub Actions, Jenkins, Azure DevOps, or equivalent). Strong understanding of test automation best practices including page object models, fixture management, and parallel test execution. Experience with cross-browser and cross-environment test execution strategies. Data Validation & Testing Practices (Primary) Deep experience validating data completeness, accuracy, consistency, integrity, and transformation logic across systems. Ability to test scenarios involving customer, product, tax qualification, ownership, premium, allocation, and transfer data (Nationwide domain knowledge preferred). Experience testing ETL/ELT pipelines including data ingestion, transformation workflows, APIs, event streams, and downstream database updates. Proven ability to translate business requirements and acceptance criteria into data conditions and test cases. - Job Description Summary If you\u2019re enthusiastic about delivering secure technology solutions to support a company providing extraordinary care to its customers, then Nationwide Technology is the place for you. Nationwide's industry-leading technology workforce embraces an agile work environment and a collaborative culture to deliver outstanding solutions and results. If that sounds like something you aspire to, we want to hear from you! As a Quality Engineer you will plan and conduct a wide range of software quality tests and analyses to ensure all application products and services meet organizational standards aligned to their quality management approach, as well as, end-user requirements. All Quality Engineers perform quality planning, quality design and execution. You will focus on a blend of skills enabling efficient execution of risk-based testing, test automation, performance testing, test data management, test environment management, continuous integration and continuous deployment all improving speed to delivery for our business partners. Job Description Key Responsibilities: Carries out procedures to ensure all information systems products and services meet organization standards and end-user requirements. Analyses and reviews moderate requirements, user stories and technical work products to create the automation needed. Applies secure software and systems engineering practices throughout the delivery lifecycle to ensure our data and technology solutions are protected from threats and vulnerabilities. Plans for the proper mix of manual, automated, and exploratory testing methods. Uses the appropriate quality engineering tools to define test data management, test automation, security/vulnerability, performance, and regression testing needs. Validates test results, records and researches defects. Coordinates test runs and test environment calendars for all impacted applications. Traces requirements to tests and test results. Prioritizes, defines, and manages defect reporting and resolution. Manages defects including identifying, tracking, and providing critical thinking for resolution. Identifies means to be more effective and efficient in testing, without compromising quality. Plans for continuous integration to enable a continuous deployment pipeline. Executes moderate release testing and has a plan for back-out testing. Validates that release components are installed in the appropriate testing environment. Aligns with the Nationwide automated testing reference architecture. Complies with release management process governance and timelines throughout the release. Additional responsibilities may include collaboration across teams and adherence to company standards. May perform other responsibilities as assigned. Qualifications & Experience: Education: Undergraduate studies in computer science, management information systems, or a related field is preferred. License/Certification/Designation: Technology certifications including TOSCA Automated Specialist 1 (AS1), TOSCA Automated Specialist 2 (AS2), or other related designations are preferred. Experience: Four or more years of related experience with software delivery or educational experience within a technology domain. Demonstrated experience in testing for agile teams including planning, test plan creation, maintenance and execution. Understanding of test automation and optimization throughout a stack and the tools to support. Technical Skills: Agile Methodology Analytical Thinking Business Processes Business Requirements Computer Science Detail-Ori"
+  "posted": null,
+  "desc": ""
  },
  {
   "company": "OpenText",
   "title": "Quality Assurance Developer",
-  "location": "Hyderabad, Telangana, IND, 500032",
-  "url": "https://careers.opentext.com/job/54345",
-  "id": "OpenText|54345",
-  "posted": "2026-11-27T05:30:26.000+0000",
-  "desc": "Join our team as a Quality Assurance Developer, ensuring the delivery of high-quality enterprise software products through comprehensive manual and automated testing. Drive end-to-end quality assurance activities and collaborate with cross-functional teams. Ideal for candidates with experience in software testing and automation frameworks."
+  "location": "Bangalore, Karnataka, IND, 560017",
+  "url": "https://careers.opentext.com/job/53863",
+  "id": "OpenText|53863",
+  "posted": "2026-11-30T05:47:47.000+0000",
+  "desc": ""
  },
  {
   "company": "Arista Networks",
@@ -266,7 +248,7 @@
   "location": "Hyderabad, Telangana, India",
   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Hyderabad-Telangana-India/Quality-Assurance-Engineer--ITOM-_1216976-2",
   "id": "Hewlett Packard Enterprise (incl. Juniper)|/job/Hyderabad-Telangana-India/Quality-Assurance-Engineer--ITOM-_1216976-2",
-  "posted": "Posted 18 Days Ago",
+  "posted": "Posted 19 Days Ago",
   "desc": ""
  },
  {
@@ -275,7 +257,7 @@
   "location": "Kondapur, Telangana, India",
   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Kondapur-Telangana-India/Software-Quality-Assurance-Engineer--ITOM-_1216951-1",
   "id": "Hewlett Packard Enterprise (incl. Juniper)|/job/Kondapur-Telangana-India/Software-Quality-Assurance-Engineer--ITOM-_1216951-1",
-  "posted": "Posted Yesterday",
+  "posted": "Posted 2 Days Ago",
   "desc": ""
  },
  {
@@ -302,16 +284,7 @@
   "location": "Bengaluru, Karn\u0101taka, India",
   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Full-Stack-Developer---Digital-Experience---Automation--DEA-_1216505-2",
   "id": "Hewlett Packard Enterprise (incl. Juniper)|/job/Bengaluru-Karntaka-India/Full-Stack-Developer---Digital-Experience---Automation--DEA-_1216505-2",
-  "posted": "Posted 2 Days Ago",
-  "desc": ""
- },
- {
-  "company": "Hewlett Packard Enterprise (incl. Juniper)",
-  "title": "Software QA Engineer - Intermediate",
-  "location": "Bengaluru, Karn\u0101taka, India",
-  "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Software-QA-Engineer---Intermediate_1216391-2",
-  "id": "Hewlett Packard Enterprise (incl. Juniper)|/job/Bengaluru-Karntaka-India/Software-QA-Engineer---Intermediate_1216391-2",
-  "posted": "Posted 23 Days Ago",
+  "posted": "Posted 3 Days Ago",
   "desc": ""
  },
  {
@@ -320,7 +293,7 @@
   "location": "Bengaluru, Karn\u0101taka, India",
   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/QA-Automation-Engineer_1218594-2",
   "id": "Hewlett Packard Enterprise (incl. Juniper)|/job/Bengaluru-Karntaka-India/QA-Automation-Engineer_1218594-2",
-  "posted": "Posted 3 Days Ago",
+  "posted": "Posted 4 Days Ago",
   "desc": ""
  },
  {
@@ -329,7 +302,7 @@
   "location": "Bengaluru, Karn\u0101taka, India",
   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/QA-Engineer-Product-and-Network-Validation_1218466-3",
   "id": "Hewlett Packard Enterprise (incl. Juniper)|/job/Bengaluru-Karntaka-India/QA-Engineer-Product-and-Network-Validation_1218466-3",
-  "posted": "Posted 3 Days Ago",
+  "posted": "Posted 4 Days Ago",
   "desc": ""
  },
  {
@@ -365,7 +338,7 @@
   "location": "Bengaluru, Karn\u0101taka, India",
   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Solution-test-engineer_1218484-3",
   "id": "Hewlett Packard Enterprise (incl. Juniper)|/job/Bengaluru-Karntaka-India/Solution-test-engineer_1218484-3",
-  "posted": "Posted 3 Days Ago",
+  "posted": "Posted 4 Days Ago",
   "desc": ""
  },
  {
@@ -401,7 +374,7 @@
   "location": "Bengaluru, Karn\u0101taka, India",
   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/System-Test-Automation-Engineer_1214847",
   "id": "Hewlett Packard Enterprise (incl. Juniper)|/job/Bengaluru-Karntaka-India/System-Test-Automation-Engineer_1214847",
-  "posted": "Posted 25 Days Ago",
+  "posted": "Posted 26 Days Ago",
   "desc": ""
  },
  {
@@ -437,7 +410,7 @@
   "location": "Bengaluru, Karn\u0101taka, India",
   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Systems-Test-Engineer--HPC---AI-Systems_1214372-2",
   "id": "Hewlett Packard Enterprise (incl. Juniper)|/job/Bengaluru-Karntaka-India/Systems-Test-Engineer--HPC---AI-Systems_1214372-2",
-  "posted": "Posted 25 Days Ago",
+  "posted": "Posted 26 Days Ago",
   "desc": ""
  },
  {
@@ -446,7 +419,7 @@
   "location": "Bengaluru, Karn\u0101taka, India",
   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Network-Switch-Platform-Test-Engineer--PoE---Automation-_1217332-2",
   "id": "Hewlett Packard Enterprise (incl. Juniper)|/job/Bengaluru-Karntaka-India/Network-Switch-Platform-Test-Engineer--PoE---Automation-_1217332-2",
-  "posted": "Posted 18 Days Ago",
+  "posted": "Posted 19 Days Ago",
   "desc": ""
  },
  {
@@ -477,24 +450,6 @@
   "desc": ""
  },
  {
-  "company": "Hitachi Vantara",
-  "title": "R&D Test Automation Engineer - India Development Centre",
-  "location": "Bengaluru, Karnataka, India",
-  "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Bengaluru-Karnataka-India/R-D-Test-Automation-Engineer---India-Development-Centre_R0152195",
-  "id": "Hitachi Vantara|/job/Bengaluru-Karnataka-India/R-D-Test-Automation-Engineer---India-Development-Centre_R0152195",
-  "posted": "Posted 10 Days Ago",
-  "desc": ""
- },
- {
-  "company": "Hitachi Vantara",
-  "title": "System Test Engineering Experienced Professional",
-  "location": "Remote - Karnataka, India",
-  "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Remote---Karnataka-India/System-Test-Engineering-Experienced-Professional_R0126718",
-  "id": "Hitachi Vantara|/job/Remote---Karnataka-India/System-Test-Engineering-Experienced-Professional_R0126718",
-  "posted": "Posted 30+ Days Ago",
-  "desc": ""
- },
- {
   "company": "GE HealthCare",
   "title": "Test Automation Engineer",
   "location": "IND19-01-Bengaluru-EPIP 122 (Phase II)",
@@ -509,7 +464,7 @@
   "location": "IND19-01-Bengaluru-EPIP 122 (Phase II)",
   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/IND19-01-Bengaluru-EPIP-122-Phase-II/Software-Design-and-Test-Engineer_R4048802-1",
   "id": "GE HealthCare|/job/IND19-01-Bengaluru-EPIP-122-Phase-II/Software-Design-and-Test-Engineer_R4048802-1",
-  "posted": "Posted 9 Days Ago",
+  "posted": "Posted 10 Days Ago",
   "desc": ""
  },
  {
@@ -518,7 +473,7 @@
   "location": "IND19-01-Bengaluru-EPIP 122 (Phase II)",
   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/IND19-01-Bengaluru-EPIP-122-Phase-II/Test-Automation-Engineer_R4047051",
   "id": "GE HealthCare|/job/IND19-01-Bengaluru-EPIP-122-Phase-II/Test-Automation-Engineer_R4047051",
-  "posted": "Posted 18 Days Ago",
+  "posted": "Posted 19 Days Ago",
   "desc": ""
  },
  {
@@ -541,15 +496,6 @@
  },
  {
   "company": "Franklin Templeton",
-  "title": "Software Development Engineer in Test",
-  "location": "Hyderabad, Telang\u0101na, India",
-  "url": "https://franklintempleton.wd5.myworkdayjobs.com/Primary-External-1/job/Hyderabad-Telangana-India/Software-Development-Engineer-in-Test_869262-1/apply",
-  "id": "Franklin Templeton|869262",
-  "posted": "2026-09-01T00:00:00.000+0000",
-  "desc": "Join our team as a Software Development Engineer in Test, where you will develop and execute functional and automation tests, support web, mobile, data, and API testing initiatives, and build automation frameworks. Ideal candidates bring strong automation testing experience and a background in software testing within financial services or investment banking."
- },
- {
-  "company": "Franklin Templeton",
   "title": "Associate Software Development Engineer in Test (SDET)",
   "location": "Hyderabad, Telang\u0101na, India",
   "url": "https://franklintempleton.wd5.myworkdayjobs.com/Primary-External-1/job/Hyderabad-Telangana-India/Associate-Software-Development-Engineer-in-Test--SDET-_869244/apply",
@@ -558,12 +504,21 @@
   "desc": "Seeking an Associate Software Development Engineer in Test (SDET) to develop and execute functional and automation tests, supporting web, mobile, data, and API testing initiatives. Ideal for candidates with strong automation testing experience and a background in software testing."
  },
  {
+  "company": "Franklin Templeton",
+  "title": "Software Development Engineer in Test",
+  "location": "Hyderabad, Telang\u0101na, India",
+  "url": "https://franklintempleton.wd5.myworkdayjobs.com/Primary-External-1/job/Hyderabad-Telangana-India/Software-Development-Engineer-in-Test_869262-1/apply",
+  "id": "Franklin Templeton|869262",
+  "posted": "2026-09-01T00:00:00.000+0000",
+  "desc": "Join our team as a Software Development Engineer in Test, where you will develop and execute functional and automation tests, support web, mobile, data, and API testing initiatives, and build automation frameworks. Ideal candidates bring strong automation testing experience and a background in software testing within financial services or investment banking."
+ },
+ {
   "company": "Nasdaq",
   "title": "QA Test Engineer (Pre -Trade Risk)",
   "location": "India - Bangalore - Karnataka",
   "url": "https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site/job/India---Bangalore---Karnataka/QA-Test-Engineer--Pre--Trade-Risk-_R0026904-1",
   "id": "Nasdaq|/job/India---Bangalore---Karnataka/QA-Test-Engineer--Pre--Trade-Risk-_R0026904-1",
-  "posted": "Posted 10 Days Ago",
+  "posted": "Posted 11 Days Ago",
   "desc": ""
  },
  {
@@ -581,7 +536,7 @@
   "location": "Hyderabad - DTI Waverock SEZ",
   "url": "https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Hyderabad---DTI-Waverock-SEZ/Associate--Quality-Assurance--Regional-Product-Delivery_WD91019",
   "id": "DBS Tech India|/job/Hyderabad---DTI-Waverock-SEZ/Associate--Quality-Assurance--Regional-Product-Delivery_WD91019",
-  "posted": "Posted 3 Days Ago",
+  "posted": "Posted 4 Days Ago",
   "desc": ""
  },
  {
@@ -590,7 +545,7 @@
   "location": "Hyderabad - DTI Waverock SEZ",
   "url": "https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Hyderabad---DTI-Waverock-SEZ/Associate--Quality-Assurance--Regional-Product-Development_WD90570",
   "id": "DBS Tech India|/job/Hyderabad---DTI-Waverock-SEZ/Associate--Quality-Assurance--Regional-Product-Development_WD90570",
-  "posted": "Posted 9 Days Ago",
+  "posted": "Posted 10 Days Ago",
   "desc": ""
  },
  {
@@ -599,7 +554,7 @@
   "location": "Hyderabad - DTI Skyview SEZ",
   "url": "https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Hyderabad---DTI-Skyview-SEZ/Associate--Quality-Assurance-Engineer--Institutional-Banking-Group-Technology_WD90804",
   "id": "DBS Tech India|/job/Hyderabad---DTI-Skyview-SEZ/Associate--Quality-Assurance-Engineer--Institutional-Banking-Group-Technology_WD90804",
-  "posted": "Posted 9 Days Ago",
+  "posted": "Posted 10 Days Ago",
   "desc": ""
  },
  {
@@ -608,7 +563,7 @@
   "location": "Hyderabad - DTI Waverock SEZ",
   "url": "https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Hyderabad---DTI-Waverock-SEZ/Associate--Quality-Assurance-Engineer--Regional-Wealth-Delivery_WD89561",
   "id": "DBS Tech India|/job/Hyderabad---DTI-Waverock-SEZ/Associate--Quality-Assurance-Engineer--Regional-Wealth-Delivery_WD89561",
-  "posted": "Posted 9 Days Ago",
+  "posted": "Posted 10 Days Ago",
   "desc": ""
  },
  {
@@ -617,7 +572,7 @@
   "location": "Hyderabad - DTI Waverock SEZ",
   "url": "https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Hyderabad---DTI-Waverock-SEZ/Associate--Quality-Assurance--Regional-Product-Development_WD88683-1",
   "id": "DBS Tech India|/job/Hyderabad---DTI-Waverock-SEZ/Associate--Quality-Assurance--Regional-Product-Development_WD88683-1",
-  "posted": "Posted 9 Days Ago",
+  "posted": "Posted 10 Days Ago",
   "desc": ""
  },
  {
@@ -635,7 +590,7 @@
   "location": "Hyderabad - DTI Waverock SEZ",
   "url": "https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Hyderabad---DTI-Waverock-SEZ/Analyst--Avaloq-Tester--Consumer-Banking-Group-Technology_WD90851",
   "id": "DBS Tech India|/job/Hyderabad---DTI-Waverock-SEZ/Analyst--Avaloq-Tester--Consumer-Banking-Group-Technology_WD90851",
-  "posted": "Posted Yesterday",
+  "posted": "Posted 2 Days Ago",
   "desc": ""
  }
 ]
