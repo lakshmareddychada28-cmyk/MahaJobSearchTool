@@ -1,29 +1,20 @@
 [
  {
-  "company": "SAP Labs India",
-  "title": "SAP NS2 Business Data Cloud (BDC) \u2013 HANA Cloud Quality Engineer",
+  "company": "Hitachi Vantara",
+  "title": "SDET-Python",
   "location": null,
-  "url": "https://jobs.sap.com/en/jobs/744000164897393/sap-ns2-business-data-cloud-bdc-hana-cloud-quality-engineer/",
-  "id": "SAP Labs India|https://jobs.sap.com/en/jobs/744000164897393/sap-ns2-business-data-cloud-bdc-hana-cloud-quality-engineer/",
+  "url": "https://careers.hitachi.com/sdet-python/job/IRC308412",
+  "id": "Hitachi Vantara|https://careers.hitachi.com/sdet-python/job/IRC308412",
   "posted": null,
   "desc": ""
  },
  {
   "company": "Hitachi Vantara",
-  "title": "Specialist Android Test Engineer for Insulet Mobile",
+  "title": "QA Test Engineer Automation Playwright",
   "location": null,
-  "url": "https://careers.hitachi.com/specialist-android-test-engineer-for-insulet-mobile/job/IRC309646",
-  "id": "Hitachi Vantara|https://careers.hitachi.com/specialist-android-test-engineer-for-insulet-mobile/job/IRC309646",
+  "url": "https://careers.hitachi.com/qa-test-engineer-automation-playwright/job/IRC308297",
+  "id": "Hitachi Vantara|https://careers.hitachi.com/qa-test-engineer-automation-playwright/job/IRC308297",
   "posted": null,
   "desc": ""
- },
- {
-  "company": "PwC (Acceleration Centers India)",
-  "title": "R&R_ Quality Analyst \u2013 Associate \u2013 Bangalore",
-  "location": "Bangalore, India",
-  "url": "https://pwc.wd3.myworkdayjobs.com/CRM_Experienced_Careers_Site/job/Bangalore-SDC---Table-Space-Towers---Bangalore/R-R--Quality-Analyst---Associate---Bangalore_777031WD/apply",
-  "id": "PwC (Acceleration Centers India)|777031WD",
-  "posted": "2026-12-02T00:00:00.000+0000",
-  "desc": "We are looking for a Quality Analyst to support anti-money laundering and sanctions compliance within our Advisory practice. You will evaluate transaction monitoring records and regulatory reporting, using data analysis to identify process improvements. Ideal for candidates with at least three years' experience and a Bachelor's degree, strong communication skills, and a keen interest in financial crime controls."
  }
 ]
