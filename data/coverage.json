@@ -47,17 +47,12 @@
   },
   "PhonePe": {
    "feed": "browser-json",
-   "open": 716,
-   "source": "careers page"
-  },
-  "Pine Labs": {
-   "feed": "browser-json",
-   "open": 7,
+   "open": 715,
    "source": "careers page"
   },
   "Razorpay": {
    "feed": "greenhouse",
-   "open": 21,
+   "open": 16,
    "source": "ats slug"
   },
   "slice": {
@@ -70,14 +65,9 @@
    "open": 100,
    "source": "careers page"
   },
-  "upGrad": {
-   "feed": "browser-json",
-   "open": 3,
-   "source": "careers page"
-  },
   "Whatfix": {
    "feed": "browser-json",
-   "open": 17,
+   "open": 16,
    "source": "careers page"
   },
   "Zenoti": {
@@ -112,7 +102,7 @@
   },
   "Databricks": {
    "feed": "greenhouse",
-   "open": 857,
+   "open": 856,
    "source": "ats slug"
   },
   "Eightfold AI": {
@@ -172,22 +162,22 @@
   },
   "New Relic": {
    "feed": "greenhouse",
-   "open": 40,
+   "open": 39,
    "source": "ats slug"
   },
   "Nutanix": {
    "feed": "browser-links",
-   "open": 49,
+   "open": 48,
    "source": "careers page"
   },
   "Okta": {
    "feed": "greenhouse",
-   "open": 367,
+   "open": 368,
    "source": "ats slug"
   },
   "Palo Alto Networks": {
    "feed": "browser-links",
-   "open": 6,
+   "open": 8,
    "source": "careers page"
   },
   "Poppulo": {
@@ -207,7 +197,7 @@
   },
   "Rubrik": {
    "feed": "greenhouse",
-   "open": 229,
+   "open": 228,
    "source": "ats slug"
   },
   "SAP Labs India": {
@@ -222,7 +212,7 @@
   },
   "Sumo Logic": {
    "feed": "greenhouse",
-   "open": 28,
+   "open": 29,
    "source": "ats slug"
   },
   "Synopsys": {
@@ -242,7 +232,7 @@
   },
   "ThoughtSpot": {
    "feed": "browser-json",
-   "open": 47,
+   "open": 46,
    "source": "careers page"
   },
   "Twilio": {
@@ -262,7 +252,7 @@
   },
   "Zscaler": {
    "feed": "greenhouse",
-   "open": 382,
+   "open": 380,
    "source": "ats slug"
   },
   "Acceldata": {
@@ -370,6 +360,11 @@
    "open": 13,
    "source": "careers page"
   },
+  "Arthur J. Gallagher": {
+   "feed": "browser-json",
+   "open": 9,
+   "source": "careers page"
+  },
   "Gainsight": {
    "feed": "ashby",
    "open": 17,
@@ -377,7 +372,7 @@
   },
   "Coupa": {
    "feed": "lever",
-   "open": 39,
+   "open": 41,
    "source": "ats slug"
   },
   "Model N": {
@@ -422,7 +417,7 @@
   },
   "Pure Storage": {
    "feed": "greenhouse",
-   "open": 428,
+   "open": 430,
    "source": "ats slug"
   },
   "Extreme Networks": {
@@ -457,7 +452,7 @@
   },
   "UiPath": {
    "feed": "ashby",
-   "open": 109,
+   "open": 108,
    "source": "careers page"
   },
   "Automation Anywhere": {
@@ -497,7 +492,7 @@
   },
   "Fivetran": {
    "feed": "greenhouse",
-   "open": 186,
+   "open": 187,
    "source": "careers page"
   },
   "Dynatrace": {
@@ -575,14 +570,9 @@
    "open": 50,
    "source": "careers page"
   },
-  "Optum (UnitedHealth Group)": {
-   "feed": "browser-links",
-   "open": 3,
-   "source": "careers page"
-  },
   "Elevance Health (Carelon)": {
-   "feed": "browser-links",
-   "open": 4,
+   "feed": "browser-json",
+   "open": 9,
    "source": "careers page"
   },
   "CVS Health / Aetna": {
@@ -593,11 +583,6 @@
   "Franklin Templeton": {
    "feed": "phenom",
    "open": 50,
-   "source": "careers page"
-  },
-  "Nasdaq": {
-   "feed": "greenhouse",
-   "open": 26,
    "source": "careers page"
   },
   "Moody's": {
@@ -696,12 +681,14 @@
   "Ninjacart",
   "Nykaa",
   "Ola / Krutrim",
+  "Pine Labs",
   "Rapido",
   "ShareChat (Mohalla Tech)",
   "Spinny",
   "Udaan",
   "Unacademy",
   "Uniphore",
+  "upGrad",
   "Upstox",
   "Zepto",
   "Zerodha",
@@ -776,7 +763,6 @@
   "MassMutual",
   "Principal Global Services",
   "Marsh McLennan",
-  "Arthur J. Gallagher",
   "Sun Life",
   "Nationwide",
   "Guidewire",
@@ -828,7 +814,9 @@
   "Uni Cards",
   "Scapia",
   "Rupeek",
+  "Optum (UnitedHealth Group)",
   "Intercontinental Exchange (ICE)",
+  "Nasdaq",
   "London Stock Exchange Group (LSEG)",
   "S&P Global",
   "FactSet",
@@ -888,12 +876,14 @@
   "Ninjacart": "discovery failed (HTTPError); browser found no job list",
   "Nykaa": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Ola / Krutrim": "no address; browser failed (Error)",
+  "Pine Labs": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Rapido": "page read but no open job system recognised (probably script-only); browser found no job list",
   "ShareChat (Mohalla Tech)": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Spinny": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
   "Udaan": "page not readable (URLError); browser failed (TimeoutError)",
   "Unacademy": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
   "Uniphore": "page not readable (HTTPError); browser found no job list",
+  "upGrad": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Upstox": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Zepto": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Zerodha": "page read but no open job system recognised (probably script-only); browser found no job list",
@@ -968,7 +958,6 @@
   "MassMutual": "no address; browser failed (Error)",
   "Principal Global Services": "page not readable (HTTPError); browser found no job list",
   "Marsh McLennan": "page not readable (HTTPError); browser found no job list",
-  "Arthur J. Gallagher": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Sun Life": "page not readable (HTTPError); browser found no job list",
   "Nationwide": "discovery failed (HTTPError); browser failed (TimeoutError)",
   "Guidewire": "page not readable (HTTPError); browser found no job list",
@@ -1020,7 +1009,9 @@
   "Uni Cards": "no address; browser failed (Error)",
   "Scapia": "no address; browser failed (Error)",
   "Rupeek": "no address; browser failed (Error)",
+  "Optum (UnitedHealth Group)": "discovery failed (HTTPError); browser found no job list",
   "Intercontinental Exchange (ICE)": "no address; browser failed (Error)",
+  "Nasdaq": "discovery failed (HTTPError); browser failed (Error)",
   "London Stock Exchange Group (LSEG)": "workday failed (HTTPError); discovery failed (HTTPError)",
   "S&P Global": "no address; browser failed (Error)",
   "FactSet": "no address; browser failed (Error)",
@@ -1041,7 +1032,7 @@
   "Western Union": "page not readable (HTTPError); browser failed (TimeoutError)",
   "Intel": "workday failed (HTTPError); careers page failed (HTTPError)",
   "Indeed": "page not readable (HTTPError); browser failed (TimeoutError)",
-  "Ericsson": "page not readable (HTTPError); browser failed (TimeoutError)",
+  "Ericsson": "page not readable (HTTPError); browser found no job list",
   "Nokia": "page not readable (HTTPError); browser found no job list",
   "LG Soft India": "no address; browser failed (Error)",
   "Tally Solutions": "page read but no open job system recognised (probably script-only); browser found no job list",
@@ -1053,14 +1044,14 @@
   "Deloitte (USI)": "robots disallow",
   "EY (GDS India)": "page read but no open job system recognised (probably script-only); browser found no job list"
  },
- "outside_target_new_dropped": 2,
- "run_utc": "2026-12-04T02:30:04.528859",
+ "outside_target_new_dropped": 0,
+ "run_utc": "2026-12-04T06:22:50.967192",
  "first_run_baseline": false,
  "totals": {
-  "companies_read": 134,
-  "open_jobs": 10319,
+  "companies_read": 131,
+  "open_jobs": 10288,
   "open_matching": 28,
-  "new": 2,
+  "new": 0,
   "new_with_description": 0,
   "backlog_this_run": 0
  }
