@@ -4,7 +4,8 @@ Companies: data/companies.csv (product companies hiring QA in Hyderabad, Bangalo
 Targets: QA / SDET / test automation roles, about 2-5 years, located in Hyderabad, Bangalore or remote India.
 Workday and SmartRecruiters list pages carry no description, so the description is read from each new posting's own page.
 Companies with no reachable feed are listed under 'unreadable' - never guessed.
-Output: data/new_jobs.json (only postings not in data/seen.json), data/coverage.json.
+Output: data/new_jobs.json (postings first seen in the last 48 hours, each with first_seen, so a report that misses a pull loses nothing;
+the reports skip ids already in their daily sheets), data/coverage.json.
 Robots: public JSON APIs only; HTML pages are skipped unless robots.txt allows."""
 import csv, json, os, re, sys, time, urllib.request, urllib.robotparser, datetime as dt
 from concurrent.futures import ThreadPoolExecutor
@@ -259,12 +260,19 @@ def main():
     for j in openm + backlog: j.pop("_detail", None)
     before = len(new); new = [j for j in new if india_target(j)]; openm = [j for j in openm if india_target(j)]; backlog = [j for j in backlog if india_target(j)]
     cov["outside_target_new_dropped"] = before - len(new)
-    cov["run_utc"] = dt.datetime.utcnow().isoformat(); cov["first_run_baseline"] = first
+    now = dt.datetime.utcnow(); cov["run_utc"] = now.isoformat(); cov["first_run_baseline"] = first
+    # Keep 48 hours of new postings, not only this pull's, so a late or missed report still sees them.
+    prev = json.load(open("data/new_jobs.json")) if os.path.exists("data/new_jobs.json") else []
+    for j in new: j["first_seen"] = cov["run_utc"]
+    ids = {j["id"] for j in new}; cutoff = (now - dt.timedelta(hours=48)).isoformat()
+    kept = [j for j in prev if j["id"] not in ids and (j.get("first_seen") or old.get("run_utc", "")) >= cutoff]
+    for j in kept: j.setdefault("first_seen", old.get("run_utc", cov["run_utc"]))
+    new_this_pull = len(new); new = new + kept
     cov["totals"] = {"companies_read": len(cov["read"]), "open_jobs": sum(v["open"] for v in cov["read"].values()), "open_matching": len(openm),
-                     "new": len(new), "new_with_description": sum(1 for j in new if j["desc"]), "backlog_this_run": len(backlog)}
+                     "new": len(new), "new_this_pull": new_this_pull, "new_with_description": sum(1 for j in new if j["desc"]), "backlog_this_run": len(backlog)}
     json.dump(openm, open("data/open_matching.json", "w"), indent=1)  # everything open now that matches titles (for a one-time backlog review)
     json.dump(sorted(seen), open("data/seen.json", "w"))
-    json.dump(new, open("data/new_jobs.json", "w"), indent=1)  # first run = baseline only
+    json.dump(new, open("data/new_jobs.json", "w"), indent=1)  # first run = baseline only; otherwise the last 48 hours
     if backlog: json.dump(backlog, open("data/backlog.json", "w"), indent=1)  # older postings seen for the first time (new companies / wider searches)
     json.dump(cov, open("data/coverage.json", "w"), indent=1)
     if BROWSER: browser_pull.stop()

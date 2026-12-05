@@ -1,8 +1,11 @@
 name: pull-jobs
 on:
-  schedule: [{cron: "0 0 * * 1-5"}, {cron: "0 5 * * 1-5"}]  # 5:30 AM and 10:30 AM IST = 90 min before the 7 AM and 12 PM IST reports; GitHub can lag
+  # Four pulls per weekday, each report has two chances. GitHub has started scheduled runs up to 2h17m late, and a run takes about 30 min.
+  # 7 AM IST report (01:11 UTC) reads the 00:53 or 3:53 AM IST pull; 12 PM IST report (06:07 UTC) reads the 5:53 or 8:53 AM IST pull.
+  schedule: [{cron: "23 19 * * 0-4"}, {cron: "23 22 * * 0-4"}, {cron: "23 0 * * 1-5"}, {cron: "23 3 * * 1-5"}]
   workflow_dispatch:
 permissions: {contents: write}
+concurrency: {group: pull-jobs, cancel-in-progress: false}  # runs queue instead of racing to push
 jobs:
   pull:
     timeout-minutes: 60
