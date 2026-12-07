@@ -1,6 +1,6 @@
 name: pull-jobs
 on:
-  # GitHub delays scheduled runs by up to 2h17m and sometimes skips them outright (Sun 7 Dec 19:23Z and 22:23Z never ran).
+  # GitHub delays scheduled runs by up to 2h17m and sometimes skips them outright (Sun 6 Dec 19:23Z and 22:23Z never ran).
   # So pull every hour overnight in India time: 11:53 PM to 10:53 AM IST, weekdays. Runs queue (concurrency) and each takes ~30 min.
   # The 7 AM IST report (01:11 UTC) and the 12 PM IST report (06:07 UTC) each have several pulls ahead of them.
   schedule: [{cron: "23 18-23 * * 0-4"}, {cron: "23 0-5 * * 1-5"}]
@@ -30,4 +30,5 @@ jobs:
         timeout-minutes: 40
       - run: |
           git config user.name jobbot; git config user.email jobbot@users.noreply.github.com
-          git add data; git commit -m "job feed update" || exit 0; git push
+          git add data; git commit -m "job feed update" || exit 0
+          for i in 1 2 3; do git pull --rebase -q origin main && git push && exit 0; sleep 10; done; exit 1
