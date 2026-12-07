@@ -55,6 +55,16 @@
  },
  {
   "company": "Amazon",
+  "title": "Quality Assurance Engineer, IES Prime Tech",
+  "location": "Bengaluru, Karnataka, IND",
+  "url": "https://www.amazon.jobs/en/jobs/10600973/quality-assurance-engineer-ies-prime-tech",
+  "id": "Amazon|10600973",
+  "posted": "November 10, 2026",
+  "desc": "India Prime on Amazon.in, Amazon's marketplace in India, is building a team to take Prime experience of customers to the next level by building capabilities that are relevant for Prime as well as non-Prime customers in India. Our team plays a pivotal role in this program, with the mission to build a comprehensive solution for the India Prime business. This is a rare opportunity to be part of a team that will be responsible for building a successful, sustainable and strategic business for Amazon Prime and to expand the coverage of recurring payments for Prime in India and take it to new emerging markets. The ideal candidate will be instrumental in shaping the product direction and will be actively involved in defining key product features that impact the business. You will work with Sr. and Principal Engineers at Amazon Prime to evolve the design and architecture of the products owned by this team. You will be responsible to set up and hold a high software quality bar besides providing technical direction to a highly technical team of Software Engineers. As part of this team you will work to ensure Amazon.in Prime experience is seamless and has the best shopping experience. It\u2019s a great opportunity to develop and enhance experiences for Mobile devices first. You will work on analyzing the latency across the various Amazon.in pages using MS3, RedShift, DynamoDB, Java, and Ruby on Rails. You will be part of a team that obsesses about the performance of our customer\u2019s experience and enjoy flexibility to pursue what makes sense. Come enjoy an exploratory and research oriented team of Cowboys working in a fast paced environment, who are always eager to take on big challenges. - 2+ years of quality assurance engineering experience - Experience in automation testing - Experience in manual testing - Experience in UI and API automation testing (Selenium/SOAPUI) - Experience in API & Mobile testing - Experience designing and planning test conditions, test scripts, and test data sets to ensure appropriate and adequate coverage and control Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you\u2019re applying in isn\u2019t listed, please contact your Recruiting Partner.",
+  "first_seen": "2026-12-07T02:17:57.495026"
+ },
+ {
+  "company": "Amazon",
   "title": "Quality Assurance Engineer II, Alexa Connectivity Devices",
   "location": "Bengaluru, Karnataka, IND",
   "url": "https://www.amazon.jobs/en/jobs/10604213/quality-assurance-engineer-ii-alexa-connectivity-devices",
@@ -144,15 +154,6 @@
   "desc": ""
  },
  {
-  "company": "Omnissa",
-  "title": "QE Professional - Automation Python",
-  "location": "Bengaluru, India",
-  "url": "https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Bengaluru-India/Quality-Engineering-Professional---Automation_R-102030",
-  "id": "Omnissa|/job/Bengaluru-India/Quality-Engineering-Professional---Automation_R-102030",
-  "posted": "Posted 30+ Days Ago",
-  "desc": ""
- },
- {
   "company": "Tekion",
   "title": "Software Development Test Engineer II",
   "location": "Bangalore HQ",
@@ -226,21 +227,21 @@
  },
  {
   "company": "Franklin Templeton",
-  "title": "Software Development Engineer in Test",
-  "location": "Hyderabad, Telang\u0101na, India",
-  "url": "https://franklintempleton.wd5.myworkdayjobs.com/Primary-External-1/job/Hyderabad-Telangana-India/Software-Development-Engineer-in-Test_869262-1/apply",
-  "id": "Franklin Templeton|869262",
-  "posted": "2026-09-01T00:00:00.000+0000",
-  "desc": "Join our team as a Software Development Engineer in Test, where you will develop and execute functional and automation tests, support web, mobile, data, and API testing initiatives, and build automation frameworks. Ideal candidates bring strong automation testing experience and a background in software testing within financial services or investment banking."
- },
- {
-  "company": "Franklin Templeton",
   "title": "Associate Software Development Engineer in Test (SDET)",
   "location": "Hyderabad, Telang\u0101na, India",
   "url": "https://franklintempleton.wd5.myworkdayjobs.com/Primary-External-1/job/Hyderabad-Telangana-India/Associate-Software-Development-Engineer-in-Test--SDET-_869244/apply",
   "id": "Franklin Templeton|869244",
   "posted": "2026-09-01T00:00:00.000+0000",
   "desc": "Seeking an Associate Software Development Engineer in Test (SDET) to develop and execute functional and automation tests, supporting web, mobile, data, and API testing initiatives. Ideal for candidates with strong automation testing experience and a background in software testing."
+ },
+ {
+  "company": "Franklin Templeton",
+  "title": "Software Development Engineer in Test",
+  "location": "Hyderabad, Telang\u0101na, India",
+  "url": "https://franklintempleton.wd5.myworkdayjobs.com/Primary-External-1/job/Hyderabad-Telangana-India/Software-Development-Engineer-in-Test_869262-1/apply",
+  "id": "Franklin Templeton|869262",
+  "posted": "2026-09-01T00:00:00.000+0000",
+  "desc": "Join our team as a Software Development Engineer in Test, where you will develop and execute functional and automation tests, support web, mobile, data, and API testing initiatives, and build automation frameworks. Ideal candidates bring strong automation testing experience and a background in software testing within financial services or investment banking."
  },
  {
   "company": "PwC (Acceleration Centers India)",
