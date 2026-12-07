@@ -1,8 +1,9 @@
 name: pull-jobs
 on:
-  # Four pulls per weekday, each report has two chances. GitHub has started scheduled runs up to 2h17m late, and a run takes about 30 min.
-  # 7 AM IST report (01:11 UTC) reads the 00:53 or 3:53 AM IST pull; 12 PM IST report (06:07 UTC) reads the 5:53 or 8:53 AM IST pull.
-  schedule: [{cron: "23 19 * * 0-4"}, {cron: "23 22 * * 0-4"}, {cron: "23 0 * * 1-5"}, {cron: "23 3 * * 1-5"}]
+  # GitHub delays scheduled runs by up to 2h17m and sometimes skips them outright (Sun 7 Dec 19:23Z and 22:23Z never ran).
+  # So pull every hour overnight in India time: 11:53 PM to 10:53 AM IST, weekdays. Runs queue (concurrency) and each takes ~30 min.
+  # The 7 AM IST report (01:11 UTC) and the 12 PM IST report (06:07 UTC) each have several pulls ahead of them.
+  schedule: [{cron: "23 18-23 * * 0-4"}, {cron: "23 0-5 * * 1-5"}]
   workflow_dispatch:
 permissions: {contents: write}
 concurrency: {group: pull-jobs, cancel-in-progress: false}  # runs queue instead of racing to push
