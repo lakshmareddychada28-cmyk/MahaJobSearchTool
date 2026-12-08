@@ -7,16 +7,31 @@ Companies with no reachable feed are listed under 'unreadable' - never guessed.
 Output: data/new_jobs.json (postings first seen in the last 48 hours, each with first_seen, so a report that misses a pull loses nothing;
 the reports skip ids already in their daily sheets), data/coverage.json.
 Robots: public JSON APIs only; HTML pages are skipped unless robots.txt allows."""
-import csv, json, os, re, sys, time, urllib.request, urllib.robotparser, datetime as dt
+import csv, json, os, re, sys, threading, time, urllib.error, urllib.request, urllib.robotparser, datetime as dt
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urlparse
 UA = "mahajobsearchtool/1.0 (personal job-feed reader)"
 TITLE = re.compile(r"\bqa\b|\bqe\b|quality (assurance|engineer|engineering|analyst)|\bsdet\b|\bsdet[- ]?\d|software (development )?engineer,? (in|-) test|test(ing)? (engineer|analyst|automation|specialist)|automation (test|qa)|qa automation|test (&|and) automation|tester\b|software test", re.I)
 SKIP = re.compile(r"senior|\bsr\b|staff|principal|lead|manager|director|head\b|architect|intern\b|vp\b|account executive|sales|technician|recruiter|marketing|hardware|silicon|asic|sram|std cell|analog|thermal|\bhil\b|physical design|design automation|kyc|\baml\b|compliance|claims|underwrit|fund accounting|investment services|\bsoc\b|validation engineer|mechanical|manufacturing|supplier|clinical|food|construction", re.I)
+# Workday answers 429 (too many requests) when the pull reads many of its companies at once from one GitHub machine.
+# So requests to Workday go one at a time, a few seconds apart, and a 429 waits as long as Workday asks before one more try.
+WD_LOCK, WD_GAP, WD_LAST = threading.Lock(), 2.0, [0.0]
+def fetch_raw(req, timeout=25):
+    if not urlparse(req.full_url).netloc.endswith("myworkdayjobs.com"):
+        with urllib.request.urlopen(req, timeout=timeout) as r: return r.read()
+    with WD_LOCK:
+        for tries in range(4):
+            time.sleep(max(0, WD_LAST[0] + WD_GAP - time.time()))
+            try:
+                with urllib.request.urlopen(req, timeout=timeout) as r: return r.read()
+            except urllib.error.HTTPError as e:
+                if e.code != 429 or tries == 3: raise
+                wait = e.headers.get("Retry-After", "")
+                time.sleep(min(int(wait) if wait.isdigit() else 30 * (tries + 1), 120))
+            finally: WD_LAST[0] = time.time()
 def get(url, data=None, headers=None):
     h = {"User-Agent": UA, "Accept": "application/json"}; h.update(headers or {})
-    req = urllib.request.Request(url, data=data, headers=h)
-    with urllib.request.urlopen(req, timeout=25) as r: return json.loads(r.read())
+    return json.loads(fetch_raw(urllib.request.Request(url, data=data, headers=h)))
 def err(e):
     """Short error text for coverage: type, HTTP status and the start of a JSON error body, so a block can be told from a changed feed."""
     t = type(e).__name__
@@ -102,7 +117,7 @@ def allowed(url):
 def page(url):
     if not allowed(url): raise PermissionError("robots")
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,*/*"})
-    with urllib.request.urlopen(req, timeout=25) as r: return r.read().decode("utf-8", "ignore")
+    return fetch_raw(req).decode("utf-8", "ignore")
 def post(url, body):
     if not allowed(url): raise PermissionError("robots")
     return get(url, json.dumps(body).encode(), {"Content-Type": "application/json"})
