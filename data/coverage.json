@@ -92,7 +92,7 @@
   },
   "Amazon": {
    "feed": "amazon",
-   "open": 41,
+   "open": 43,
    "source": "careers page"
   },
   "Apple": {
@@ -112,7 +112,7 @@
   },
   "Databricks": {
    "feed": "greenhouse",
-   "open": 826,
+   "open": 825,
    "source": "ats slug"
   },
   "Eightfold AI": {
@@ -142,7 +142,7 @@
   },
   "HackerRank": {
    "feed": "greenhouse",
-   "open": 30,
+   "open": 31,
    "source": "ats slug"
   },
   "InvoiceCloud": {
@@ -177,17 +177,17 @@
   },
   "Nutanix": {
    "feed": "browser-links",
-   "open": 53,
+   "open": 54,
    "source": "careers page"
   },
   "Okta": {
    "feed": "greenhouse",
-   "open": 347,
+   "open": 345,
    "source": "ats slug"
   },
   "Palo Alto Networks": {
    "feed": "browser-links",
-   "open": 6,
+   "open": 5,
    "source": "careers page"
   },
   "Poppulo": {
@@ -207,12 +207,12 @@
   },
   "Rubrik": {
    "feed": "greenhouse",
-   "open": 230,
+   "open": 231,
    "source": "ats slug"
   },
   "SAP Labs India": {
    "feed": "browser-links",
-   "open": 4,
+   "open": 3,
    "source": "careers page"
   },
   "SmartBear": {
@@ -247,7 +247,7 @@
   },
   "Twilio": {
    "feed": "greenhouse",
-   "open": 100,
+   "open": 99,
    "source": "ats slug"
   },
   "Visa": {
@@ -262,7 +262,7 @@
   },
   "Zscaler": {
    "feed": "greenhouse",
-   "open": 359,
+   "open": 360,
    "source": "ats slug"
   },
   "Acceldata": {
@@ -345,11 +345,6 @@
    "open": 31,
    "source": "ats slug"
   },
-  "NatWest Group": {
-   "feed": "browser-json",
-   "open": 25,
-   "source": "careers page"
-  },
   "Charles Schwab": {
    "feed": "browser-json",
    "open": 3,
@@ -427,7 +422,7 @@
   },
   "Elastic": {
    "feed": "greenhouse",
-   "open": 363,
+   "open": 362,
    "source": "careers page"
   },
   "Couchbase": {
@@ -437,7 +432,7 @@
   },
   "Pure Storage": {
    "feed": "greenhouse",
-   "open": 447,
+   "open": 446,
    "source": "ats slug"
   },
   "Extreme Networks": {
@@ -472,7 +467,7 @@
   },
   "UiPath": {
    "feed": "ashby",
-   "open": 115,
+   "open": 116,
    "source": "careers page"
   },
   "Automation Anywhere": {
@@ -502,12 +497,12 @@
   },
   "JFrog": {
    "feed": "greenhouse",
-   "open": 89,
+   "open": 85,
    "source": "careers page"
   },
   "GitLab": {
    "feed": "greenhouse",
-   "open": 230,
+   "open": 231,
    "source": "ats slug"
   },
   "Fivetran": {
@@ -612,7 +607,7 @@
   },
   "Arcesium": {
    "feed": "greenhouse",
-   "open": 43,
+   "open": 42,
    "source": "ats slug"
   },
   "BlackRock": {
@@ -769,6 +764,7 @@
   "Synchrony",
   "Lloyds Banking Group",
   "ANZ",
+  "NatWest Group",
   "Societe Generale",
   "Commonwealth Bank (CommBank India)",
   "Truist",
@@ -871,7 +867,7 @@
   "Acko": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Amagi": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Ather Energy": "page not readable (HTTPError); browser failed (TimeoutError)",
-  "BrowserStack": "workday failed (HTTPError 429); discovery failed (RuntimeError)",
+  "BrowserStack": "workday failed (HTTPError 429); discovery failed (HTTPError)",
   "Chargebee": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Darwinbox": "no address; browser failed (Error)",
   "Delhivery": "no address; browser failed (Error)",
@@ -901,36 +897,36 @@
   "Upstox": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Zepto": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Zerodha": "page read but no open job system recognised (probably script-only); browser found no job list",
-  "Adobe": "workday failed (RuntimeError: Workday rate limit reached earlier in this pull; not asked again); page not readable (HTTPError)",
+  "Adobe": "workday failed (HTTPError 429); page not readable (HTTPError)",
   "ADP": "page not readable (HTTPError); browser found no job list",
   "Aqua Security": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Atlassian": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
   "Autodesk": "page not readable (HTTPError); browser found no job list",
-  "Broadcom (VMware)": "workday failed (RuntimeError: Workday rate limit reached earlier in this pull; not asked again); page read but no open job system recognised (probably script-only)",
+  "Broadcom (VMware)": "workday failed (HTTPError 429); page read but no open job system recognised (probably script-only)",
   "Broadridge": "no address; browser failed (Error)",
   "Cadence": "no address; browser failed (Error)",
   "Cohesity": "page not readable (HTTPError); browser found no job list",
   "Confluent": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
   "Cornerstone OnDemand": "no address; browser failed (Error)",
   "Dell Technologies": "page read but no open job system recognised (probably script-only); browser found no job list",
-  "Expedia Group": "workday failed (RuntimeError: Workday rate limit reached earlier in this pull; not asked again); page not readable (UnicodeEncodeError)",
-  "F5": "workday failed (RuntimeError: Workday rate limit reached earlier in this pull; not asked again); discovery failed (RuntimeError)",
+  "Expedia Group": "workday failed (RuntimeError: Workday's 10 minutes for this pull were used up); page not readable (UnicodeEncodeError)",
+  "F5": "workday failed (HTTPError 429); discovery failed (HTTPError)",
   "Google": "robots disallow",
   "Infor": "page not readable (HTTPError); browser found no job list",
   "Intuit": "discovery failed (PermissionError); browser failed (TimeoutError)",
   "Microsoft": "page read but no open job system recognised (probably script-only); browser found no job list",
-  "Omnissa": "workday failed (RuntimeError: Workday rate limit reached earlier in this pull; not asked again); discovery failed (RuntimeError)",
+  "Omnissa": "workday failed (HTTPError 429); discovery failed (HTTPError)",
   "Oracle": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
   "PayPal": "no address; browser failed (Error)",
   "Pegasystems": "page not readable (HTTPError); browser found no job list",
   "Postman": "page not readable (HTTPError); browser found no job list",
   "Rakuten India": "page read but no open job system recognised (probably script-only); browser found no job list",
-  "Salesforce": "workday failed (RuntimeError: Workday rate limit reached earlier in this pull; not asked again); page read but no open job system recognised (probably script-only)",
-  "Samsung R&D Institute Bangalore": "discovery failed (RuntimeError); browser found no job list",
+  "Salesforce": "workday failed (RuntimeError: Workday's 10 minutes for this pull were used up); page read but no open job system recognised (probably script-only)",
+  "Samsung R&D Institute Bangalore": "discovery failed (HTTPError); browser found no job list",
   "ServiceNow": "smartrecruiters feed empty; page not readable (HTTPError)",
-  "Sprinklr": "workday failed (RuntimeError: Workday rate limit reached earlier in this pull; not asked again); careers page failed (RuntimeError: Workday rate limit reached earlier in this pull; not asked again)",
+  "Sprinklr": "workday failed (HTTPError 429); careers page failed (HTTPError 429)",
   "Teradata": "page not readable (HTTPError); browser found no job list",
-  "Tricentis": "workday failed (RuntimeError: Workday rate limit reached earlier in this pull; not asked again); discovery failed (RuntimeError)",
+  "Tricentis": "workday failed (HTTPError 429); discovery failed (HTTPError)",
   "Uber": "page not readable (HTTPError); browser found no job list",
   "Walmart Global Tech India": "page not readable (URLError); browser failed (Error)",
   "Wayfair": "page read but no open job system recognised (probably script-only); browser found no job list",
@@ -944,25 +940,26 @@
   "Zluri": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Goldman Sachs": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Morgan Stanley": "robots disallow",
-  "Wells Fargo": "workday failed (RuntimeError: Workday rate limit reached earlier in this pull; not asked again); careers page failed (RuntimeError: Workday rate limit reached earlier in this pull; not asked again)",
-  "Bank of America (BofA Continuum India)": "workday failed (RuntimeError: Workday rate limit reached earlier in this pull; not asked again); discovery failed (RuntimeError)",
+  "Wells Fargo": "workday failed (HTTPError 429); careers page failed (HTTPError 429)",
+  "Bank of America (BofA Continuum India)": "workday failed (HTTPError 429); discovery failed (HTTPError)",
   "HSBC": "page read but no open job system recognised (probably script-only); browser found no job list",
-  "Deutsche Bank": "workday failed (RuntimeError: Workday rate limit reached earlier in this pull; not asked again); careers page failed (RuntimeError: Workday rate limit reached earlier in this pull; not asked again)",
+  "Deutsche Bank": "workday failed (HTTPError 429); careers page failed (HTTPError 429)",
   "Standard Chartered": "page read but no open job system recognised (probably script-only); browser found no job list",
   "UBS": "page not readable (HTTPError); browser found no job list",
-  "State Street": "workday failed (RuntimeError: Workday rate limit reached earlier in this pull; not asked again); careers page failed (RuntimeError: Workday rate limit reached earlier in this pull; not asked again)",
-  "Northern Trust": "workday failed (RuntimeError: Workday rate limit reached earlier in this pull; not asked again); careers page failed (RuntimeError: Workday rate limit reached earlier in this pull; not asked again)",
-  "Fidelity Investments (FMR India)": "workday failed (RuntimeError: Workday rate limit reached earlier in this pull; not asked again); page not readable (HTTPError)",
-  "Fidelity International": "workday failed (RuntimeError: Workday rate limit reached earlier in this pull; not asked again); page read but no open job system recognised (probably script-only)",
-  "Vanguard": "workday failed (RuntimeError: Workday rate limit reached earlier in this pull; not asked again); careers page failed (RuntimeError: Workday rate limit reached earlier in this pull; not asked again)",
-  "Invesco": "workday failed (RuntimeError: Workday rate limit reached earlier in this pull; not asked again); careers page failed (RuntimeError: Workday rate limit reached earlier in this pull; not asked again)",
+  "State Street": "workday failed (HTTPError 429); careers page failed (HTTPError 429)",
+  "Northern Trust": "workday failed (HTTPError 429); careers page failed (HTTPError 429)",
+  "Fidelity Investments (FMR India)": "workday failed (HTTPError 429); page not readable (HTTPError)",
+  "Fidelity International": "workday failed (HTTPError 429); page read but no open job system recognised (probably script-only)",
+  "Vanguard": "workday failed (HTTPError 429); careers page failed (HTTPError 429)",
+  "Invesco": "workday failed (HTTPError 429); careers page failed (RuntimeError: Workday's 10 minutes for this pull were used up)",
   "American Express": "discovery failed (HTTPError); browser failed (TimeoutError)",
-  "Synchrony": "workday failed (RuntimeError: Workday rate limit reached earlier in this pull; not asked again); careers page failed (RuntimeError: Workday rate limit reached earlier in this pull; not asked again)",
+  "Synchrony": "workday failed (HTTPError 429); careers page failed (HTTPError 429)",
   "Lloyds Banking Group": "page not readable (URLError); browser failed (Error)",
   "ANZ": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
+  "NatWest Group": "page not readable (HTTPError); browser failed (TimeoutError)",
   "Societe Generale": "page not readable (HTTPError); browser found no job list",
-  "Commonwealth Bank (CommBank India)": "workday failed (RuntimeError: Workday rate limit reached earlier in this pull; not asked again); discovery failed (RuntimeError)",
-  "Truist": "workday failed (RuntimeError: Workday rate limit reached earlier in this pull; not asked again); careers page failed (RuntimeError: Workday rate limit reached earlier in this pull; not asked again)",
+  "Commonwealth Bank (CommBank India)": "workday failed (HTTPError 429); discovery failed (HTTPError)",
+  "Truist": "workday failed (HTTPError 429); careers page failed (RuntimeError: Workday's 10 minutes for this pull were used up)",
   "Chubb": "; browser failed (TimeoutError)",
   "AXA XL": "no address; browser failed (Error)",
   "Swiss Re": "page read but no open job system recognised (probably script-only); browser found no job list",
@@ -974,7 +971,7 @@
   "Nationwide": "discovery failed (RuntimeError); browser failed (TimeoutError)",
   "Guidewire": "page not readable (HTTPError); browser found no job list",
   "Hexagon": "page read but no open job system recognised (probably script-only); browser found no job list",
-  "NVIDIA": "workday failed (RuntimeError: Workday rate limit reached earlier in this pull; not asked again); careers page failed (RuntimeError: Workday rate limit reached earlier in this pull; not asked again)",
+  "NVIDIA": "workday failed (RuntimeError: Workday's 10 minutes for this pull were used up); careers page failed (RuntimeError: Workday's 10 minutes for this pull were used up)",
   "Red Hat": "no address; browser failed (Error)",
   "Akamai": "no address; browser failed (Error)",
   "Cloud Software Group (Citrix)": "discovery failed (RuntimeError); browser found no job list",
@@ -1024,12 +1021,12 @@
   "Rupeek": "no address; browser failed (Error)",
   "Optum (UnitedHealth Group)": "discovery failed (HTTPError); browser found no job list",
   "Intercontinental Exchange (ICE)": "no address; browser failed (Error)",
-  "London Stock Exchange Group (LSEG)": "workday failed (RuntimeError: Workday rate limit reached earlier in this pull; not asked again); discovery failed (RuntimeError)",
+  "London Stock Exchange Group (LSEG)": "workday failed (RuntimeError: Workday's 10 minutes for this pull were used up); discovery failed (RuntimeError)",
   "S&P Global": "no address; browser failed (Error)",
   "FactSet": "no address; browser failed (Error)",
   "FIS": "no address; browser failed (Error)",
   "Fiserv": "no address; browser failed (Error)",
-  "DBS Tech India": "workday failed (RuntimeError: Workday rate limit reached earlier in this pull; not asked again); discovery failed (RuntimeError)",
+  "DBS Tech India": "workday failed (RuntimeError: Workday's 10 minutes for this pull were used up); discovery failed (RuntimeError)",
   "D. E. Shaw India": "page read but no open job system recognised (probably script-only); browser found no job list",
   "TransUnion": "no address; browser failed (Error)",
   "Citizens Financial Group": "no address; browser failed (Error)",
@@ -1042,7 +1039,7 @@
   "ACI Worldwide": "no address; browser failed (Error)",
   "Envestnet": "no address; browser failed (Error)",
   "Western Union": "page not readable (HTTPError); browser failed (TimeoutError)",
-  "Intel": "workday failed (RuntimeError: Workday rate limit reached earlier in this pull; not asked again); careers page failed (RuntimeError: Workday rate limit reached earlier in this pull; not asked again)",
+  "Intel": "workday failed (RuntimeError: Workday's 10 minutes for this pull were used up); careers page failed (RuntimeError: Workday's 10 minutes for this pull were used up)",
   "Indeed": "page not readable (HTTPError); browser failed (TimeoutError)",
   "Ericsson": "page not readable (HTTPError); browser found no job list",
   "Nokia": "page not readable (HTTPError); browser found no job list",
@@ -1056,15 +1053,15 @@
   "Deloitte (USI)": "robots disallow",
   "EY (GDS India)": "page read but no open job system recognised (probably script-only); browser found no job list"
  },
- "outside_target_new_dropped": 0,
- "run_utc": "2026-12-08T17:11:33.703912",
+ "outside_target_new_dropped": 2,
+ "run_utc": "2026-12-08T17:50:46.164264",
  "first_run_baseline": false,
  "totals": {
-  "companies_read": 135,
-  "open_jobs": 10320,
-  "open_matching": 34,
+  "companies_read": 134,
+  "open_jobs": 10290,
+  "open_matching": 33,
   "new": 9,
-  "new_this_pull": 1,
+  "new_this_pull": 0,
   "new_with_description": 3,
   "backlog_this_run": 0
  }

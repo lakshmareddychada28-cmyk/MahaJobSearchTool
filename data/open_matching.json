@@ -180,16 +180,6 @@
   "desc": ""
  },
  {
-  "company": "SAP Labs India",
-  "title": "SAP NS2 Business Data Cloud (BDC) \u2013 HANA Cloud Quality Engineer",
-  "location": null,
-  "url": "https://jobs.sap.com/en/jobs/744000166011190/sap-ns2-business-data-cloud-bdc-hana-cloud-quality-engineer/",
-  "id": "SAP Labs India|https://jobs.sap.com/en/jobs/744000166011190/sap-ns2-business-data-cloud-bdc-hana-cloud-quality-engineer/",
-  "posted": null,
-  "desc": "",
-  "first_seen": "2026-12-08T17:11:33.703912"
- },
- {
   "company": "Tekion",
   "title": "Software Development Test Engineer II",
   "location": "Bangalore HQ",
@@ -281,21 +271,21 @@
  },
  {
   "company": "Franklin Templeton",
-  "title": "Software Development Engineer in Test",
-  "location": "Hyderabad, Telang\u0101na, India",
-  "url": "https://franklintempleton.wd5.myworkdayjobs.com/Primary-External-1/job/Hyderabad-Telangana-India/Software-Development-Engineer-in-Test_869262-1/apply",
-  "id": "Franklin Templeton|869262",
-  "posted": "2026-09-01T00:00:00.000+0000",
-  "desc": "Join our team as a Software Development Engineer in Test, where you will develop and execute functional and automation tests, support web, mobile, data, and API testing initiatives, and build automation frameworks. Ideal candidates bring strong automation testing experience and a background in software testing within financial services or investment banking."
- },
- {
-  "company": "Franklin Templeton",
   "title": "Associate Software Development Engineer in Test (SDET)",
   "location": "Hyderabad, Telang\u0101na, India",
   "url": "https://franklintempleton.wd5.myworkdayjobs.com/Primary-External-1/job/Hyderabad-Telangana-India/Associate-Software-Development-Engineer-in-Test--SDET-_869244/apply",
   "id": "Franklin Templeton|869244",
   "posted": "2026-09-01T00:00:00.000+0000",
   "desc": "Seeking an Associate Software Development Engineer in Test (SDET) to develop and execute functional and automation tests, supporting web, mobile, data, and API testing initiatives. Ideal for candidates with strong automation testing experience and a background in software testing."
+ },
+ {
+  "company": "Franklin Templeton",
+  "title": "Software Development Engineer in Test",
+  "location": "Hyderabad, Telang\u0101na, India",
+  "url": "https://franklintempleton.wd5.myworkdayjobs.com/Primary-External-1/job/Hyderabad-Telangana-India/Software-Development-Engineer-in-Test_869262-1/apply",
+  "id": "Franklin Templeton|869262",
+  "posted": "2026-09-01T00:00:00.000+0000",
+  "desc": "Join our team as a Software Development Engineer in Test, where you will develop and execute functional and automation tests, support web, mobile, data, and API testing initiatives, and build automation frameworks. Ideal candidates bring strong automation testing experience and a background in software testing within financial services or investment banking."
  },
  {
   "company": "PwC (Acceleration Centers India)",
