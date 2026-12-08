@@ -180,6 +180,15 @@
   "desc": ""
  },
  {
+  "company": "Omnissa",
+  "title": "QE Professional - Automation Python",
+  "location": "Bengaluru, India",
+  "url": "https://omnissa.wd501.myworkdayjobs.com/Omnissa_External_Career_Site/job/Bengaluru-India/Quality-Engineering-Professional---Automation_R-102030",
+  "id": "Omnissa|/job/Bengaluru-India/Quality-Engineering-Professional---Automation_R-102030",
+  "posted": "Posted 30+ Days Ago",
+  "desc": ""
+ },
+ {
   "company": "Tekion",
   "title": "Software Development Test Engineer II",
   "location": "Bangalore HQ",
@@ -253,13 +262,22 @@
  },
  {
   "company": "Hitachi Vantara",
+  "title": "Factory Quality Assurance Specialist (f/m/d)",
+  "location": null,
+  "url": "https://careers.hitachi.com/de/factory-quality-assurance-specialist-f-m-d/job/R0138628",
+  "id": "Hitachi Vantara|https://careers.hitachi.com/de/factory-quality-assurance-specialist-f-m-d/job/R0138628",
+  "posted": null,
+  "desc": "",
+  "first_seen": "2026-12-08T15:54:36.654090"
+ },
+ {
+  "company": "Hitachi Vantara",
   "title": "Test Engineer - LPT",
   "location": null,
   "url": "https://careers.hitachi.com/test-engineer-lpt/job/R0151810",
   "id": "Hitachi Vantara|https://careers.hitachi.com/test-engineer-lpt/job/R0151810",
   "posted": null,
-  "desc": "",
-  "first_seen": "2026-12-08T15:20:42.619177"
+  "desc": ""
  },
  {
   "company": "Fivetran",
@@ -269,6 +287,15 @@
   "id": "Fivetran|7798462003",
   "posted": "2026-11-25T04:44:41-05:00",
   "desc": "From Fivetran\u2019s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We\u2019re proud that more organizations continue to leverage our technology every day to become truly data-driven. About Us Fivetran and dbt Labs are bringing together two industry-leading companies with a shared mission: helping organizations unlock the full value of their data. Together, we\u2019re delivering the data infrastructure layer that helps organizations move, transform, and trust their data \u2014 from the moment data moves, through every transformation, to the context teams and AI systems rely on. Fivetran helps organizations automate data movement across the systems, clouds, engines, and tools they rely on. dbt Labs pioneered analytics engineering, helping teams transform data into reliable, governed insights. Together, we support thousands of organizations as they build a trusted foundation for analytics, AI, and better business decisions. As we bring our teams and technology together, we\u2019re building on the strengths of both companies while continuing to deliver the products and experiences our customers know and trust. It\u2019s an exciting time to join us: we\u2019re creating a company with the scale, talent, and technology to help more organizations put their data to work with greater speed, confidence, and impact. During this transition period, you may see references to both Fivetran and dbt Labs throughout our recruiting process as we integrate our teams, systems, and career sites. About the Role We\u2019re looking for a Software Development Engineer in Test II with extensive industry experience to define and execute the design, development, and maintenance of Fivetran\u2019s test automation tools and framework using reliable and scalable techniques. As a&nbsp; SDET II, you will focus on solving complex testing difficulties by designing, developing and improving automation and reporting frameworks. You will invest in improving test stability and performance of the framework by developing innovative solutions to boost Fivetran\u2019s testing efficiency. You will also coach Fivetran quality engineers to be the best in class automation engineers, and will continuously work with the team to ensure high standards for automation. The ideal candidate will be highly technical, detail-oriented, creative, motivated, and focused on achieving results. This is a full-time position based out of our Bangalore office. Our hybrid work model offers a blend of remote flexibility and in-person collaboration, including two days in the office each week to connect and build as a team. Technologies You\u2019ll Use Java11, JUnit5, Docker and Kubernetes AWS, GCP Terraform, WireMock, RestAssured Bazel, BuildKite What You\u2019ll Do Review requirements, specifications and technical design documents to provide meaningful, risk-focused feedback. Design and evolve scalable automation frameworks in Java with a strong emphasis on reliability, performance, and data correctness. Write high-signal test strategies for complex features and automate them across multiple environments. Improve CI/CD pipelines by building robust validation layers that prevent silent failures and regressions.Build internal tools and proof-of-concepts using AI/LLM technologies to:Accelerate debugging and failure triagingGenerate high-quality test scenariosDetect flaky patterns or regression risksImprove log analysis and root-cause identificationEnhance developer and QA productivity Design AI-assisted workflows that integrate seamlessly into the existing automation and release pipelines. Experiment with and implement agent-based systems or LLM-powered tooling that streamline development and testing processes. Actively measure and improve engineering impact through reliability metrics, automation efficiency, and defect prevention signals. Collaborate with engineering teams to drive a culture of quality ownership and automation-first thinking. Skills We\u2019re Looking For 3 to 5 years of experience in the software industry with strong passion for quality, automation, and engineering excellence. Deep understanding of OOP principles and strong proficiency in Java. Expertise in designing scalable automation frameworks and identifying negative, edge, and high-risk scenarios. Strong understanding of distributed systems risks such as schema drift, idempotency failures, data inconsistencies, and race conditions. Hands-on experience with cloud platforms (AWS, GCP, Azure) and containerized environments (Docker, Kubernetes). Experience building and maintaining CI/CD pipelines with tools such as Jenkins, CircleCI, Buildkite. Experience working with backend automation frameworks. Knowledge of database testing and ETL/data pipeline validation is a strong plus. &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; AI &amp; Productivity Engineering Demonstrated ability to leverage AI/LLM tools to significantly accelerate development, debugging, test design or automation activities. Experience building AI-assisted tools, workflows, or agents that integrate into engineering pipelines. Ability to design prompt strategies, validate LLM outputs rigorously and implement safeguards to prevent hallucinations or unsafe automation. Experience streamlining workflows using AI to improve measurable engineering productivity. Comfortable feeding, tuning and orchestrating AI agents to solve real engineering problems. Strong outcome orientation, measures success through impact, reliability gains and velocity improvements rather than output volume. #LI-HYBRID #LI-VM1 &nbsp; Perks and Benefits 100% employer-paid medical insurance * Generous paid time away from work, including paid vacation or flexible/unlimited vacation depending on role and country, plus paid sick time, inclusive parental leave, paid holidays, including a year-end Global Week of Rest, and volunteer "
+ },
+ {
+  "company": "Khatabook",
+  "title": "QA Engineer - I/II",
+  "location": "[{\"Address\":\"Bangalore, Karnataka, India\",\"PlaceId\":null}]",
+  "url": "https://khatabook.turbohire.co/job/publicjobs/a66bbf32-f291-466b-930a-48294c071326?utm_source=CareerPage",
+  "id": "Khatabook|a66bbf32-f291-466b-930a-48294c071326",
+  "posted": null,
+  "desc": "Are you passionate about solving roadblocks & challenges faced by MSMEs in India? MSMEs contribute significantly to India\u2019s total GDP. 90% of India\u2019s ~$1 Trillion Retail Market is controlled by Micro, Small & Medium Enterprises (MSMEs). Which means ~$900B worth of commerce flows through these ~60M MSMEs in the form of shops/kiosks/homes, scattered all over the country. We at Khatabook, have a vision to empower MSMEs and help them increase their incomes. We have built a product that brings efficiency in MSME operations by providing them easy to use tools to manage their receivables, inventory and billing which creates transparency in their cash flow. Within the Khatabook platform, we have also enabled the facility to take loans for their short term working capital needs for select Khatabook users that are displaying good credit behavior. Our app has been downloaded over 100 Million times with a monthly active user base of 8 Million+ which are adding 220 Million+ transactions with a transaction value of $18 Billion. Why work with us? People are our biggest asset! At Khatabook, every one of us is a dynamic superstar. We have carefully bred an ecosystem which hires nothing but incredibly and exceptionally talented people who can dream, collaborate, experiment, and break new ground. We\u2019re a strong team that looks out for each other. Your role: We, at Khatabook, are looking for a passionate QA Engineer to ensure the quality, reliability, and performance of our mobile and API products. You\u2019ll be an integral part of the product lifecycle \u2014 from understanding features and writing test cases to identifying bugs and ensuring smooth releases. What would you do at Khatabook? Design and execute test cases for mobile applications (Android/iOS) and APIs. Perform functional, UI, regression, and negative testing for end-to-end product flows (e.g., OTP login, payments, search). Identify, document, and track bugs using tools like JIRA or Linear. Validate API responses, headers, and error codes using Postman or similar tools. Test app behavior under different network conditions (throttling, offline). Analyze crash logs, performance issues, and app compatibility across devices and OS versions. Collaborate with developers to debug production issues and suggest improvements. Contribute to test case documentation and regression suites. Support basic automation tasks (if applicable) and learn automation frameworks over time. What are we looking for? 3\u20134 years of experience in manual QA testing (mobile + API). Strong understanding of software testing methodologies and SDLC/STLC. Experience testing mobile apps on Android/iOS platforms. Hands-on experience with tools like Postman, Charles Proxy, ADB, and Android Studio. Familiarity with API concepts, HTTP methods, and JSON response validation. Basic understanding of test automation concepts (e.g., Appium, Selenium, Rest-Assured). Excellent analytical, debugging, and communication skills. Bachelor\u2019s degree in Computer Science, Engineering, or related field (preferred) . Nice to Have Exposure to CI/CD pipelines, mock servers, or API automation. Understanding of performance testing and app instrumentation. Ability to write simple code in Java/Python for small automation tasks."
  },
  {
   "company": "Franklin Templeton",
