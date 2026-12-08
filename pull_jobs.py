@@ -13,24 +13,24 @@ from urllib.parse import urlparse
 UA = "mahajobsearchtool/1.0 (personal job-feed reader)"
 TITLE = re.compile(r"\bqa\b|\bqe\b|quality (assurance|engineer|engineering|analyst)|\bsdet\b|\bsdet[- ]?\d|software (development )?engineer,? (in|-) test|test(ing)? (engineer|analyst|automation|specialist)|automation (test|qa)|qa automation|test (&|and) automation|tester\b|software test", re.I)
 SKIP = re.compile(r"senior|\bsr\b|staff|principal|lead|manager|director|head\b|architect|intern\b|vp\b|account executive|sales|technician|recruiter|marketing|hardware|silicon|asic|sram|std cell|analog|thermal|\bhil\b|physical design|design automation|kyc|\baml\b|compliance|claims|underwrit|fund accounting|investment services|\bsoc\b|validation engineer|mechanical|manufacturing|supplier|clinical|food|construction", re.I)
-# Workday answers 429 (too many requests) when the pull reads many of its companies at once from one GitHub machine.
-# So requests to Workday go one at a time, 2 seconds apart. A 429 waits as long as Workday asks (at most 30s) and tries once more;
-# if Workday still says too many, the pull stops asking Workday for the rest of this run, so it neither hammers Workday nor runs out of time.
-WD_LOCK, WD_GAP, WD_LAST, WD_STOP = threading.Lock(), 2.0, [0.0], [False]
+# Workday answers 429 (too many requests) to GitHub's machines, often from the first request of a pull.
+# So requests to Workday go one at a time, 2 seconds apart. A 429 waits as long as Workday asks (at most 10s) and tries once more;
+# a second 429 skips that company for this pull. Workday gets 10 minutes in all, so the pull always finishes on time.
+WD_LOCK, WD_GAP, WD_LAST, WD_BUDGET, WD_START = threading.Lock(), 2.0, [0.0], 600, [None]
 def fetch_raw(req, timeout=25):
     if not urlparse(req.full_url).netloc.endswith("myworkdayjobs.com"):
         with urllib.request.urlopen(req, timeout=timeout) as r: return r.read()
     with WD_LOCK:
+        WD_START[0] = WD_START[0] or time.time()
         for tries in range(2):
-            if WD_STOP[0]: raise RuntimeError("Workday rate limit reached earlier in this pull; not asked again")
+            if time.time() - WD_START[0] > WD_BUDGET: raise RuntimeError("Workday's 10 minutes for this pull were used up")
             time.sleep(max(0, WD_LAST[0] + WD_GAP - time.time()))
             try:
                 with urllib.request.urlopen(req, timeout=timeout) as r: return r.read()
             except urllib.error.HTTPError as e:
-                if e.code != 429: raise
-                if tries == 1: WD_STOP[0] = True; raise
+                if e.code != 429 or tries == 1: raise
                 wait = e.headers.get("Retry-After", "")
-                time.sleep(min(int(wait) if wait.isdigit() else 30, 30))
+                time.sleep(min(int(wait) if wait.isdigit() else 10, 10))
             finally: WD_LAST[0] = time.time()
 def get(url, data=None, headers=None):
     h = {"User-Agent": UA, "Accept": "application/json"}; h.update(headers or {})
