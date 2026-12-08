@@ -17,6 +17,16 @@ def get(url, data=None, headers=None):
     h = {"User-Agent": UA, "Accept": "application/json"}; h.update(headers or {})
     req = urllib.request.Request(url, data=data, headers=h)
     with urllib.request.urlopen(req, timeout=25) as r: return json.loads(r.read())
+def err(e):
+    """Short error text for coverage: type, HTTP status and the start of a JSON error body, so a block can be told from a changed feed."""
+    t = type(e).__name__
+    if hasattr(e, "code"):
+        t += f" {e.code}"
+        try:
+            b = e.read(300).decode("utf-8", "ignore")
+            if b.lstrip().startswith("{"): t += " " + re.sub(r"[^A-Za-z0-9 _.:,\"{}-]", "", b)[:120]
+        except Exception: pass
+    return t
 def slugs(name):
     b = re.sub(r"[^a-z0-9 ]", "", name.lower()).split()
     return list(dict.fromkeys(["".join(b), "-".join(b), b[0] if b else ""]))
@@ -190,13 +200,13 @@ def fetch_api(co):
             if r: return co["ats"], r
             WHY[co["name"]] = f"{co['ats']} feed empty"
         except Exception as e:
-            WHY[co["name"]] = f"{co['ats']} failed ({type(e).__name__})"
+            WHY[co["name"]] = f"{co['ats']} failed ({err(e)})"
         if not co["url"]: return None, None
     first = WHY.pop(co["name"], None)   # why the listed feed failed, kept alongside the careers-page result
     try:   # no known feed, or the listed feed failed: use the careers page
         r = fetch(co["name"], co["url"])
     except Exception as e:
-        WHY[co["name"]] = f"careers page failed ({type(e).__name__})"; r = (None, None)
+        WHY[co["name"]] = f"careers page failed ({err(e)})"; r = (None, None)
     if first: WHY[co["name"]] = first + ("; " + WHY[co["name"]] if co["name"] in WHY else "")
     return r
 def recent(posted, days=2):
