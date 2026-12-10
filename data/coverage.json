@@ -7,7 +7,7 @@
   },
   "CRED": {
    "feed": "lever",
-   "open": 11,
+   "open": 8,
    "source": "ats slug"
   },
   "Exotel": {
@@ -27,7 +27,7 @@
   },
   "HighRadius": {
    "feed": "greenhouse",
-   "open": 64,
+   "open": 63,
    "source": "careers page"
   },
   "InMobi": {
@@ -47,7 +47,7 @@
   },
   "PhonePe": {
    "feed": "browser-json",
-   "open": 706,
+   "open": 702,
    "source": "careers page"
   },
   "Pine Labs": {
@@ -57,7 +57,7 @@
   },
   "Razorpay": {
    "feed": "greenhouse",
-   "open": 16,
+   "open": 17,
    "source": "ats slug"
   },
   "slice": {
@@ -65,14 +65,14 @@
    "open": 44,
    "source": "careers page"
   },
-  "Spinny": {
-   "feed": "browser-json",
-   "open": 12,
-   "source": "careers page"
-  },
   "Swiggy": {
    "feed": "smartrecruiters",
    "open": 100,
+   "source": "careers page"
+  },
+  "upGrad": {
+   "feed": "browser-json",
+   "open": 3,
    "source": "careers page"
   },
   "Whatfix": {
@@ -112,12 +112,12 @@
   },
   "Commvault": {
    "feed": "greenhouse",
-   "open": 61,
+   "open": 60,
    "source": "ats slug"
   },
   "Databricks": {
    "feed": "greenhouse",
-   "open": 817,
+   "open": 818,
    "source": "ats slug"
   },
   "Eightfold AI": {
@@ -132,7 +132,7 @@
   },
   "Expedia Group": {
    "feed": "workday",
-   "open": 71,
+   "open": 72,
    "source": "ats slug"
   },
   "Experian": {
@@ -142,7 +142,7 @@
   },
   "Glean": {
    "feed": "greenhouse",
-   "open": 110,
+   "open": 109,
    "source": "ats slug"
   },
   "GoGuardian": {
@@ -187,17 +187,17 @@
   },
   "Nutanix": {
    "feed": "browser-links",
-   "open": 55,
+   "open": 56,
    "source": "careers page"
   },
   "Okta": {
    "feed": "greenhouse",
-   "open": 348,
+   "open": 349,
    "source": "ats slug"
   },
   "Palo Alto Networks": {
    "feed": "browser-links",
-   "open": 7,
+   "open": 11,
    "source": "careers page"
   },
   "Poppulo": {
@@ -217,7 +217,7 @@
   },
   "Rubrik": {
    "feed": "greenhouse",
-   "open": 233,
+   "open": 232,
    "source": "ats slug"
   },
   "Salesforce": {
@@ -227,7 +227,7 @@
   },
   "SAP Labs India": {
    "feed": "browser-links",
-   "open": 4,
+   "open": 10,
    "source": "careers page"
   },
   "ServiceNow": {
@@ -242,7 +242,7 @@
   },
   "Sumo Logic": {
    "feed": "greenhouse",
-   "open": 27,
+   "open": 29,
    "source": "ats slug"
   },
   "Synopsys": {
@@ -277,7 +277,7 @@
   },
   "Workato": {
    "feed": "greenhouse",
-   "open": 51,
+   "open": 52,
    "source": "ats slug"
   },
   "Zscaler": {
@@ -317,7 +317,7 @@
   },
   "JumpCloud": {
    "feed": "lever",
-   "open": 33,
+   "open": 32,
    "source": "ats slug"
   },
   "Kong": {
@@ -407,7 +407,7 @@
   },
   "Coupa": {
    "feed": "lever",
-   "open": 36,
+   "open": 34,
    "source": "ats slug"
   },
   "Model N": {
@@ -442,7 +442,7 @@
   },
   "Elastic": {
    "feed": "greenhouse",
-   "open": 354,
+   "open": 352,
    "source": "careers page"
   },
   "Couchbase": {
@@ -452,7 +452,7 @@
   },
   "Pure Storage": {
    "feed": "greenhouse",
-   "open": 448,
+   "open": 449,
    "source": "ats slug"
   },
   "Extreme Networks": {
@@ -462,7 +462,7 @@
   },
   "Hitachi Vantara": {
    "feed": "browser-links",
-   "open": 5,
+   "open": 6,
    "source": "careers page"
   },
   "Kaseya": {
@@ -487,7 +487,7 @@
   },
   "UiPath": {
    "feed": "ashby",
-   "open": 105,
+   "open": 103,
    "source": "careers page"
   },
   "Automation Anywhere": {
@@ -502,7 +502,7 @@
   },
   "Celonis": {
    "feed": "greenhouse",
-   "open": 243,
+   "open": 244,
    "source": "ats slug"
   },
   "Smartsheet": {
@@ -512,7 +512,7 @@
   },
   "Harness": {
    "feed": "greenhouse",
-   "open": 62,
+   "open": 61,
    "source": "careers page"
   },
   "JFrog": {
@@ -547,7 +547,7 @@
   },
   "HubSpot": {
    "feed": "greenhouse",
-   "open": 51,
+   "open": 49,
    "source": "ats slug"
   },
   "CloudSEK": {
@@ -577,7 +577,7 @@
   },
   "Paytm": {
    "feed": "lever",
-   "open": 188,
+   "open": 189,
    "source": "ats slug"
   },
   "Khatabook": {
@@ -718,10 +718,10 @@
   "Ola / Krutrim",
   "Rapido",
   "ShareChat (Mohalla Tech)",
+  "Spinny",
   "Udaan",
   "Unacademy",
   "Uniphore",
-  "upGrad",
   "Upstox",
   "Zepto",
   "Zerodha",
@@ -906,10 +906,10 @@
   "Ola / Krutrim": "no address; browser failed (Error)",
   "Rapido": "page read but no open job system recognised (probably script-only); browser found no job list",
   "ShareChat (Mohalla Tech)": "page read but no open job system recognised (probably script-only); browser found no job list",
+  "Spinny": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
   "Udaan": "page not readable (URLError); browser failed (TimeoutError)",
   "Unacademy": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
   "Uniphore": "page not readable (HTTPError); browser found no job list",
-  "upGrad": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Upstox": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Zepto": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Zerodha": "page read but no open job system recognised (probably script-only); browser found no job list",
@@ -950,7 +950,7 @@
   "Ultrahuman": "no address; browser failed (Error)",
   "Yellow.ai": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Zluri": "page read but no open job system recognised (probably script-only); browser found no job list",
-  "Goldman Sachs": "page read but no open job system recognised (probably script-only); browser found no job list",
+  "Goldman Sachs": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
   "Morgan Stanley": "robots disallow",
   "Wells Fargo": "workday failed (HTTPError 429); careers page failed (HTTPError 429)",
   "Bank of America (BofA Continuum India)": "workday failed (HTTPError 429); discovery failed (HTTPError)",
@@ -1066,11 +1066,11 @@
   "EY (GDS India)": "page read but no open job system recognised (probably script-only); browser found no job list"
  },
  "outside_target_new_dropped": 0,
- "run_utc": "2026-12-10T07:32:46.034267",
+ "run_utc": "2026-12-10T09:27:34.325520",
  "first_run_baseline": false,
  "totals": {
   "companies_read": 138,
-  "open_jobs": 10723,
+  "open_jobs": 10715,
   "open_matching": 33,
   "new": 6,
   "new_this_pull": 0,
