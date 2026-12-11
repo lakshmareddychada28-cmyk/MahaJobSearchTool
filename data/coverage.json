@@ -7,7 +7,7 @@
   },
   "CRED": {
    "feed": "lever",
-   "open": 7,
+   "open": 6,
    "source": "ats slug"
   },
   "Exotel": {
@@ -52,12 +52,12 @@
   },
   "PhonePe": {
    "feed": "browser-json",
-   "open": 679,
+   "open": 678,
    "source": "careers page"
   },
   "Razorpay": {
    "feed": "greenhouse",
-   "open": 19,
+   "open": 20,
    "source": "ats slug"
   },
   "slice": {
@@ -73,11 +73,6 @@
   "Swiggy": {
    "feed": "smartrecruiters",
    "open": 100,
-   "source": "careers page"
-  },
-  "upGrad": {
-   "feed": "browser-json",
-   "open": 3,
    "source": "careers page"
   },
   "Whatfix": {
@@ -122,7 +117,7 @@
   },
   "Databricks": {
    "feed": "greenhouse",
-   "open": 814,
+   "open": 816,
    "source": "ats slug"
   },
   "Eightfold AI": {
@@ -137,7 +132,7 @@
   },
   "Expedia Group": {
    "feed": "workday",
-   "open": 69,
+   "open": 70,
    "source": "ats slug"
   },
   "Experian": {
@@ -147,7 +142,7 @@
   },
   "Glean": {
    "feed": "greenhouse",
-   "open": 109,
+   "open": 110,
    "source": "ats slug"
   },
   "GoGuardian": {
@@ -197,7 +192,12 @@
   },
   "Okta": {
    "feed": "greenhouse",
-   "open": 342,
+   "open": 340,
+   "source": "ats slug"
+  },
+  "Omnissa": {
+   "feed": "workday",
+   "open": 48,
    "source": "ats slug"
   },
   "Palo Alto Networks": {
@@ -227,12 +227,12 @@
   },
   "Salesforce": {
    "feed": "workday",
-   "open": 157,
+   "open": 156,
    "source": "ats slug"
   },
   "SAP Labs India": {
    "feed": "browser-links",
-   "open": 3,
+   "open": 6,
    "source": "careers page"
   },
   "ServiceNow": {
@@ -257,7 +257,7 @@
   },
   "Tekion": {
    "feed": "ashby",
-   "open": 81,
+   "open": 82,
    "source": "ats slug"
   },
   "Thomson Reuters": {
@@ -272,7 +272,7 @@
   },
   "Twilio": {
    "feed": "greenhouse",
-   "open": 110,
+   "open": 111,
    "source": "ats slug"
   },
   "Visa": {
@@ -307,12 +307,12 @@
   },
   "Hevo Data": {
    "feed": "lever",
-   "open": 41,
+   "open": 40,
    "source": "ats slug"
   },
   "HighLevel": {
    "feed": "lever",
-   "open": 86,
+   "open": 85,
    "source": "ats slug"
   },
   "Jeeves": {
@@ -467,12 +467,12 @@
   },
   "Hitachi Vantara": {
    "feed": "browser-links",
-   "open": 7,
+   "open": 9,
    "source": "careers page"
   },
   "Kaseya": {
    "feed": "greenhouse",
-   "open": 79,
+   "open": 78,
    "source": "ats slug"
   },
   "GE HealthCare": {
@@ -507,7 +507,7 @@
   },
   "Celonis": {
    "feed": "greenhouse",
-   "open": 246,
+   "open": 248,
    "source": "ats slug"
   },
   "Smartsheet": {
@@ -522,17 +522,17 @@
   },
   "JFrog": {
    "feed": "greenhouse",
-   "open": 89,
+   "open": 82,
    "source": "careers page"
   },
   "GitLab": {
    "feed": "greenhouse",
-   "open": 233,
+   "open": 232,
    "source": "ats slug"
   },
   "Fivetran": {
    "feed": "greenhouse",
-   "open": 176,
+   "open": 177,
    "source": "careers page"
   },
   "Dynatrace": {
@@ -582,7 +582,7 @@
   },
   "Paytm": {
    "feed": "lever",
-   "open": 189,
+   "open": 190,
    "source": "ats slug"
   },
   "Khatabook": {
@@ -603,6 +603,11 @@
   "Evernorth (Cigna)": {
    "feed": "phenom",
    "open": 50,
+   "source": "careers page"
+  },
+  "Optum (UnitedHealth Group)": {
+   "feed": "browser-links",
+   "open": 3,
    "source": "careers page"
   },
   "Elevance Health (Carelon)": {
@@ -726,6 +731,7 @@
   "Udaan",
   "Unacademy",
   "Uniphore",
+  "upGrad",
   "Upstox",
   "Zepto",
   "Zerodha",
@@ -745,7 +751,6 @@
   "Infor",
   "Intuit",
   "Microsoft",
-  "Omnissa",
   "Oracle",
   "PayPal",
   "Pegasystems",
@@ -847,7 +852,6 @@
   "Uni Cards",
   "Scapia",
   "Rupeek",
-  "Optum (UnitedHealth Group)",
   "Intercontinental Exchange (ICE)",
   "London Stock Exchange Group (LSEG)",
   "S&P Global",
@@ -913,6 +917,7 @@
   "Udaan": "page not readable (URLError); browser failed (TimeoutError)",
   "Unacademy": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
   "Uniphore": "page not readable (HTTPError); browser found no job list",
+  "upGrad": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Upstox": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Zepto": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Zerodha": "page read but no open job system recognised (probably script-only); browser found no job list",
@@ -932,7 +937,6 @@
   "Infor": "page not readable (HTTPError); browser found no job list",
   "Intuit": "discovery failed (PermissionError); browser failed (TimeoutError)",
   "Microsoft": "page read but no open job system recognised (probably script-only); browser found no job list",
-  "Omnissa": "workday failed (HTTPError 429); discovery failed (HTTPError)",
   "Oracle": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
   "PayPal": "no address; browser failed (Error)",
   "Pegasystems": "page not readable (HTTPError); browser found no job list",
@@ -944,7 +948,7 @@
   "Tricentis": "workday failed (HTTPError 429); discovery failed (HTTPError)",
   "Uber": "page not readable (HTTPError); browser found no job list",
   "Walmart Global Tech India": "page not readable (URLError); browser failed (Error)",
-  "Wayfair": "page read but no open job system recognised (probably script-only); browser found no job list",
+  "Wayfair": "page not readable (HTTPError); browser found no job list",
   "ConverseNow": "lever failed (HTTPError 404 {\"ok\":false,\"error\":\"Document not found\"}); page not readable (HTTPError)",
   "Jupiter (Amica Financial)": "no address; browser failed (Error)",
   "Kore.ai": "page not readable (URLError); browser failed (Error)",
@@ -953,7 +957,7 @@
   "Ultrahuman": "no address; browser failed (Error)",
   "Yellow.ai": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Zluri": "page read but no open job system recognised (probably script-only); browser found no job list",
-  "Goldman Sachs": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
+  "Goldman Sachs": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Morgan Stanley": "robots disallow",
   "Wells Fargo": "workday failed (HTTPError 429); careers page failed (HTTPError 429)",
   "Bank of America (BofA Continuum India)": "workday failed (HTTPError 429); discovery failed (HTTPError)",
@@ -1034,7 +1038,6 @@
   "Uni Cards": "no address; browser failed (Error)",
   "Scapia": "no address; browser failed (Error)",
   "Rupeek": "no address; browser failed (Error)",
-  "Optum (UnitedHealth Group)": "discovery failed (HTTPError); browser found no job list",
   "Intercontinental Exchange (ICE)": "no address; browser failed (Error)",
   "London Stock Exchange Group (LSEG)": "workday failed (HTTPError 429); discovery failed (HTTPError)",
   "S&P Global": "no address; browser failed (Error)",
@@ -1069,12 +1072,12 @@
   "EY (GDS India)": "page read but no open job system recognised (probably script-only); browser found no job list"
  },
  "outside_target_new_dropped": 0,
- "run_utc": "2026-12-11T09:08:37.424583",
+ "run_utc": "2026-12-11T10:58:28.482061",
  "first_run_baseline": false,
  "totals": {
-  "companies_read": 139,
-  "open_jobs": 10666,
-  "open_matching": 35,
+  "companies_read": 140,
+  "open_jobs": 10714,
+  "open_matching": 36,
   "new": 5,
   "new_this_pull": 0,
   "new_with_description": 3,
