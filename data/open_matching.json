@@ -147,6 +147,16 @@
   "company": "Electronic Arts",
   "title": "QA Tester",
   "location": null,
+  "url": "https://jobs.ea.com/en_US/careers/JobDetail/Sr-QA-Tester/216781",
+  "id": "Electronic Arts|https://jobs.ea.com/en_US/careers/JobDetail/Sr-QA-Tester/216781",
+  "posted": null,
+  "desc": "",
+  "first_seen": "2026-12-11T20:31:07.820654"
+ },
+ {
+  "company": "Electronic Arts",
+  "title": "QA Tester",
+  "location": null,
   "url": "https://jobs.ea.com/en_US/careers/JobDetail/Sr-QA-Tester/216797",
   "id": "Electronic Arts|https://jobs.ea.com/en_US/careers/JobDetail/Sr-QA-Tester/216797",
   "posted": null,
@@ -214,15 +224,6 @@
   "id": "OpenText|53863",
   "posted": "2026-12-11T03:37:56.000+0000",
   "desc": "Seeking a Quality Assurance Developer to ensure the reliability and performance of OpenText solutions. You will develop and execute test strategies, collaborate with cross-functional teams, and leverage AI-powered testing. Ideal for candidates with strong software quality assurance experience and expertise in automation testing."
- },
- {
-  "company": "OpenText",
-  "title": "Quality Assurance Developer",
-  "location": "Hyderabad, Telangana, IND, 500032",
-  "url": "https://careers.opentext.com/job/54345",
-  "id": "OpenText|54345",
-  "posted": "2026-12-11T05:08:53.000+0000",
-  "desc": "Join our team as a Quality Assurance Developer, ensuring the delivery of high-quality enterprise software products through comprehensive manual and automated testing. Drive end-to-end quality assurance activities and collaborate with cross-functional teams. Ideal for candidates with experience in software testing and automation frameworks."
  },
  {
   "company": "Arista Networks",
