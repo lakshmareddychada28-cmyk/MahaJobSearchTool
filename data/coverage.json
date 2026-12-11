@@ -52,12 +52,12 @@
   },
   "PhonePe": {
    "feed": "browser-json",
-   "open": 701,
+   "open": 682,
    "source": "careers page"
   },
   "Razorpay": {
    "feed": "greenhouse",
-   "open": 23,
+   "open": 21,
    "source": "ats slug"
   },
   "slice": {
@@ -87,7 +87,7 @@
   },
   "Zeta": {
    "feed": "lever",
-   "open": 37,
+   "open": 36,
    "source": "ats slug"
   },
   "ADP": {
@@ -107,7 +107,7 @@
   },
   "Cisco": {
    "feed": "phenom",
-   "open": 26,
+   "open": 24,
    "source": "careers page"
   },
   "Commvault": {
@@ -117,7 +117,7 @@
   },
   "Databricks": {
    "feed": "greenhouse",
-   "open": 818,
+   "open": 820,
    "source": "ats slug"
   },
   "Eightfold AI": {
@@ -132,7 +132,7 @@
   },
   "Expedia Group": {
    "feed": "workday",
-   "open": 70,
+   "open": 71,
    "source": "ats slug"
   },
   "Experian": {
@@ -187,12 +187,12 @@
   },
   "Nutanix": {
    "feed": "browser-links",
-   "open": 56,
+   "open": 57,
    "source": "careers page"
   },
   "Okta": {
    "feed": "greenhouse",
-   "open": 343,
+   "open": 342,
    "source": "ats slug"
   },
   "Palo Alto Networks": {
@@ -217,12 +217,12 @@
   },
   "Rubrik": {
    "feed": "greenhouse",
-   "open": 235,
+   "open": 234,
    "source": "ats slug"
   },
   "Salesforce": {
    "feed": "workday",
-   "open": 159,
+   "open": 156,
    "source": "ats slug"
   },
   "ServiceNow": {
@@ -237,7 +237,7 @@
   },
   "Sumo Logic": {
    "feed": "greenhouse",
-   "open": 27,
+   "open": 25,
    "source": "ats slug"
   },
   "Synopsys": {
@@ -247,7 +247,7 @@
   },
   "Tekion": {
    "feed": "ashby",
-   "open": 80,
+   "open": 81,
    "source": "ats slug"
   },
   "Thomson Reuters": {
@@ -277,7 +277,7 @@
   },
   "Zscaler": {
    "feed": "greenhouse",
-   "open": 354,
+   "open": 353,
    "source": "ats slug"
   },
   "Acceldata": {
@@ -302,7 +302,7 @@
   },
   "HighLevel": {
    "feed": "lever",
-   "open": 87,
+   "open": 86,
    "source": "ats slug"
   },
   "Jeeves": {
@@ -390,9 +390,14 @@
    "open": 13,
    "source": "careers page"
   },
+  "Arthur J. Gallagher": {
+   "feed": "browser-json",
+   "open": 9,
+   "source": "careers page"
+  },
   "Gainsight": {
    "feed": "ashby",
-   "open": 21,
+   "open": 22,
    "source": "ats slug"
   },
   "Coupa": {
@@ -417,7 +422,7 @@
   },
   "Progress Software": {
    "feed": "browser-links",
-   "open": 9,
+   "open": 11,
    "source": "careers page"
   },
   "Arista Networks": {
@@ -432,7 +437,7 @@
   },
   "Elastic": {
    "feed": "greenhouse",
-   "open": 339,
+   "open": 338,
    "source": "careers page"
   },
   "Couchbase": {
@@ -462,7 +467,7 @@
   },
   "GE HealthCare": {
    "feed": "browser-links",
-   "open": 6,
+   "open": 7,
    "source": "careers page"
   },
   "Philips": {
@@ -492,12 +497,12 @@
   },
   "Celonis": {
    "feed": "greenhouse",
-   "open": 245,
+   "open": 246,
    "source": "ats slug"
   },
   "Smartsheet": {
    "feed": "greenhouse",
-   "open": 76,
+   "open": 75,
    "source": "ats slug"
   },
   "Harness": {
@@ -512,17 +517,12 @@
   },
   "GitLab": {
    "feed": "greenhouse",
-   "open": 234,
+   "open": 233,
    "source": "ats slug"
   },
   "Fivetran": {
    "feed": "greenhouse",
    "open": 177,
-   "source": "careers page"
-  },
-  "Dynatrace": {
-   "feed": "browser-json",
-   "open": 128,
    "source": "careers page"
   },
   "Simpplr": {
@@ -590,6 +590,11 @@
    "open": 50,
    "source": "careers page"
   },
+  "Optum (UnitedHealth Group)": {
+   "feed": "browser-links",
+   "open": 3,
+   "source": "careers page"
+  },
   "Elevance Health (Carelon)": {
    "feed": "browser-json",
    "open": 9,
@@ -607,7 +612,7 @@
   },
   "Nasdaq": {
    "feed": "greenhouse",
-   "open": 128,
+   "open": 127,
    "source": "careers page"
   },
   "Moody's": {
@@ -782,7 +787,6 @@
   "The Hartford",
   "MassMutual",
   "Marsh McLennan",
-  "Arthur J. Gallagher",
   "Sun Life",
   "Nationwide",
   "Guidewire",
@@ -801,6 +805,7 @@
   "Phenom (Phenom People)",
   "SS&C Blue Prism",
   "Clari",
+  "Dynatrace",
   "Plivo",
   "Hiver",
   "Deel",
@@ -835,7 +840,6 @@
   "Uni Cards",
   "Scapia",
   "Rupeek",
-  "Optum (UnitedHealth Group)",
   "Intercontinental Exchange (ICE)",
   "London Stock Exchange Group (LSEG)",
   "S&P Global",
@@ -972,7 +976,6 @@
   "The Hartford": "page not readable (HTTPError); browser failed (TimeoutError)",
   "MassMutual": "no address; browser failed (Error)",
   "Marsh McLennan": "page not readable (HTTPError); browser found no job list",
-  "Arthur J. Gallagher": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Sun Life": "page not readable (HTTPError); browser found no job list",
   "Nationwide": "discovery failed (HTTPError); browser failed (TimeoutError)",
   "Guidewire": "page not readable (HTTPError); browser found no job list",
@@ -991,6 +994,7 @@
   "Phenom (Phenom People)": "no address; browser failed (Error)",
   "SS&C Blue Prism": "no address; browser failed (Error)",
   "Clari": "page not readable (HTTPError); browser found no job list",
+  "Dynatrace": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
   "Plivo": "page not readable (HTTPError); browser found no job list",
   "Hiver": "discovery failed (HTTPError); browser found no job list",
   "Deel": "no address; browser failed (Error)",
@@ -1025,7 +1029,6 @@
   "Uni Cards": "no address; browser failed (Error)",
   "Scapia": "no address; browser failed (Error)",
   "Rupeek": "no address; browser failed (Error)",
-  "Optum (UnitedHealth Group)": "discovery failed (HTTPError); browser found no job list",
   "Intercontinental Exchange (ICE)": "no address; browser failed (Error)",
   "London Stock Exchange Group (LSEG)": "workday failed (HTTPError 429); discovery failed (HTTPError)",
   "S&P Global": "no address; browser failed (Error)",
@@ -1060,12 +1063,12 @@
   "EY (GDS India)": "page read but no open job system recognised (probably script-only); browser found no job list"
  },
  "outside_target_new_dropped": 0,
- "run_utc": "2026-12-11T03:18:07.671814",
+ "run_utc": "2026-12-11T07:17:09.496122",
  "first_run_baseline": false,
  "totals": {
-  "companies_read": 136,
-  "open_jobs": 10685,
-  "open_matching": 33,
+  "companies_read": 137,
+  "open_jobs": 10542,
+  "open_matching": 35,
   "new": 5,
   "new_this_pull": 0,
   "new_with_description": 3,
