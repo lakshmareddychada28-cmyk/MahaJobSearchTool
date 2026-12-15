@@ -225,15 +225,6 @@
   "desc": ""
  },
  {
-  "company": "NetApp",
-  "title": "Software QA Engineer",
-  "location": "Bangalore, India Office (BANGALORE)",
-  "url": "https://netapp.eightfold.ai/careers/job/45858529",
-  "id": "NetApp|45858529",
-  "posted": "2026-12-02T06:02:07",
-  "desc": ""
- },
- {
   "company": "Tekion",
   "title": "Software Development Test Engineer II",
   "location": "Bangalore HQ",
@@ -298,13 +289,13 @@
  },
  {
   "company": "Hitachi Vantara",
-  "title": "Testing Engineer",
+  "title": "Python Test Automation engineer",
   "location": null,
-  "url": "https://careers.hitachi.com/testing-engineer/job/R0148357",
-  "id": "Hitachi Vantara|https://careers.hitachi.com/testing-engineer/job/R0148357",
+  "url": "https://careers.hitachi.com/python-test-automation-engineer/job/IRC310329",
+  "id": "Hitachi Vantara|https://careers.hitachi.com/python-test-automation-engineer/job/IRC310329",
   "posted": null,
   "desc": "",
-  "first_seen": "2026-12-15T11:28:58.074941"
+  "first_seen": "2026-12-15T13:56:17.316343"
  },
  {
   "company": "GitLab",
