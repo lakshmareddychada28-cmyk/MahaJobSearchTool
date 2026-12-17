@@ -107,7 +107,7 @@
   },
   "Databricks": {
    "feed": "greenhouse",
-   "open": 779,
+   "open": 778,
    "source": "ats slug"
   },
   "Eightfold AI": {
@@ -162,7 +162,7 @@
   },
   "Narvar": {
    "feed": "greenhouse",
-   "open": 7,
+   "open": 5,
    "source": "ats slug"
   },
   "NetApp": {
@@ -185,9 +185,14 @@
    "open": 338,
    "source": "ats slug"
   },
+  "Omnissa": {
+   "feed": "workday",
+   "open": 47,
+   "source": "ats slug"
+  },
   "Palo Alto Networks": {
    "feed": "browser-links",
-   "open": 7,
+   "open": 6,
    "source": "careers page"
   },
   "Poppulo": {
@@ -214,6 +219,11 @@
    "feed": "workday",
    "open": 159,
    "source": "ats slug"
+  },
+  "SAP Labs India": {
+   "feed": "browser-links",
+   "open": 3,
+   "source": "careers page"
   },
   "ServiceNow": {
    "feed": "smartrecruiters",
@@ -252,7 +262,7 @@
   },
   "Twilio": {
    "feed": "greenhouse",
-   "open": 104,
+   "open": 105,
    "source": "ats slug"
   },
   "Visa": {
@@ -347,7 +357,7 @@
   },
   "Capital One": {
    "feed": "workday",
-   "open": 200,
+   "open": 199,
    "source": "ats slug"
   },
   "Charles Schwab": {
@@ -437,7 +447,7 @@
   },
   "Pure Storage": {
    "feed": "greenhouse",
-   "open": 460,
+   "open": 463,
    "source": "ats slug"
   },
   "Extreme Networks": {
@@ -452,7 +462,7 @@
   },
   "Kaseya": {
    "feed": "greenhouse",
-   "open": 82,
+   "open": 81,
    "source": "ats slug"
   },
   "GE HealthCare": {
@@ -527,7 +537,7 @@
   },
   "Toast": {
    "feed": "greenhouse",
-   "open": 306,
+   "open": 305,
    "source": "ats slug"
   },
   "HubSpot": {
@@ -612,7 +622,7 @@
   },
   "Nasdaq": {
    "feed": "greenhouse",
-   "open": 136,
+   "open": 137,
    "source": "careers page"
   },
   "Moody's": {
@@ -738,14 +748,12 @@
   "Infor",
   "Intuit",
   "Microsoft",
-  "Omnissa",
   "Oracle",
   "PayPal",
   "Pegasystems",
   "Postman",
   "Rakuten India",
   "Samsung R&D Institute Bangalore",
-  "SAP Labs India",
   "Sprinklr",
   "Teradata",
   "Tricentis",
@@ -922,19 +930,17 @@
   "Confluent": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
   "Cornerstone OnDemand": "no address; browser failed (Error)",
   "Dell Technologies": "page read but no open job system recognised (probably script-only); browser found no job list",
-  "F5": "workday failed (HTTPError 429); discovery failed (HTTPError)",
+  "F5": "workday failed (HTTPError 429); page not readable (HTTPError)",
   "Google": "robots disallow",
   "Infor": "page not readable (HTTPError); browser found no job list",
   "Intuit": "discovery failed (PermissionError); browser failed (TimeoutError)",
   "Microsoft": "page read but no open job system recognised (probably script-only); browser found no job list",
-  "Omnissa": "workday failed (HTTPError 429); discovery failed (HTTPError)",
   "Oracle": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
   "PayPal": "no address; browser failed (Error)",
   "Pegasystems": "page not readable (HTTPError); browser found no job list",
   "Postman": "page not readable (HTTPError); browser found no job list",
   "Rakuten India": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Samsung R&D Institute Bangalore": "discovery failed (HTTPError); browser found no job list",
-  "SAP Labs India": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Sprinklr": "workday failed (HTTPError 429); careers page failed (HTTPError 429)",
   "Teradata": "page not readable (HTTPError); browser found no job list",
   "Tricentis": "workday failed (HTTPError 429); discovery failed (HTTPError)",
@@ -949,7 +955,7 @@
   "Yellow.ai": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Zluri": "page read but no open job system recognised (probably script-only); browser found no job list",
   "JPMorgan Chase": "page not readable (HTTPError); browser found no job list",
-  "Goldman Sachs": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
+  "Goldman Sachs": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Morgan Stanley": "robots disallow",
   "Wells Fargo": "workday failed (HTTPError 429); careers page failed (HTTPError 429)",
   "Bank of America (BofA Continuum India)": "workday failed (HTTPError 429); discovery failed (HTTPError)",
@@ -1062,13 +1068,13 @@
   "Deloitte (USI)": "robots disallow",
   "EY (GDS India)": "page read but no open job system recognised (probably script-only); browser found no job list"
  },
- "outside_target_new_dropped": 1,
- "run_utc": "2026-12-17T01:59:53.513046",
+ "outside_target_new_dropped": 0,
+ "run_utc": "2026-12-17T03:11:13.754900",
  "first_run_baseline": false,
  "totals": {
-  "companies_read": 137,
-  "open_jobs": 10537,
-  "open_matching": 43,
+  "companies_read": 139,
+  "open_jobs": 10585,
+  "open_matching": 44,
   "new": 6,
   "new_this_pull": 0,
   "new_with_description": 3,
