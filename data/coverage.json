@@ -87,7 +87,7 @@
   },
   "Amazon": {
    "feed": "amazon",
-   "open": 44,
+   "open": 45,
    "source": "careers page"
   },
   "Apple": {
@@ -102,12 +102,12 @@
   },
   "Commvault": {
    "feed": "greenhouse",
-   "open": 55,
+   "open": 56,
    "source": "ats slug"
   },
   "Databricks": {
    "feed": "greenhouse",
-   "open": 777,
+   "open": 779,
    "source": "ats slug"
   },
   "Eightfold AI": {
@@ -182,7 +182,7 @@
   },
   "Okta": {
    "feed": "greenhouse",
-   "open": 340,
+   "open": 338,
    "source": "ats slug"
   },
   "Palo Alto Networks": {
@@ -212,7 +212,7 @@
   },
   "Salesforce": {
    "feed": "workday",
-   "open": 158,
+   "open": 159,
    "source": "ats slug"
   },
   "ServiceNow": {
@@ -272,7 +272,7 @@
   },
   "Zscaler": {
    "feed": "greenhouse",
-   "open": 347,
+   "open": 345,
    "source": "ats slug"
   },
   "Acceldata": {
@@ -427,7 +427,7 @@
   },
   "Elastic": {
    "feed": "greenhouse",
-   "open": 316,
+   "open": 310,
    "source": "careers page"
   },
   "Couchbase": {
@@ -437,7 +437,7 @@
   },
   "Pure Storage": {
    "feed": "greenhouse",
-   "open": 461,
+   "open": 460,
    "source": "ats slug"
   },
   "Extreme Networks": {
@@ -512,7 +512,7 @@
   },
   "Fivetran": {
    "feed": "greenhouse",
-   "open": 171,
+   "open": 172,
    "source": "careers page"
   },
   "Dynatrace": {
@@ -527,7 +527,7 @@
   },
   "Toast": {
    "feed": "greenhouse",
-   "open": 308,
+   "open": 306,
    "source": "ats slug"
   },
   "HubSpot": {
@@ -588,6 +588,11 @@
   "Evernorth (Cigna)": {
    "feed": "phenom",
    "open": 50,
+   "source": "careers page"
+  },
+  "Optum (UnitedHealth Group)": {
+   "feed": "browser-links",
+   "open": 4,
    "source": "careers page"
   },
   "Elevance Health (Carelon)": {
@@ -835,7 +840,6 @@
   "Uni Cards",
   "Scapia",
   "Rupeek",
-  "Optum (UnitedHealth Group)",
   "Intercontinental Exchange (ICE)",
   "London Stock Exchange Group (LSEG)",
   "S&P Global",
@@ -895,7 +899,7 @@
   "Ninjacart": "discovery failed (HTTPError); browser found no job list",
   "Nykaa": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Ola / Krutrim": "no address; browser failed (Error)",
-  "Pine Labs": "page not readable (HTTPError); browser found no job list",
+  "Pine Labs": "page not readable (HTTPError); browser failed (TimeoutError)",
   "Rapido": "page read but no open job system recognised (probably script-only); browser found no job list",
   "ShareChat (Mohalla Tech)": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Spinny": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
@@ -945,7 +949,7 @@
   "Yellow.ai": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Zluri": "page read but no open job system recognised (probably script-only); browser found no job list",
   "JPMorgan Chase": "page not readable (HTTPError); browser found no job list",
-  "Goldman Sachs": "page read but no open job system recognised (probably script-only); browser found no job list",
+  "Goldman Sachs": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
   "Morgan Stanley": "robots disallow",
   "Wells Fargo": "workday failed (HTTPError 429); careers page failed (HTTPError 429)",
   "Bank of America (BofA Continuum India)": "workday failed (HTTPError 429); discovery failed (HTTPError)",
@@ -1025,7 +1029,6 @@
   "Uni Cards": "no address; browser failed (Error)",
   "Scapia": "no address; browser failed (Error)",
   "Rupeek": "no address; browser failed (Error)",
-  "Optum (UnitedHealth Group)": "discovery failed (HTTPError); browser found no job list",
   "Intercontinental Exchange (ICE)": "no address; browser failed (Error)",
   "London Stock Exchange Group (LSEG)": "workday failed (HTTPError 429); discovery failed (HTTPError)",
   "S&P Global": "no address; browser failed (Error)",
@@ -1059,12 +1062,12 @@
   "Deloitte (USI)": "robots disallow",
   "EY (GDS India)": "page read but no open job system recognised (probably script-only); browser found no job list"
  },
- "outside_target_new_dropped": 0,
- "run_utc": "2026-12-16T23:58:48.792899",
+ "outside_target_new_dropped": 1,
+ "run_utc": "2026-12-17T01:59:53.513046",
  "first_run_baseline": false,
  "totals": {
-  "companies_read": 136,
-  "open_jobs": 10540,
+  "companies_read": 137,
+  "open_jobs": 10537,
   "open_matching": 43,
   "new": 6,
   "new_this_pull": 0,
