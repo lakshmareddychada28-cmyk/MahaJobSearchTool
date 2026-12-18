@@ -52,7 +52,7 @@
   },
   "PhonePe": {
    "feed": "browser-json",
-   "open": 665,
+   "open": 664,
    "source": "careers page"
   },
   "Razorpay": {
@@ -107,7 +107,7 @@
   },
   "Databricks": {
    "feed": "greenhouse",
-   "open": 765,
+   "open": 762,
    "source": "ats slug"
   },
   "Eightfold AI": {
@@ -177,7 +177,7 @@
   },
   "Nutanix": {
    "feed": "browser-links",
-   "open": 50,
+   "open": 49,
    "source": "careers page"
   },
   "Okta": {
@@ -187,7 +187,7 @@
   },
   "Palo Alto Networks": {
    "feed": "browser-links",
-   "open": 7,
+   "open": 5,
    "source": "careers page"
   },
   "Poppulo": {
@@ -212,7 +212,7 @@
   },
   "Salesforce": {
    "feed": "workday",
-   "open": 158,
+   "open": 157,
    "source": "ats slug"
   },
   "SAP Labs India": {
@@ -257,7 +257,7 @@
   },
   "Twilio": {
    "feed": "greenhouse",
-   "open": 109,
+   "open": 108,
    "source": "ats slug"
   },
   "Visa": {
@@ -317,7 +317,7 @@
   },
   "Kong": {
    "feed": "ashby",
-   "open": 131,
+   "open": 132,
    "source": "ats slug"
   },
   "Level AI": {
@@ -352,7 +352,7 @@
   },
   "Capital One": {
    "feed": "workday",
-   "open": 207,
+   "open": 208,
    "source": "ats slug"
   },
   "Charles Schwab": {
@@ -452,7 +452,7 @@
   },
   "GE HealthCare": {
    "feed": "browser-links",
-   "open": 10,
+   "open": 9,
    "source": "careers page"
   },
   "Philips": {
@@ -502,12 +502,12 @@
   },
   "GitLab": {
    "feed": "greenhouse",
-   "open": 234,
+   "open": 233,
    "source": "ats slug"
   },
   "Fivetran": {
    "feed": "greenhouse",
-   "open": 174,
+   "open": 173,
    "source": "careers page"
   },
   "Dynatrace": {
@@ -522,7 +522,7 @@
   },
   "Toast": {
    "feed": "greenhouse",
-   "open": 304,
+   "open": 305,
    "source": "ats slug"
   },
   "HubSpot": {
@@ -587,7 +587,7 @@
   },
   "Optum (UnitedHealth Group)": {
    "feed": "browser-links",
-   "open": 4,
+   "open": 3,
    "source": "careers page"
   },
   "Elevance Health (Carelon)": {
@@ -891,7 +891,7 @@
   "Ninjacart": "discovery failed (HTTPError); browser found no job list",
   "Nykaa": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Ola / Krutrim": "no address; browser failed (Error)",
-  "Pine Labs": "page not readable (HTTPError); browser found no job list",
+  "Pine Labs": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Rapido": "page read but no open job system recognised (probably script-only); browser found no job list",
   "ShareChat (Mohalla Tech)": "page read but no open job system recognised (probably script-only); browser found no job list",
   "slice": "page read but no open job system recognised (probably script-only); browser found no job list",
@@ -1044,7 +1044,7 @@
   "Intel": "workday failed (HTTPError 429); careers page failed (HTTPError 429)",
   "AMD": "page not readable (URLError); browser failed (TimeoutError)",
   "Indeed": "page not readable (HTTPError); browser failed (TimeoutError)",
-  "Ericsson": "page not readable (HTTPError); browser found no job list",
+  "Ericsson": "page not readable (HTTPError); browser failed (TimeoutError)",
   "Nokia": "page read but no open job system recognised (probably script-only); browser found no job list",
   "LG Soft India": "no address; browser failed (Error)",
   "Tally Solutions": "page read but no open job system recognised (probably script-only); browser found no job list",
@@ -1057,11 +1057,11 @@
   "EY (GDS India)": "page read but no open job system recognised (probably script-only); browser found no job list"
  },
  "outside_target_new_dropped": 0,
- "run_utc": "2026-12-18T00:15:13.879060",
+ "run_utc": "2026-12-18T02:12:29.284466",
  "first_run_baseline": false,
  "totals": {
   "companies_read": 135,
-  "open_jobs": 9819,
+  "open_jobs": 9809,
   "open_matching": 42,
   "new": 5,
   "new_this_pull": 0,
