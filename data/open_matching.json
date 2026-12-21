@@ -306,6 +306,24 @@
   "desc": "Are you passionate about solving roadblocks & challenges faced by MSMEs in India? MSMEs contribute significantly to India\u2019s total GDP. 90% of India\u2019s ~$1 Trillion Retail Market is controlled by Micro, Small & Medium Enterprises (MSMEs). Which means ~$900B worth of commerce flows through these ~60M MSMEs in the form of shops/kiosks/homes, scattered all over the country. We at Khatabook, have a vision to empower MSMEs and help them increase their incomes. We have built a product that brings efficiency in MSME operations by providing them easy to use tools to manage their receivables, inventory and billing which creates transparency in their cash flow. Within the Khatabook platform, we have also enabled the facility to take loans for their short term working capital needs for select Khatabook users that are displaying good credit behavior. Our app has been downloaded over 100 Million times with a monthly active user base of 8 Million+ which are adding 220 Million+ transactions with a transaction value of $18 Billion. Why work with us? People are our biggest asset! At Khatabook, every one of us is a dynamic superstar. We have carefully bred an ecosystem which hires nothing but incredibly and exceptionally talented people who can dream, collaborate, experiment, and break new ground. We\u2019re a strong team that looks out for each other. Your role: We, at Khatabook, are looking for a passionate QA Engineer to ensure the quality, reliability, and performance of our mobile and API products. You\u2019ll be an integral part of the product lifecycle \u2014 from understanding features and writing test cases to identifying bugs and ensuring smooth releases. What would you do at Khatabook? Design and execute test cases for mobile applications (Android/iOS) and APIs. Perform functional, UI, regression, and negative testing for end-to-end product flows (e.g., OTP login, payments, search). Identify, document, and track bugs using tools like JIRA or Linear. Validate API responses, headers, and error codes using Postman or similar tools. Test app behavior under different network conditions (throttling, offline). Analyze crash logs, performance issues, and app compatibility across devices and OS versions. Collaborate with developers to debug production issues and suggest improvements. Contribute to test case documentation and regression suites. Support basic automation tasks (if applicable) and learn automation frameworks over time. What are we looking for? 3\u20134 years of experience in manual QA testing (mobile + API). Strong understanding of software testing methodologies and SDLC/STLC. Experience testing mobile apps on Android/iOS platforms. Hands-on experience with tools like Postman, Charles Proxy, ADB, and Android Studio. Familiarity with API concepts, HTTP methods, and JSON response validation. Basic understanding of test automation concepts (e.g., Appium, Selenium, Rest-Assured). Excellent analytical, debugging, and communication skills. Bachelor\u2019s degree in Computer Science, Engineering, or related field (preferred) . Nice to Have Exposure to CI/CD pipelines, mock servers, or API automation. Understanding of performance testing and app instrumentation. Ability to write simple code in Java/Python for small automation tasks."
  },
  {
+  "company": "Cashfree Payments",
+  "title": "SDET- 3",
+  "location": null,
+  "url": "https://www.cashfree.com/careers/",
+  "id": "Cashfree Payments|69459",
+  "posted": null,
+  "desc": ""
+ },
+ {
+  "company": "Cashfree Payments",
+  "title": "SDET-2",
+  "location": null,
+  "url": "https://www.cashfree.com/careers/",
+  "id": "Cashfree Payments|69461",
+  "posted": null,
+  "desc": ""
+ },
+ {
   "company": "Glance (InMobi group)",
   "title": "SDET II (Japan Market)",
   "location": "Bangalore, Karnataka, India",
