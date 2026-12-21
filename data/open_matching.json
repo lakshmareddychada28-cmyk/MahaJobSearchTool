@@ -18,6 +18,15 @@
   "desc": ""
  },
  {
+  "company": "slice",
+  "title": "SDET 1",
+  "location": null,
+  "url": "https://slice.bank.in/careers/open-positions",
+  "id": "slice|62178",
+  "posted": null,
+  "desc": ""
+ },
+ {
   "company": "Amazon",
   "title": "Quality Assurance Engineer I, Alexa Connectivity Devices",
   "location": "Bengaluru, Karnataka, IND",
@@ -243,48 +252,12 @@
   "desc": ""
  },
  {
-  "company": "Philips",
-  "title": "Software Quality Engineer",
-  "location": "Bangalore, Karnataka, India",
-  "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Software-Quality-Engineer_595240/apply?source=Philips_Career_Site",
-  "id": "Philips|595240",
-  "posted": "2026-12-16T00:00:00.000+0000",
-  "desc": "Job TitleSoftware Quality Engineer. Job Description. Job Title : Software Quality Engineer. Job Responsibilities. Facilitates the development, maintenance, and management of comprehensive software ..."
- },
- {
-  "company": "Philips",
-  "title": "Design Quality Engineer",
-  "location": "Bangalore, Karnataka, India",
-  "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Design-Quality-Engineer_594459/apply?source=Philips_Career_Site",
-  "id": "Philips|594459",
-  "posted": "2026-12-17T00:00:00.000+0000",
-  "desc": "Job TitleDesign Quality Engineer. Job Description. Job Title : Design Quality Engineer. Job Responsibilities. Facilitates the development, maintenance, and management of comprehensive software qual..."
- },
- {
-  "company": "Philips",
-  "title": "Design Quality Engineer",
-  "location": "Bangalore, Karnataka, India",
-  "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Design-Quality-Engineer_594395/apply?source=Philips_Career_Site",
-  "id": "Philips|594395",
-  "posted": "2026-12-17T00:00:00.000+0000",
-  "desc": "Job TitleDesign Quality Engineer. Job Description. Job Title: Design Quality Engineer. Job Responsibilities. Participates in the development and maintenance of comprehensive software quality docume..."
- },
- {
-  "company": "Philips",
-  "title": "Design Quality Engineer - Data Analytics",
-  "location": "Bangalore, Karnataka, India",
-  "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Design-Quality-Engineer---Data-Analytics_593207/apply?source=Philips_Career_Site",
-  "id": "Philips|593207",
-  "posted": "2026-12-16T00:00:00.000+0000",
-  "desc": "Job TitleDesign Quality Engineer - Data Analytics. Job Description. Job Title : Design Quality Engineer - Data Analytics. Role Summary. Responsible for analyzing post-market complaint and product p..."
- },
- {
   "company": "GitLab",
   "title": "Quality Assurance Engineer",
   "location": "Bangalore, India",
   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970804002",
   "id": "GitLab|8970804002",
-  "posted": "2026-12-21T03:57:42-05:00",
+  "posted": "2026-12-21T12:32:48-05:00",
   "desc": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. * Fortune 500\u00ae is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. An overview of this role As a Quality Assurance Engineer in Enterprise Technology and AI, you\u2019ll help ensure changes are ready to release. You\u2019ll use hands-on functional testing and automation to verify that business workflows still work end to end. You\u2019ll work with program teams and business stakeholders to flag risks early and make it clear what you tested and what still needs attention. Where artificial intelligence (AI) tools help with testing, you\u2019ll review their outputs before relying on them. What you\u2019ll do Review business requirements, process flows, configuration changes, and acceptance criteria to flag gaps, dependencies, and risks early. Build and maintain test scenarios, cases, and data, prioritizing coverage based on the risks of each change or release. Run functional, regression, exploratory, role-based access, and integration tests. Check that workflows work end to end and that data stays consistent across systems. Build and maintain automated tests for user interfaces, application programming interfaces (APIs), and integrations using the team\u2019s established tools and frameworks. Document test results and evidence, report defects with clear steps to reproduce them, and work with business teams, business systems analysts, and developers to resolve issues and verify fixes. Keep test documentation current and accessible in qTest. Share how many of the planned high-risk workflows you\u2019ve tested, how many defects are still open, and what risks remain so teams can make release decisions asynchronously. Use AI-assisted tools where appropriate to design tests, analyze regressions and logs, and summarize defects. Verify their outputs and keep the work traceable and subject to human review. What you\u2019ll bring Hands-on experience with functional testing and test automation for enterprise business applications such as Salesforce, Zuora, or NetSuite. Experience validating end-to-end workflows across connected systems, including how integrations behave and whether data stays consistent. Ability to turn requirements into prioritized tests that cover expected behavior, failure cases, and edge cases. Familiarity with API testing and using logs or other evidence to investigate unexpected results. Clear written communication, including concise test documentation and defect reports that help others reproduce and resolve issues. A collaborative, detail-oriented approach to working with technical and non-technical partners. Experience using AI-assisted testing tools and verifying their outputs before relying on them. About the team Enterprise Technology supports GitLab\u2019s critical business applications, including Salesforce, Zuora, NetSuite, and related systems. You\u2019ll work with Enterprise Applications and partners across Sales, Marketing, Customer Experience, and Operations to deliver new capabilities while keeping production systems reliable, secure, and compliant. The team works remotely across regions and collaborates asynchronously, sharing progress and risks openly. How GitLab Supports Full-Time Employees Benefits to support your health, finances, and well-being Flexible Paid Time Off&nbsp; Team Member Resource Groups Equity Compensation &amp; Employee Stock Purchase Plan Growth and Development Fund Parental Leave &nbsp; Please note that we welcome interest from candidates with varying levels of experience; many successful candidates do not meet every single requirement. Additionally, studies have shown that people from underrepresented groups are less likely to apply to a job unless they meet every single qualification. If you're excited about this role, please apply and allow our recruiters to assess your application. Country Hiring Guidelines: GitLab hires new team members in countries around the world. All of our roles are remote, however some roles may carry specific location-based eligibility requirements. Our Talent Acquisition team can help answer any questions about location after starting the recruiting process.&nbsp;&nbsp; Privacy Policy: Please review our Recruitment Privacy Policy. Your privacy is important to us. GitLab is proud to be an equal opportunity workplace and is an affirmative action employer. GitLab\u2019s policies and practices relating to recruitment, employment, career development and advancement, promotion, and retirement are based solely on merit, regardless of race, color, religion, ancestry, sex (including pregnancy, lactation, sexual orientation, gender identity, or gender expression), national origin, age, citizenship, marital status, mental or physical disability, genetic information (including family medical history), dischar"
  },
  {
