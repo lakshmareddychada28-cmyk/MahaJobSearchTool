@@ -234,6 +234,16 @@
   "desc": ""
  },
  {
+  "company": "Hitachi Vantara",
+  "title": "Quality Engineer Internship",
+  "location": null,
+  "url": "https://careers.hitachi.com/quality-engineer-internship/job/R0150183",
+  "id": "Hitachi Vantara|https://careers.hitachi.com/quality-engineer-internship/job/R0150183",
+  "posted": null,
+  "desc": "",
+  "first_seen": "2026-12-22T17:36:47.619667"
+ },
+ {
   "company": "GE HealthCare",
   "title": "Test Automation Engineer",
   "location": null,
@@ -284,7 +294,7 @@
   "location": "Bangalore, India",
   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970804002",
   "id": "GitLab|8970804002",
-  "posted": "2026-12-21T12:32:48-05:00",
+  "posted": "2026-12-22T11:46:57-05:00",
   "desc": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. * Fortune 500\u00ae is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. An overview of this role As a Quality Assurance Engineer in Enterprise Technology and AI, you\u2019ll help ensure changes are ready to release. You\u2019ll use hands-on functional testing and automation to verify that business workflows still work end to end. You\u2019ll work with program teams and business stakeholders to flag risks early and make it clear what you tested and what still needs attention. Where artificial intelligence (AI) tools help with testing, you\u2019ll review their outputs before relying on them. What you\u2019ll do Review business requirements, process flows, configuration changes, and acceptance criteria to flag gaps, dependencies, and risks early. Build and maintain test scenarios, cases, and data, prioritizing coverage based on the risks of each change or release. Run functional, regression, exploratory, role-based access, and integration tests. Check that workflows work end to end and that data stays consistent across systems. Build and maintain automated tests for user interfaces, application programming interfaces (APIs), and integrations using the team\u2019s established tools and frameworks. Document test results and evidence, report defects with clear steps to reproduce them, and work with business teams, business systems analysts, and developers to resolve issues and verify fixes. Keep test documentation current and accessible in qTest. Share how many of the planned high-risk workflows you\u2019ve tested, how many defects are still open, and what risks remain so teams can make release decisions asynchronously. Use AI-assisted tools where appropriate to design tests, analyze regressions and logs, and summarize defects. Verify their outputs and keep the work traceable and subject to human review. What you\u2019ll bring Hands-on experience with functional testing and test automation for enterprise business applications such as Salesforce, Zuora, or NetSuite. Experience validating end-to-end workflows across connected systems, including how integrations behave and whether data stays consistent. Ability to turn requirements into prioritized tests that cover expected behavior, failure cases, and edge cases. Familiarity with API testing and using logs or other evidence to investigate unexpected results. Clear written communication, including concise test documentation and defect reports that help others reproduce and resolve issues. A collaborative, detail-oriented approach to working with technical and non-technical partners. Experience using AI-assisted testing tools and verifying their outputs before relying on them. About the team Enterprise Technology supports GitLab\u2019s critical business applications, including Salesforce, Zuora, NetSuite, and related systems. You\u2019ll work with Enterprise Applications and partners across Sales, Marketing, Customer Experience, and Operations to deliver new capabilities while keeping production systems reliable, secure, and compliant. The team works remotely across regions and collaborates asynchronously, sharing progress and risks openly. How GitLab Supports Full-Time Employees Benefits to support your health, finances, and well-being Flexible Paid Time Off&nbsp; Team Member Resource Groups Equity Compensation &amp; Employee Stock Purchase Plan Growth and Development Fund Parental Leave &nbsp; Please note that we welcome interest from candidates with varying levels of experience; many successful candidates do not meet every single requirement. Additionally, studies have shown that people from underrepresented groups are less likely to apply to a job unless they meet every single qualification. If you're excited about this role, please apply and allow our recruiters to assess your application. Country Hiring Guidelines: GitLab hires new team members in countries around the world. All of our roles are remote, however some roles may carry specific location-based eligibility requirements. Our Talent Acquisition team can help answer any questions about location after starting the recruiting process.&nbsp;&nbsp; Privacy Policy: Please review our Recruitment Privacy Policy. Your privacy is important to us. GitLab is proud to be an equal opportunity workplace and is an affirmative action employer. GitLab\u2019s policies and practices relating to recruitment, employment, career development and advancement, promotion, and retirement are based solely on merit, regardless of race, color, religion, ancestry, sex (including pregnancy, lactation, sexual orientation, gender identity, or gender expression), national origin, age, citizenship, marital status, mental or physical disability, genetic information (including family medical history), dischar"
  },
  {
@@ -358,15 +368,5 @@
   "id": "PwC (Acceleration Centers India)|777031WD",
   "posted": "2026-12-02T00:00:00.000+0000",
   "desc": "We are looking for a Quality Analyst to support anti-money laundering and sanctions compliance within our Advisory practice. You will evaluate transaction monitoring records and regulatory reporting, using data analysis to identify process improvements. Ideal for candidates with at least three years' experience and a Bachelor's degree, strong communication skills, and a keen interest in financial crime controls."
- },
- {
-  "company": "PwC (Acceleration Centers India)",
-  "title": "Software Quality Assurance-  Associate 2",
-  "location": "Bangalore, Karn\u0101taka, India",
-  "url": "https://jobs-ta.pwc.com/job/769954WD",
-  "id": "PwC (Acceleration Centers India)|769954WD",
-  "posted": "2026-12-22T00:00:00.000+0000",
-  "desc": "Join us as a Software Quality Assurance Associate and support risk and compliance testing for diverse client engagements. Contribute to quality assurance activities, review requirements, and collaborate with global teams. Ideal for candidates with at least 4 years' experience and a Bachelor's degree, seeking hands-on learning in a dynamic environment.",
-  "first_seen": "2026-12-22T11:12:54.671118"
  }
 ]
