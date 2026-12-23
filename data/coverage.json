@@ -92,7 +92,7 @@
   },
   "Amazon": {
    "feed": "amazon",
-   "open": 45,
+   "open": 44,
    "source": "careers page"
   },
   "Apple": {
@@ -107,12 +107,12 @@
   },
   "Commvault": {
    "feed": "greenhouse",
-   "open": 51,
+   "open": 52,
    "source": "ats slug"
   },
   "Databricks": {
    "feed": "greenhouse",
-   "open": 726,
+   "open": 725,
    "source": "ats slug"
   },
   "Eightfold AI": {
@@ -187,12 +187,7 @@
   },
   "Okta": {
    "feed": "greenhouse",
-   "open": 327,
-   "source": "ats slug"
-  },
-  "Omnissa": {
-   "feed": "workday",
-   "open": 33,
+   "open": 326,
    "source": "ats slug"
   },
   "Palo Alto Networks": {
@@ -282,7 +277,7 @@
   },
   "Zscaler": {
    "feed": "greenhouse",
-   "open": 322,
+   "open": 320,
    "source": "ats slug"
   },
   "Acceldata": {
@@ -312,7 +307,7 @@
   },
   "Jeeves": {
    "feed": "lever",
-   "open": 90,
+   "open": 94,
    "source": "ats slug"
   },
   "JumpCloud": {
@@ -362,7 +357,7 @@
   },
   "Capital One": {
    "feed": "workday",
-   "open": 205,
+   "open": 204,
    "source": "ats slug"
   },
   "Charles Schwab": {
@@ -402,7 +397,7 @@
   },
   "Model N": {
    "feed": "lever",
-   "open": 8,
+   "open": 9,
    "source": "ats slug"
   },
   "Ivanti": {
@@ -432,12 +427,12 @@
   },
   "Elastic": {
    "feed": "greenhouse",
-   "open": 317,
+   "open": 315,
    "source": "careers page"
   },
   "Couchbase": {
    "feed": "greenhouse",
-   "open": 20,
+   "open": 21,
    "source": "ats slug"
   },
   "Pure Storage": {
@@ -452,7 +447,7 @@
   },
   "Hitachi Vantara": {
    "feed": "browser-links",
-   "open": 7,
+   "open": 4,
    "source": "careers page"
   },
   "Kaseya": {
@@ -497,7 +492,7 @@
   },
   "Smartsheet": {
    "feed": "greenhouse",
-   "open": 75,
+   "open": 76,
    "source": "ats slug"
   },
   "Harness": {
@@ -512,7 +507,7 @@
   },
   "GitLab": {
    "feed": "greenhouse",
-   "open": 238,
+   "open": 240,
    "source": "ats slug"
   },
   "Fivetran": {
@@ -532,7 +527,7 @@
   },
   "Toast": {
    "feed": "greenhouse",
-   "open": 312,
+   "open": 314,
    "source": "ats slug"
   },
   "HubSpot": {
@@ -742,6 +737,7 @@
   "Infor",
   "Intuit",
   "Microsoft",
+  "Omnissa",
   "Oracle",
   "PayPal",
   "Pegasystems",
@@ -930,6 +926,7 @@
   "Infor": "page not readable (HTTPError); browser found no job list",
   "Intuit": "discovery failed (PermissionError); browser failed (TimeoutError)",
   "Microsoft": "page read but no open job system recognised (probably script-only); browser found no job list",
+  "Omnissa": "workday failed (HTTPError 429); discovery failed (HTTPError)",
   "Oracle": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
   "PayPal": "no address; browser failed (Error)",
   "Pegasystems": "page not readable (HTTPError); browser found no job list",
@@ -1066,11 +1063,11 @@
   "EY (GDS India)": "page read but no open job system recognised (probably script-only); browser found no job list"
  },
  "outside_target_new_dropped": 0,
- "run_utc": "2026-12-23T20:15:57.725354",
+ "run_utc": "2026-12-23T22:36:38.498856",
  "first_run_baseline": false,
  "totals": {
-  "companies_read": 138,
-  "open_jobs": 9335,
+  "companies_read": 137,
+  "open_jobs": 9303,
   "open_matching": 40,
   "new": 4,
   "new_this_pull": 0,
