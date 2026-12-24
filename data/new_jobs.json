@@ -1,5 +1,15 @@
 [
  {
+  "company": "Arcesium",
+  "title": "Software Engineer - Test Engineering",
+  "location": "Hyderabad, Gurugram",
+  "url": "https://job-boards.greenhouse.io/arcesiumllc/jobs/4853118007",
+  "id": "Arcesium|4853118007",
+  "posted": "2026-12-24T05:12:15-05:00",
+  "desc": "&nbsp; Company Overview Arcesium is a global financial technology firm that solves complex data-driven challenges faced by some of the world\u2019s most sophisticated financial institutions. We constantly innovate our platform and capabilities to meet tomorrow\u2019s challenges, anticipate the risks our clients encounter, and design advanced solutions to help our clients achieve transformational business outcomes. &nbsp;&nbsp; Financial technology is a high-growth industry as change and innovation continue to disrupt the status-quo and prompt major transformation. Arcesium is at a particularly interesting time in our own growth as we look to leverage our successfully established market position and expand operations in pursuit of strategic new business opportunities. We value intellectual curiosity, proactive ownership, and collaboration with colleagues, and we empower you to meaningfully contribute from day one and accelerate your professional development. We are looking for a Software Test Engineer with 0.6 to 2 years of experience for our Test Engineering team. What you\u2019ll do: You will be responsible for testing a variety of products, including complex financial systems and sophisticated workflow systems. The team carries out a variety of tests, including functional, performance, and security tests using a combination of manual and automated testing. They employ off-the-shelf test automation and performance testing tools, as well as in-house proprietary test automation frameworks. What you\u2019ll need: A bachelor\u2019s degree in computer science or a related discipline. The ideal candidate should have software development/test experience with designing, developing, managing, and shipping products and have excellent coding and debugging skills Strong understanding of various testing methodologies including function, automation, performance, and API testing. Strong fundamentals in Algorithms, Data Structure, operating systems, databases Exposure to Selenium/RC Exposure of CI (Jenkins, Bamboo, etc) tools Exposure to JIRA or related tools. &nbsp; &nbsp; Recruiting Security Emails from genuine Arcesium recruiters who are employees of the company will always come from the @arcesium.com domain. In some cases, you may also be contacted by independent search firms engaged to recruit on our behalf; emails from their employees should always come from their firm's applicable domain. We'll never ask for your banking information or any payment as part of the recruiting process. If something seems off or you're contacted by an unexpected third party, please reach out to us at careers@arcesium.com (US/UK), &nbsp; careers-india@arcesium.com (India) or careers-europe@arcesium.com (Portugal/Sweden) .&nbsp; Arcesium is an equal opportunity employer.",
+  "first_seen": "2026-12-24T11:22:49.068824"
+ },
+ {
   "company": "Salesforce",
   "title": "Software Engineering SMTS-SDET",
   "location": "India - Bangalore",
@@ -18,15 +28,5 @@
   "posted": null,
   "desc": "",
   "first_seen": "2026-12-22T17:36:47.619667"
- },
- {
-  "company": "PwC (Acceleration Centers India)",
-  "title": "Software Quality Assurance-  Associate 2",
-  "location": "Bangalore, Karn\u0101taka, India",
-  "url": "https://jobs-ta.pwc.com/job/769954WD",
-  "id": "PwC (Acceleration Centers India)|769954WD",
-  "posted": "2026-12-22T00:00:00.000+0000",
-  "desc": "Join us as a Software Quality Assurance Associate and support risk and compliance testing for diverse client engagements. Contribute to quality assurance activities, review requirements, and collaborate with global teams. Ideal for candidates with at least 4 years' experience and a Bachelor's degree, seeking hands-on learning in a dynamic environment.",
-  "first_seen": "2026-12-22T11:12:54.671118"
  }
 ]
