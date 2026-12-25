@@ -75,11 +75,6 @@
    "open": 100,
    "source": "careers page"
   },
-  "upGrad": {
-   "feed": "browser-json",
-   "open": 3,
-   "source": "careers page"
-  },
   "Whatfix": {
    "feed": "browser-json",
    "open": 16,
@@ -187,7 +182,7 @@
   },
   "Nutanix": {
    "feed": "browser-links",
-   "open": 52,
+   "open": 53,
    "source": "careers page"
   },
   "Okta": {
@@ -197,7 +192,7 @@
   },
   "Palo Alto Networks": {
    "feed": "browser-links",
-   "open": 6,
+   "open": 5,
    "source": "careers page"
   },
   "Poppulo": {
@@ -706,6 +701,7 @@
   "Udaan",
   "Unacademy",
   "Uniphore",
+  "upGrad",
   "Upstox",
   "Zepto",
   "Zerodha",
@@ -897,6 +893,7 @@
   "Udaan": "page not readable (URLError); browser failed (TimeoutError)",
   "Unacademy": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
   "Uniphore": "page not readable (HTTPError); browser found no job list",
+  "upGrad": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Upstox": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Zepto": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Zerodha": "page read but no open job system recognised (probably script-only); browser found no job list",
@@ -1057,12 +1054,12 @@
   "EY (GDS India)": "page read but no open job system recognised (probably script-only); browser found no job list"
  },
  "outside_target_new_dropped": 0,
- "run_utc": "2026-12-25T17:17:22.027616",
+ "run_utc": "2026-12-25T19:59:52.093417",
  "first_run_baseline": false,
  "totals": {
-  "companies_read": 135,
-  "open_jobs": 9174,
-  "open_matching": 36,
+  "companies_read": 134,
+  "open_jobs": 9171,
+  "open_matching": 37,
   "new": 1,
   "new_this_pull": 0,
   "new_with_description": 1,
