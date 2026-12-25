@@ -52,7 +52,7 @@
   },
   "PhonePe": {
    "feed": "browser-json",
-   "open": 186,
+   "open": 234,
    "source": "careers page"
   },
   "Razorpay": {
@@ -190,6 +190,11 @@
    "open": 317,
    "source": "ats slug"
   },
+  "Omnissa": {
+   "feed": "workday",
+   "open": 33,
+   "source": "ats slug"
+  },
   "Palo Alto Networks": {
    "feed": "browser-links",
    "open": 6,
@@ -244,6 +249,11 @@
    "feed": "ashby",
    "open": 45,
    "source": "ats slug"
+  },
+  "Thomson Reuters": {
+   "feed": "browser-json",
+   "open": 268,
+   "source": "careers page"
   },
   "ThoughtSpot": {
    "feed": "browser-json",
@@ -722,7 +732,6 @@
   "Infor",
   "Intuit",
   "Microsoft",
-  "Omnissa",
   "Oracle",
   "PayPal",
   "Pegasystems",
@@ -732,7 +741,6 @@
   "SAP Labs India",
   "Sprinklr",
   "Teradata",
-  "Thomson Reuters",
   "Tricentis",
   "Uber",
   "Walmart Global Tech India",
@@ -914,7 +922,6 @@
   "Infor": "page not readable (HTTPError); browser found no job list",
   "Intuit": "discovery failed (PermissionError); browser failed (TimeoutError)",
   "Microsoft": "page read but no open job system recognised (probably script-only); browser found no job list",
-  "Omnissa": "workday failed (HTTPError 429); discovery failed (HTTPError)",
   "Oracle": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
   "PayPal": "no address; browser failed (Error)",
   "Pegasystems": "page not readable (HTTPError); browser found no job list",
@@ -924,7 +931,6 @@
   "SAP Labs India": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Sprinklr": "workday failed (HTTPError 429); careers page failed (HTTPError 429)",
   "Teradata": "page not readable (HTTPError); browser found no job list",
-  "Thomson Reuters": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
   "Tricentis": "workday failed (HTTPError 429); discovery failed (HTTPError)",
   "Uber": "page not readable (HTTPError); browser found no job list",
   "Walmart Global Tech India": "page not readable (URLError); browser failed (Error)",
@@ -1054,12 +1060,12 @@
   "EY (GDS India)": "page read but no open job system recognised (probably script-only); browser found no job list"
  },
  "outside_target_new_dropped": 0,
- "run_utc": "2026-12-25T00:59:27.320948",
+ "run_utc": "2026-12-25T03:17:02.440420",
  "first_run_baseline": false,
  "totals": {
-  "companies_read": 134,
-  "open_jobs": 8926,
-  "open_matching": 39,
+  "companies_read": 136,
+  "open_jobs": 9275,
+  "open_matching": 36,
   "new": 2,
   "new_this_pull": 0,
   "new_with_description": 2,
