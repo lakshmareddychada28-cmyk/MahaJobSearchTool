@@ -57,7 +57,7 @@
   },
   "Razorpay": {
    "feed": "greenhouse",
-   "open": 20,
+   "open": 19,
    "source": "ats slug"
   },
   "slice": {
@@ -73,6 +73,11 @@
   "Swiggy": {
    "feed": "smartrecruiters",
    "open": 100,
+   "source": "careers page"
+  },
+  "upGrad": {
+   "feed": "browser-json",
+   "open": 3,
    "source": "careers page"
   },
   "Whatfix": {
@@ -112,7 +117,7 @@
   },
   "Databricks": {
    "feed": "greenhouse",
-   "open": 719,
+   "open": 716,
    "source": "ats slug"
   },
   "Eightfold AI": {
@@ -127,7 +132,7 @@
   },
   "Expedia Group": {
    "feed": "workday",
-   "open": 58,
+   "open": 56,
    "source": "ats slug"
   },
   "Experian": {
@@ -177,7 +182,7 @@
   },
   "New Relic": {
    "feed": "greenhouse",
-   "open": 34,
+   "open": 33,
    "source": "ats slug"
   },
   "Nutanix": {
@@ -187,7 +192,12 @@
   },
   "Okta": {
    "feed": "greenhouse",
-   "open": 314,
+   "open": 313,
+   "source": "ats slug"
+  },
+  "Omnissa": {
+   "feed": "workday",
+   "open": 33,
    "source": "ats slug"
   },
   "Palo Alto Networks": {
@@ -272,7 +282,7 @@
   },
   "Zscaler": {
    "feed": "greenhouse",
-   "open": 320,
+   "open": 319,
    "source": "ats slug"
   },
   "Acceldata": {
@@ -307,7 +317,7 @@
   },
   "JumpCloud": {
    "feed": "lever",
-   "open": 29,
+   "open": 28,
    "source": "ats slug"
   },
   "Kong": {
@@ -370,6 +380,11 @@
    "open": 14,
    "source": "careers page"
   },
+  "Aon": {
+   "feed": "browser-json",
+   "open": 24,
+   "source": "careers page"
+  },
   "Gainsight": {
    "feed": "ashby",
    "open": 28,
@@ -412,7 +427,7 @@
   },
   "Elastic": {
    "feed": "greenhouse",
-   "open": 316,
+   "open": 315,
    "source": "careers page"
   },
   "Couchbase": {
@@ -422,7 +437,7 @@
   },
   "Pure Storage": {
    "feed": "greenhouse",
-   "open": 454,
+   "open": 456,
    "source": "ats slug"
   },
   "Extreme Networks": {
@@ -432,7 +447,7 @@
   },
   "Hitachi Vantara": {
    "feed": "browser-links",
-   "open": 8,
+   "open": 10,
    "source": "careers page"
   },
   "Kaseya": {
@@ -472,7 +487,7 @@
   },
   "Celonis": {
    "feed": "greenhouse",
-   "open": 249,
+   "open": 255,
    "source": "ats slug"
   },
   "Smartsheet": {
@@ -547,7 +562,7 @@
   },
   "Paytm": {
    "feed": "lever",
-   "open": 188,
+   "open": 187,
    "source": "ats slug"
   },
   "Khatabook": {
@@ -637,7 +652,7 @@
   },
   "Blue Yonder": {
    "feed": "phenom",
-   "open": 45,
+   "open": 44,
    "source": "careers page"
   },
   "Skillsoft (SumTotal)": {
@@ -701,7 +716,6 @@
   "Udaan",
   "Unacademy",
   "Uniphore",
-  "upGrad",
   "Upstox",
   "Zepto",
   "Zerodha",
@@ -722,7 +736,6 @@
   "Infor",
   "Intuit",
   "Microsoft",
-  "Omnissa",
   "Oracle",
   "PayPal",
   "Pegasystems",
@@ -775,7 +788,6 @@
   "MassMutual",
   "Principal Global Services",
   "Marsh McLennan",
-  "Aon",
   "Arthur J. Gallagher",
   "Sun Life",
   "Nationwide",
@@ -893,7 +905,6 @@
   "Udaan": "page not readable (URLError); browser failed (TimeoutError)",
   "Unacademy": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
   "Uniphore": "page not readable (HTTPError); browser found no job list",
-  "upGrad": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Upstox": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Zepto": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Zerodha": "page read but no open job system recognised (probably script-only); browser found no job list",
@@ -914,7 +925,6 @@
   "Infor": "page not readable (HTTPError); browser found no job list",
   "Intuit": "discovery failed (PermissionError); browser failed (TimeoutError)",
   "Microsoft": "page read but no open job system recognised (probably script-only); browser found no job list",
-  "Omnissa": "workday failed (HTTPError 429); discovery failed (HTTPError)",
   "Oracle": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
   "PayPal": "no address; browser failed (Error)",
   "Pegasystems": "page not readable (HTTPError); browser found no job list",
@@ -967,7 +977,6 @@
   "MassMutual": "no address; browser failed (Error)",
   "Principal Global Services": "page not readable (URLError); browser failed (Error)",
   "Marsh McLennan": "page not readable (HTTPError); browser found no job list",
-  "Aon": "page not readable (InvalidURL); browser found no job list",
   "Arthur J. Gallagher": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Sun Life": "page not readable (HTTPError); browser found no job list",
   "Nationwide": "discovery failed (HTTPError); browser failed (TimeoutError)",
@@ -1054,15 +1063,15 @@
   "EY (GDS India)": "page read but no open job system recognised (probably script-only); browser found no job list"
  },
  "outside_target_new_dropped": 0,
- "run_utc": "2026-12-25T19:59:52.093417",
+ "run_utc": "2026-12-27T22:05:56.977408",
  "first_run_baseline": false,
  "totals": {
-  "companies_read": 134,
-  "open_jobs": 9171,
+  "companies_read": 137,
+  "open_jobs": 9228,
   "open_matching": 37,
-  "new": 1,
+  "new": 0,
   "new_this_pull": 0,
-  "new_with_description": 1,
+  "new_with_description": 0,
   "backlog_this_run": 0
  }
 }
