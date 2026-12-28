@@ -10,11 +10,6 @@
    "open": 15,
    "source": "ats slug"
   },
-  "Exotel": {
-   "feed": "browser-json",
-   "open": 38,
-   "source": "careers page"
-  },
   "Freshworks": {
    "feed": "smartrecruiters",
    "open": 100,
@@ -27,7 +22,7 @@
   },
   "HighRadius": {
    "feed": "greenhouse",
-   "open": 61,
+   "open": 60,
    "source": "careers page"
   },
   "InMobi": {
@@ -42,7 +37,7 @@
   },
   "Meesho": {
    "feed": "lever",
-   "open": 63,
+   "open": 60,
    "source": "ats slug"
   },
   "Mindtickle": {
@@ -52,12 +47,12 @@
   },
   "PhonePe": {
    "feed": "browser-json",
-   "open": 234,
+   "open": 185,
    "source": "careers page"
   },
   "Razorpay": {
    "feed": "greenhouse",
-   "open": 19,
+   "open": 20,
    "source": "ats slug"
   },
   "slice": {
@@ -73,11 +68,6 @@
   "Swiggy": {
    "feed": "smartrecruiters",
    "open": 100,
-   "source": "careers page"
-  },
-  "upGrad": {
-   "feed": "browser-json",
-   "open": 3,
    "source": "careers page"
   },
   "Whatfix": {
@@ -117,13 +107,8 @@
   },
   "Databricks": {
    "feed": "greenhouse",
-   "open": 716,
+   "open": 715,
    "source": "ats slug"
-  },
-  "Eightfold AI": {
-   "feed": "browser-json",
-   "open": 25,
-   "source": "careers page"
   },
   "Electronic Arts": {
    "feed": "browser-links",
@@ -132,7 +117,7 @@
   },
   "Expedia Group": {
    "feed": "workday",
-   "open": 56,
+   "open": 55,
    "source": "ats slug"
   },
   "Experian": {
@@ -182,12 +167,12 @@
   },
   "New Relic": {
    "feed": "greenhouse",
-   "open": 33,
+   "open": 34,
    "source": "ats slug"
   },
   "Nutanix": {
    "feed": "browser-links",
-   "open": 53,
+   "open": 49,
    "source": "careers page"
   },
   "Okta": {
@@ -227,8 +212,13 @@
   },
   "Salesforce": {
    "feed": "workday",
-   "open": 134,
+   "open": 136,
    "source": "ats slug"
+  },
+  "SAP Labs India": {
+   "feed": "browser-links",
+   "open": 3,
+   "source": "careers page"
   },
   "ServiceNow": {
    "feed": "smartrecruiters",
@@ -240,25 +230,25 @@
    "open": 9,
    "source": "ats slug"
   },
-  "Sprinklr": {
-   "feed": "workday",
-   "open": 31,
-   "source": "ats slug"
-  },
   "Sumo Logic": {
    "feed": "greenhouse",
    "open": 26,
    "source": "ats slug"
   },
   "Synopsys": {
-   "feed": "browser-json",
-   "open": 232,
+   "feed": "browser-links",
+   "open": 17,
    "source": "careers page"
   },
   "Tekion": {
    "feed": "ashby",
    "open": 45,
    "source": "ats slug"
+  },
+  "Thomson Reuters": {
+   "feed": "browser-json",
+   "open": 10,
+   "source": "careers page"
   },
   "ThoughtSpot": {
    "feed": "browser-json",
@@ -282,7 +272,7 @@
   },
   "Zscaler": {
    "feed": "greenhouse",
-   "open": 319,
+   "open": 315,
    "source": "ats slug"
   },
   "Acceldata": {
@@ -307,7 +297,7 @@
   },
   "HighLevel": {
    "feed": "lever",
-   "open": 79,
+   "open": 80,
    "source": "ats slug"
   },
   "Jeeves": {
@@ -355,6 +345,11 @@
    "open": 11,
    "source": "ats slug"
   },
+  "JPMorgan Chase": {
+   "feed": "browser-json",
+   "open": 40,
+   "source": "careers page"
+  },
   "Capital One": {
    "feed": "workday",
    "open": 206,
@@ -373,16 +368,6 @@
   "MetLife": {
    "feed": "browser-json",
    "open": 3,
-   "source": "careers page"
-  },
-  "Allstate": {
-   "feed": "browser-json",
-   "open": 14,
-   "source": "careers page"
-  },
-  "Aon": {
-   "feed": "browser-json",
-   "open": 24,
    "source": "careers page"
   },
   "Gainsight": {
@@ -447,7 +432,7 @@
   },
   "Hitachi Vantara": {
    "feed": "browser-links",
-   "open": 10,
+   "open": 9,
    "source": "careers page"
   },
   "Kaseya": {
@@ -457,7 +442,7 @@
   },
   "GE HealthCare": {
    "feed": "browser-links",
-   "open": 5,
+   "open": 4,
    "source": "careers page"
   },
   "Philips": {
@@ -502,22 +487,17 @@
   },
   "JFrog": {
    "feed": "greenhouse",
-   "open": 85,
+   "open": 87,
    "source": "careers page"
   },
   "GitLab": {
    "feed": "greenhouse",
-   "open": 246,
+   "open": 245,
    "source": "ats slug"
   },
   "Fivetran": {
    "feed": "greenhouse",
    "open": 170,
-   "source": "careers page"
-  },
-  "Dynatrace": {
-   "feed": "browser-json",
-   "open": 128,
    "source": "careers page"
   },
   "Simpplr": {
@@ -527,7 +507,7 @@
   },
   "Toast": {
    "feed": "greenhouse",
-   "open": 306,
+   "open": 305,
    "source": "ats slug"
   },
   "HubSpot": {
@@ -552,7 +532,7 @@
   },
   "Wingify (VWO)": {
    "feed": "browser-json",
-   "open": 28,
+   "open": 4,
    "source": "careers page"
   },
   "NielsenIQ": {
@@ -630,11 +610,6 @@
    "open": 42,
    "source": "ats slug"
   },
-  "BlackRock": {
-   "feed": "browser-json",
-   "open": 9,
-   "source": "careers page"
-  },
   "Paysafe": {
    "feed": "browser-json",
    "open": 64,
@@ -695,6 +670,7 @@
   "Darwinbox",
   "Delhivery",
   "Eternal (Zomato / Blinkit)",
+  "Exotel",
   "Flipkart",
   "Games24x7",
   "Go Digit Insurance",
@@ -716,6 +692,7 @@
   "Udaan",
   "Unacademy",
   "Uniphore",
+  "upGrad",
   "Upstox",
   "Zepto",
   "Zerodha",
@@ -731,6 +708,7 @@
   "Confluent",
   "Cornerstone OnDemand",
   "Dell Technologies",
+  "Eightfold AI",
   "F5",
   "Google",
   "Infor",
@@ -742,9 +720,8 @@
   "Postman",
   "Rakuten India",
   "Samsung R&D Institute Bangalore",
-  "SAP Labs India",
+  "Sprinklr",
   "Teradata",
-  "Thomson Reuters",
   "Tricentis",
   "Uber",
   "Walmart Global Tech India",
@@ -757,7 +734,6 @@
   "Ultrahuman",
   "Yellow.ai",
   "Zluri",
-  "JPMorgan Chase",
   "Goldman Sachs",
   "Morgan Stanley",
   "Wells Fargo",
@@ -787,7 +763,9 @@
   "The Hartford",
   "MassMutual",
   "Principal Global Services",
+  "Allstate",
   "Marsh McLennan",
+  "Aon",
   "Arthur J. Gallagher",
   "Sun Life",
   "Nationwide",
@@ -807,6 +785,7 @@
   "Phenom (Phenom People)",
   "SS&C Blue Prism",
   "Clari",
+  "Dynatrace",
   "Plivo",
   "Hiver",
   "Deel",
@@ -847,6 +826,7 @@
   "Fiserv",
   "DBS Tech India",
   "D. E. Shaw India",
+  "BlackRock",
   "TransUnion",
   "Citizens Financial Group",
   "Ameriprise Financial",
@@ -883,7 +863,8 @@
   "Chargebee": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Darwinbox": "no address; browser failed (Error)",
   "Delhivery": "no address; browser failed (Error)",
-  "Eternal (Zomato / Blinkit)": "robots disallow",
+  "Eternal (Zomato / Blinkit)": "page not readable (HTTPError); browser found no job list",
+  "Exotel": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
   "Flipkart": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Games24x7": "no address; browser failed (Error)",
   "Go Digit Insurance": "page not readable (HTTPError); browser found no job list",
@@ -905,6 +886,7 @@
   "Udaan": "page not readable (URLError); browser failed (TimeoutError)",
   "Unacademy": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
   "Uniphore": "page not readable (HTTPError); browser found no job list",
+  "upGrad": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Upstox": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Zepto": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Zerodha": "page read but no open job system recognised (probably script-only); browser found no job list",
@@ -920,6 +902,7 @@
   "Confluent": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
   "Cornerstone OnDemand": "no address; browser failed (Error)",
   "Dell Technologies": "page read but no open job system recognised (probably script-only); browser found no job list",
+  "Eightfold AI": "discovery failed (HTTPError); browser found no job list",
   "F5": "workday failed (HTTPError 429); discovery failed (HTTPError)",
   "Google": "robots disallow",
   "Infor": "page not readable (HTTPError); browser found no job list",
@@ -931,13 +914,12 @@
   "Postman": "page not readable (HTTPError); browser found no job list",
   "Rakuten India": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Samsung R&D Institute Bangalore": "discovery failed (HTTPError); browser found no job list",
-  "SAP Labs India": "page read but no open job system recognised (probably script-only); browser found no job list",
+  "Sprinklr": "workday failed (HTTPError 429); careers page failed (HTTPError 429)",
   "Teradata": "page not readable (HTTPError); browser found no job list",
-  "Thomson Reuters": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
   "Tricentis": "workday failed (HTTPError 429); discovery failed (HTTPError)",
   "Uber": "page not readable (HTTPError); browser found no job list",
   "Walmart Global Tech India": "page not readable (URLError); browser failed (Error)",
-  "Wayfair": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
+  "Wayfair": "page not readable (HTTPError); browser failed (TimeoutError)",
   "ConverseNow": "lever failed (HTTPError 404 {\"ok\":false,\"error\":\"Document not found\"}); page not readable (HTTPError)",
   "Jupiter (Amica Financial)": "no address; browser failed (Error)",
   "Kore.ai": "page not readable (URLError); browser failed (Error)",
@@ -946,7 +928,6 @@
   "Ultrahuman": "no address; browser failed (Error)",
   "Yellow.ai": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Zluri": "page read but no open job system recognised (probably script-only); browser found no job list",
-  "JPMorgan Chase": "page not readable (HTTPError); browser found no job list",
   "Goldman Sachs": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Morgan Stanley": "robots disallow",
   "Wells Fargo": "workday failed (HTTPError 429); careers page failed (HTTPError 429)",
@@ -954,14 +935,14 @@
   "HSBC": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Deutsche Bank": "workday failed (HTTPError 429); careers page failed (HTTPError 429)",
   "Standard Chartered": "page read but no open job system recognised (probably script-only); browser found no job list",
-  "UBS": "discovery failed (HTTPError); browser found no job list",
+  "UBS": "page not readable (HTTPError); browser found no job list",
   "State Street": "workday failed (HTTPError 429); careers page failed (HTTPError 429)",
   "Northern Trust": "workday failed (HTTPError 429); careers page failed (HTTPError 429)",
   "Fidelity Investments (FMR India)": "workday failed (HTTPError 429); page not readable (HTTPError)",
   "Fidelity International": "workday failed (HTTPError 429); page read but no open job system recognised (probably script-only)",
   "Vanguard": "workday failed (HTTPError 429); careers page failed (HTTPError 429)",
   "Invesco": "workday failed (HTTPError 429); careers page failed (HTTPError 429)",
-  "American Express": "discovery failed (HTTPError); browser failed (TimeoutError)",
+  "American Express": "page not readable (HTTPError); browser found no job list",
   "Synchrony": "workday failed (HTTPError 429); careers page failed (HTTPError 429)",
   "Lloyds Banking Group": "page not readable (URLError); browser failed (Error)",
   "ANZ": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
@@ -976,7 +957,9 @@
   "The Hartford": "page not readable (HTTPError); browser failed (TimeoutError)",
   "MassMutual": "no address; browser failed (Error)",
   "Principal Global Services": "page not readable (URLError); browser failed (Error)",
+  "Allstate": "page not readable (HTTPError); browser found no job list",
   "Marsh McLennan": "page not readable (HTTPError); browser found no job list",
+  "Aon": "page not readable (InvalidURL); browser found no job list",
   "Arthur J. Gallagher": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Sun Life": "page not readable (HTTPError); browser found no job list",
   "Nationwide": "discovery failed (HTTPError); browser failed (TimeoutError)",
@@ -996,6 +979,7 @@
   "Phenom (Phenom People)": "no address; browser failed (Error)",
   "SS&C Blue Prism": "no address; browser failed (Error)",
   "Clari": "page not readable (HTTPError); browser found no job list",
+  "Dynatrace": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Plivo": "page not readable (HTTPError); browser found no job list",
   "Hiver": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
   "Deel": "no address; browser failed (Error)",
@@ -1036,6 +1020,7 @@
   "Fiserv": "no address; browser failed (Error)",
   "DBS Tech India": "workday failed (HTTPError 429); discovery failed (HTTPError)",
   "D. E. Shaw India": "page read but no open job system recognised (probably script-only); browser found no job list",
+  "BlackRock": "page not readable (HTTPError); browser found no job list",
   "TransUnion": "no address; browser failed (Error)",
   "Citizens Financial Group": "no address; browser failed (Error)",
   "Ameriprise Financial": "page not readable (URLError); browser failed (Error)",
@@ -1051,7 +1036,7 @@
   "AMD": "page not readable (URLError); browser failed (TimeoutError)",
   "Indeed": "page not readable (HTTPError); browser failed (TimeoutError)",
   "Ericsson": "page not readable (HTTPError); browser found no job list",
-  "Nokia": "page read but no open job system recognised (probably script-only); browser found no job list",
+  "Nokia": "page not readable (HTTPError); browser found no job list",
   "LG Soft India": "no address; browser failed (Error)",
   "Tally Solutions": "page read but no open job system recognised (probably script-only); browser found no job list",
   "EdgeVerve (Finacle)": "page read but no open job system recognised (probably script-only); browser found no job list",
@@ -1063,15 +1048,15 @@
   "EY (GDS India)": "page read but no open job system recognised (probably script-only); browser found no job list"
  },
  "outside_target_new_dropped": 0,
- "run_utc": "2026-12-28T02:52:12.063056",
+ "run_utc": "2026-12-28T07:48:45.783799",
  "first_run_baseline": false,
  "totals": {
-  "companies_read": 137,
-  "open_jobs": 9036,
+  "companies_read": 132,
+  "open_jobs": 8518,
   "open_matching": 37,
-  "new": 0,
-  "new_this_pull": 0,
-  "new_with_description": 0,
+  "new": 1,
+  "new_this_pull": 1,
+  "new_with_description": 1,
   "backlog_this_run": 0
  }
 }
