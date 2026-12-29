@@ -522,7 +522,7 @@
   },
   "HubSpot": {
    "feed": "greenhouse",
-   "open": 32,
+   "open": 31,
    "source": "ats slug"
   },
   "CloudSEK": {
@@ -884,10 +884,10 @@
   "Games24x7": "no address; browser failed (Error)",
   "Go Digit Insurance": "page not readable (HTTPError); browser found no job list",
   "Juspay": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
-  "Keka": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
+  "Keka": "page read but no open job system recognised (probably script-only); browser found no job list",
   "LeadSquared": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Lenskart": "no address; browser failed (Error)",
-  "Licious": "discovery failed (JSONDecodeError); browser found no job list",
+  "Licious": "discovery failed (JSONDecodeError); browser failed (TimeoutError)",
   "Mobile Premier League (MPL)": "no address; browser failed (Error)",
   "MoEngage": "page not readable (HTTPError); browser found no job list",
   "Myntra": "page read but no open job system recognised (probably script-only); browser found no job list",
@@ -1060,11 +1060,11 @@
   "EY (GDS India)": "page read but no open job system recognised (probably script-only); browser found no job list"
  },
  "outside_target_new_dropped": 0,
- "run_utc": "2026-12-29T03:39:42.778190",
+ "run_utc": "2026-12-29T04:55:26.149866",
  "first_run_baseline": false,
  "totals": {
   "companies_read": 136,
-  "open_jobs": 8995,
+  "open_jobs": 8994,
   "open_matching": 37,
   "new": 2,
   "new_this_pull": 0,
