@@ -1,6 +1,26 @@
 [
  {
   "company": "Hitachi Vantara",
+  "title": "In-Process Quality Engineer- Small & Medium Power Transformer",
+  "location": null,
+  "url": "https://careers.hitachi.com/in-process-quality-engineer-small-medium-power-transformer/job/R0156896",
+  "id": "Hitachi Vantara|https://careers.hitachi.com/in-process-quality-engineer-small-medium-power-transformer/job/R0156896",
+  "posted": null,
+  "desc": "",
+  "first_seen": "2026-12-30T11:43:42.557480"
+ },
+ {
+  "company": "Hitachi Vantara",
+  "title": "Trainee QA Automation",
+  "location": null,
+  "url": "https://careers.hitachi.com/trainee-qa-automation/job/IRC310220",
+  "id": "Hitachi Vantara|https://careers.hitachi.com/trainee-qa-automation/job/IRC310220",
+  "posted": null,
+  "desc": "",
+  "first_seen": "2026-12-30T11:43:42.557480"
+ },
+ {
+  "company": "Hitachi Vantara",
   "title": "Middle Automation Test Engineer",
   "location": null,
   "url": "https://careers.hitachi.com/middle-automation-test-engineer/job/IRC310933",
@@ -8,15 +28,5 @@
   "posted": null,
   "desc": "",
   "first_seen": "2026-12-28T12:45:42.182694"
- },
- {
-  "company": "OpenText",
-  "title": "Quality Assurance Developer",
-  "location": "Hyderabad, Telangana, IND, 500032",
-  "url": "https://careers.opentext.com/job/54685",
-  "id": "OpenText|54685",
-  "posted": "2026-12-28T05:36:59.000+0000",
-  "desc": "We are looking for a Quality Assurance Developer to ensure the quality and reliability of complex enterprise applications. You will manage end-to-end manual and automated testing, develop automation frameworks, and collaborate with development teams. Ideal candidates have strong experience in enterprise product testing and a background in Computer Science or related fields.",
-  "first_seen": "2026-12-28T07:48:45.783799"
  }
 ]

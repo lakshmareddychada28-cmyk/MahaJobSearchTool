@@ -22,7 +22,7 @@
   },
   "Groww": {
    "feed": "greenhouse",
-   "open": 8,
+   "open": 9,
    "source": "ats slug"
   },
   "HighRadius": {
@@ -107,7 +107,7 @@
   },
   "Databricks": {
    "feed": "greenhouse",
-   "open": 686,
+   "open": 685,
    "source": "ats slug"
   },
   "Eightfold AI": {
@@ -122,7 +122,7 @@
   },
   "Expedia Group": {
    "feed": "workday",
-   "open": 50,
+   "open": 48,
    "source": "ats slug"
   },
   "Experian": {
@@ -177,7 +177,7 @@
   },
   "Nutanix": {
    "feed": "browser-links",
-   "open": 49,
+   "open": 50,
    "source": "careers page"
   },
   "Okta": {
@@ -192,7 +192,7 @@
   },
   "Palo Alto Networks": {
    "feed": "browser-links",
-   "open": 7,
+   "open": 6,
    "source": "careers page"
   },
   "Poppulo": {
@@ -217,12 +217,12 @@
   },
   "Salesforce": {
    "feed": "workday",
-   "open": 133,
+   "open": 135,
    "source": "ats slug"
   },
   "SAP Labs India": {
    "feed": "browser-links",
-   "open": 4,
+   "open": 7,
    "source": "careers page"
   },
   "ServiceNow": {
@@ -237,7 +237,7 @@
   },
   "Sumo Logic": {
    "feed": "greenhouse",
-   "open": 26,
+   "open": 27,
    "source": "ats slug"
   },
   "Synopsys": {
@@ -247,7 +247,7 @@
   },
   "Tekion": {
    "feed": "ashby",
-   "open": 42,
+   "open": 44,
    "source": "ats slug"
   },
   "Thomson Reuters": {
@@ -277,7 +277,7 @@
   },
   "Zscaler": {
    "feed": "greenhouse",
-   "open": 312,
+   "open": 313,
    "source": "ats slug"
   },
   "Acceldata": {
@@ -380,6 +380,11 @@
    "open": 14,
    "source": "careers page"
   },
+  "Aon": {
+   "feed": "browser-json",
+   "open": 24,
+   "source": "careers page"
+  },
   "Gainsight": {
    "feed": "ashby",
    "open": 28,
@@ -422,7 +427,7 @@
   },
   "Elastic": {
    "feed": "greenhouse",
-   "open": 296,
+   "open": 297,
    "source": "careers page"
   },
   "Couchbase": {
@@ -442,7 +447,7 @@
   },
   "Hitachi Vantara": {
    "feed": "browser-links",
-   "open": 7,
+   "open": 10,
    "source": "careers page"
   },
   "Kaseya": {
@@ -487,7 +492,7 @@
   },
   "Smartsheet": {
    "feed": "greenhouse",
-   "open": 80,
+   "open": 78,
    "source": "ats slug"
   },
   "Harness": {
@@ -497,7 +502,7 @@
   },
   "JFrog": {
    "feed": "greenhouse",
-   "open": 94,
+   "open": 97,
    "source": "careers page"
   },
   "GitLab": {
@@ -522,7 +527,7 @@
   },
   "Toast": {
    "feed": "greenhouse",
-   "open": 298,
+   "open": 297,
    "source": "ats slug"
   },
   "HubSpot": {
@@ -537,7 +542,7 @@
   },
   "Sarvam AI": {
    "feed": "ashby",
-   "open": 47,
+   "open": 48,
    "source": "careers page"
   },
   "SpotDraft": {
@@ -612,7 +617,7 @@
   },
   "Nasdaq": {
    "feed": "greenhouse",
-   "open": 135,
+   "open": 136,
    "source": "careers page"
   },
   "Moody's": {
@@ -632,7 +637,7 @@
   },
   "Paysafe": {
    "feed": "browser-json",
-   "open": 62,
+   "open": 61,
    "source": "careers page"
   },
   "Clearwater Analytics": {
@@ -652,7 +657,7 @@
   },
   "Blue Yonder": {
    "feed": "phenom",
-   "open": 37,
+   "open": 35,
    "source": "careers page"
   },
   "MiQ": {
@@ -783,7 +788,6 @@
   "MassMutual",
   "Principal Global Services",
   "Marsh McLennan",
-  "Aon",
   "Arthur J. Gallagher",
   "Sun Life",
   "Nationwide",
@@ -973,7 +977,6 @@
   "MassMutual": "no address; browser failed (Error)",
   "Principal Global Services": "page not readable (URLError); browser failed (Error)",
   "Marsh McLennan": "page not readable (HTTPError); browser found no job list",
-  "Aon": "page not readable (InvalidURL); browser failed (TimeoutError)",
   "Arthur J. Gallagher": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Sun Life": "page not readable (HTTPError); browser found no job list",
   "Nationwide": "discovery failed (HTTPError); browser failed (TimeoutError)",
@@ -1059,16 +1062,16 @@
   "Deloitte (USI)": "robots disallow",
   "EY (GDS India)": "page read but no open job system recognised (probably script-only); browser found no job list"
  },
- "outside_target_new_dropped": 0,
- "run_utc": "2026-12-30T07:35:15.918770",
+ "outside_target_new_dropped": 1,
+ "run_utc": "2026-12-30T11:43:42.557480",
  "first_run_baseline": false,
  "totals": {
-  "companies_read": 136,
-  "open_jobs": 8952,
-  "open_matching": 38,
-  "new": 2,
-  "new_this_pull": 0,
-  "new_with_description": 1,
+  "companies_read": 137,
+  "open_jobs": 8986,
+  "open_matching": 40,
+  "new": 3,
+  "new_this_pull": 2,
+  "new_with_description": 0,
   "backlog_this_run": 0
  }
 }
