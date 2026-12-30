@@ -102,7 +102,7 @@
   },
   "Commvault": {
    "feed": "greenhouse",
-   "open": 55,
+   "open": 54,
    "source": "ats slug"
   },
   "Databricks": {
@@ -250,11 +250,6 @@
    "open": 42,
    "source": "ats slug"
   },
-  "Thomson Reuters": {
-   "feed": "browser-json",
-   "open": 268,
-   "source": "careers page"
-  },
   "ThoughtSpot": {
    "feed": "browser-json",
    "open": 39,
@@ -342,7 +337,7 @@
   },
   "Sprinto": {
    "feed": "lever",
-   "open": 31,
+   "open": 30,
    "source": "ats slug"
   },
   "ValGenesis": {
@@ -378,11 +373,6 @@
   "Allstate": {
    "feed": "browser-json",
    "open": 14,
-   "source": "careers page"
-  },
-  "Aon": {
-   "feed": "browser-json",
-   "open": 24,
    "source": "careers page"
   },
   "Gainsight": {
@@ -746,6 +736,7 @@
   "Samsung R&D Institute Bangalore",
   "Sprinklr",
   "Teradata",
+  "Thomson Reuters",
   "Tricentis",
   "Uber",
   "Walmart Global Tech India",
@@ -788,6 +779,7 @@
   "MassMutual",
   "Principal Global Services",
   "Marsh McLennan",
+  "Aon",
   "Arthur J. Gallagher",
   "Sun Life",
   "Nationwide",
@@ -935,6 +927,7 @@
   "Samsung R&D Institute Bangalore": "discovery failed (HTTPError); browser found no job list",
   "Sprinklr": "workday failed (HTTPError 429); careers page failed (HTTPError 429)",
   "Teradata": "page not readable (HTTPError); browser found no job list",
+  "Thomson Reuters": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
   "Tricentis": "workday failed (HTTPError 429); discovery failed (HTTPError)",
   "Uber": "page not readable (HTTPError); browser found no job list",
   "Walmart Global Tech India": "page not readable (URLError); browser failed (Error)",
@@ -950,7 +943,7 @@
   "Goldman Sachs": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Morgan Stanley": "robots disallow",
   "Wells Fargo": "workday failed (HTTPError 429); careers page failed (HTTPError 429)",
-  "Bank of America (BofA Continuum India)": "workday failed (HTTPError 429); page not readable (TimeoutError)",
+  "Bank of America (BofA Continuum India)": "workday failed (HTTPError 429); discovery failed (HTTPError)",
   "HSBC": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Deutsche Bank": "workday failed (HTTPError 429); careers page failed (HTTPError 429)",
   "Standard Chartered": "page read but no open job system recognised (probably script-only); browser found no job list",
@@ -977,6 +970,7 @@
   "MassMutual": "no address; browser failed (Error)",
   "Principal Global Services": "page not readable (URLError); browser failed (Error)",
   "Marsh McLennan": "page not readable (HTTPError); browser found no job list",
+  "Aon": "page not readable (InvalidURL); browser failed (TimeoutError)",
   "Arthur J. Gallagher": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Sun Life": "page not readable (HTTPError); browser found no job list",
   "Nationwide": "discovery failed (HTTPError); browser failed (TimeoutError)",
@@ -1063,11 +1057,11 @@
   "EY (GDS India)": "page read but no open job system recognised (probably script-only); browser found no job list"
  },
  "outside_target_new_dropped": 0,
- "run_utc": "2026-12-30T01:58:35.659840",
+ "run_utc": "2026-12-30T03:29:37.015314",
  "first_run_baseline": false,
  "totals": {
-  "companies_read": 137,
-  "open_jobs": 8976,
+  "companies_read": 135,
+  "open_jobs": 8682,
   "open_matching": 38,
   "new": 2,
   "new_this_pull": 0,
