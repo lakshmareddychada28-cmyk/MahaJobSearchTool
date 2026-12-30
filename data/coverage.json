@@ -42,7 +42,7 @@
   },
   "Meesho": {
    "feed": "lever",
-   "open": 62,
+   "open": 61,
    "source": "ats slug"
   },
   "Mindtickle": {
@@ -102,12 +102,12 @@
   },
   "Commvault": {
    "feed": "greenhouse",
-   "open": 54,
+   "open": 53,
    "source": "ats slug"
   },
   "Databricks": {
    "feed": "greenhouse",
-   "open": 685,
+   "open": 686,
    "source": "ats slug"
   },
   "Eightfold AI": {
@@ -192,7 +192,7 @@
   },
   "Palo Alto Networks": {
    "feed": "browser-links",
-   "open": 6,
+   "open": 7,
    "source": "careers page"
   },
   "Poppulo": {
@@ -212,7 +212,7 @@
   },
   "Rubrik": {
    "feed": "greenhouse",
-   "open": 234,
+   "open": 233,
    "source": "ats slug"
   },
   "Salesforce": {
@@ -222,7 +222,7 @@
   },
   "SAP Labs India": {
    "feed": "browser-links",
-   "open": 3,
+   "open": 4,
    "source": "careers page"
   },
   "ServiceNow": {
@@ -250,6 +250,11 @@
    "open": 42,
    "source": "ats slug"
   },
+  "Thomson Reuters": {
+   "feed": "browser-json",
+   "open": 268,
+   "source": "careers page"
+  },
   "ThoughtSpot": {
    "feed": "browser-json",
    "open": 39,
@@ -272,7 +277,7 @@
   },
   "Zscaler": {
    "feed": "greenhouse",
-   "open": 310,
+   "open": 312,
    "source": "ats slug"
   },
   "Acceldata": {
@@ -422,12 +427,12 @@
   },
   "Couchbase": {
    "feed": "greenhouse",
-   "open": 23,
+   "open": 22,
    "source": "ats slug"
   },
   "Pure Storage": {
    "feed": "greenhouse",
-   "open": 454,
+   "open": 453,
    "source": "ats slug"
   },
   "Extreme Networks": {
@@ -517,12 +522,12 @@
   },
   "Toast": {
    "feed": "greenhouse",
-   "open": 297,
+   "open": 298,
    "source": "ats slug"
   },
   "HubSpot": {
    "feed": "greenhouse",
-   "open": 31,
+   "open": 33,
    "source": "ats slug"
   },
   "CloudSEK": {
@@ -552,7 +557,7 @@
   },
   "Paytm": {
    "feed": "lever",
-   "open": 188,
+   "open": 187,
    "source": "ats slug"
   },
   "Khatabook": {
@@ -736,7 +741,6 @@
   "Samsung R&D Institute Bangalore",
   "Sprinklr",
   "Teradata",
-  "Thomson Reuters",
   "Tricentis",
   "Uber",
   "Walmart Global Tech India",
@@ -927,7 +931,6 @@
   "Samsung R&D Institute Bangalore": "discovery failed (HTTPError); browser found no job list",
   "Sprinklr": "workday failed (HTTPError 429); careers page failed (HTTPError 429)",
   "Teradata": "page not readable (HTTPError); browser found no job list",
-  "Thomson Reuters": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
   "Tricentis": "workday failed (HTTPError 429); discovery failed (HTTPError)",
   "Uber": "page not readable (HTTPError); browser found no job list",
   "Walmart Global Tech India": "page not readable (URLError); browser failed (Error)",
@@ -1028,7 +1031,7 @@
   "FactSet": "no address; browser failed (Error)",
   "FIS": "no address; browser failed (Error)",
   "Fiserv": "no address; browser failed (Error)",
-  "DBS Tech India": "workday failed (HTTPError 429); discovery failed (HTTPError)",
+  "DBS Tech India": "workday failed (HTTPError 429); page not readable (HTTPError)",
   "D. E. Shaw India": "page read but no open job system recognised (probably script-only); browser found no job list",
   "TransUnion": "no address; browser failed (Error)",
   "Citizens Financial Group": "no address; browser failed (Error)",
@@ -1044,7 +1047,7 @@
   "AMD": "page not readable (URLError); browser failed (TimeoutError)",
   "Skillsoft (SumTotal)": "page not readable (HTTPError); browser found no job list",
   "Indeed": "page not readable (HTTPError); browser failed (TimeoutError)",
-  "Ericsson": "page not readable (HTTPError); browser failed (TimeoutError)",
+  "Ericsson": "page not readable (HTTPError); browser found no job list",
   "Nokia": "page read but no open job system recognised (probably script-only); browser found no job list",
   "LG Soft India": "no address; browser failed (Error)",
   "Tally Solutions": "page read but no open job system recognised (probably script-only); browser found no job list",
@@ -1057,11 +1060,11 @@
   "EY (GDS India)": "page read but no open job system recognised (probably script-only); browser found no job list"
  },
  "outside_target_new_dropped": 0,
- "run_utc": "2026-12-30T03:29:37.015314",
+ "run_utc": "2026-12-30T07:35:15.918770",
  "first_run_baseline": false,
  "totals": {
-  "companies_read": 135,
-  "open_jobs": 8682,
+  "companies_read": 136,
+  "open_jobs": 8952,
   "open_matching": 38,
   "new": 2,
   "new_this_pull": 0,
