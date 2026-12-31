@@ -127,7 +127,7 @@
   },
   "Expedia Group": {
    "feed": "workday",
-   "open": 47,
+   "open": 46,
    "source": "ats slug"
   },
   "Experian": {
@@ -177,7 +177,7 @@
   },
   "New Relic": {
    "feed": "greenhouse",
-   "open": 35,
+   "open": 34,
    "source": "ats slug"
   },
   "Nutanix": {
@@ -255,11 +255,6 @@
    "open": 44,
    "source": "ats slug"
   },
-  "Thomson Reuters": {
-   "feed": "browser-json",
-   "open": 268,
-   "source": "careers page"
-  },
   "ThoughtSpot": {
    "feed": "browser-json",
    "open": 39,
@@ -282,7 +277,7 @@
   },
   "Zscaler": {
    "feed": "greenhouse",
-   "open": 310,
+   "open": 305,
    "source": "ats slug"
   },
   "Acceldata": {
@@ -375,6 +370,11 @@
    "open": 50,
    "source": "ats slug"
   },
+  "Chubb": {
+   "feed": "browser-json",
+   "open": 9,
+   "source": "careers page"
+  },
   "MetLife": {
    "feed": "browser-json",
    "open": 3,
@@ -432,7 +432,7 @@
   },
   "Elastic": {
    "feed": "greenhouse",
-   "open": 296,
+   "open": 295,
    "source": "careers page"
   },
   "Couchbase": {
@@ -442,7 +442,7 @@
   },
   "Pure Storage": {
    "feed": "greenhouse",
-   "open": 450,
+   "open": 451,
    "source": "ats slug"
   },
   "Extreme Networks": {
@@ -452,7 +452,7 @@
   },
   "Hitachi Vantara": {
    "feed": "browser-links",
-   "open": 7,
+   "open": 6,
    "source": "careers page"
   },
   "Kaseya": {
@@ -622,7 +622,7 @@
   },
   "Nasdaq": {
    "feed": "greenhouse",
-   "open": 136,
+   "open": 137,
    "source": "careers page"
   },
   "Moody's": {
@@ -662,7 +662,7 @@
   },
   "Blue Yonder": {
    "feed": "phenom",
-   "open": 35,
+   "open": 36,
    "source": "careers page"
   },
   "MiQ": {
@@ -750,6 +750,7 @@
   "Samsung R&D Institute Bangalore",
   "Sprinklr",
   "Teradata",
+  "Thomson Reuters",
   "Tricentis",
   "Uber",
   "Walmart Global Tech India",
@@ -784,7 +785,6 @@
   "Societe Generale",
   "Commonwealth Bank (CommBank India)",
   "Truist",
-  "Chubb",
   "AXA XL",
   "Swiss Re",
   "Zurich Insurance",
@@ -938,6 +938,7 @@
   "Samsung R&D Institute Bangalore": "discovery failed (HTTPError); browser found no job list",
   "Sprinklr": "workday failed (HTTPError 429); careers page failed (HTTPError 429)",
   "Teradata": "page not readable (HTTPError); browser found no job list",
+  "Thomson Reuters": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
   "Tricentis": "workday failed (HTTPError 429); discovery failed (HTTPError)",
   "Uber": "page not readable (HTTPError); browser found no job list",
   "Walmart Global Tech India": "page not readable (URLError); browser failed (Error)",
@@ -972,7 +973,6 @@
   "Societe Generale": "page not readable (HTTPError); browser found no job list",
   "Commonwealth Bank (CommBank India)": "workday failed (HTTPError 429); discovery failed (HTTPError)",
   "Truist": "workday failed (HTTPError 429); careers page failed (HTTPError 429)",
-  "Chubb": "; browser failed (TimeoutError)",
   "AXA XL": "no address; browser failed (Error)",
   "Swiss Re": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Zurich Insurance": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
@@ -1066,11 +1066,11 @@
   "EY (GDS India)": "page read but no open job system recognised (probably script-only); browser found no job list"
  },
  "outside_target_new_dropped": 0,
- "run_utc": "2026-12-30T23:24:55.176613",
+ "run_utc": "2026-12-31T01:44:05.388172",
  "first_run_baseline": false,
  "totals": {
   "companies_read": 138,
-  "open_jobs": 8954,
+  "open_jobs": 8689,
   "open_matching": 37,
   "new": 2,
   "new_this_pull": 0,
