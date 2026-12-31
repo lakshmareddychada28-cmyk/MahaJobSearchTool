@@ -90,14 +90,9 @@
    "open": 46,
    "source": "careers page"
   },
-  "Apple": {
-   "feed": "browser-json",
-   "open": 11,
-   "source": "careers page"
-  },
   "Cisco": {
    "feed": "phenom",
-   "open": 26,
+   "open": 27,
    "source": "careers page"
   },
   "Commvault": {
@@ -112,7 +107,7 @@
   },
   "Databricks": {
    "feed": "greenhouse",
-   "open": 683,
+   "open": 684,
    "source": "ats slug"
   },
   "Eightfold AI": {
@@ -187,7 +182,7 @@
   },
   "Okta": {
    "feed": "greenhouse",
-   "open": 308,
+   "open": 307,
    "source": "ats slug"
   },
   "Omnissa": {
@@ -197,7 +192,7 @@
   },
   "Palo Alto Networks": {
    "feed": "browser-links",
-   "open": 6,
+   "open": 7,
    "source": "careers page"
   },
   "Poppulo": {
@@ -217,7 +212,7 @@
   },
   "Rubrik": {
    "feed": "greenhouse",
-   "open": 234,
+   "open": 235,
    "source": "ats slug"
   },
   "Salesforce": {
@@ -369,11 +364,6 @@
    "feed": "phenom",
    "open": 50,
    "source": "ats slug"
-  },
-  "Chubb": {
-   "feed": "browser-json",
-   "open": 9,
-   "source": "careers page"
   },
   "MetLife": {
    "feed": "browser-json",
@@ -728,6 +718,7 @@
   "Zerodha",
   "Adobe",
   "ADP",
+  "Apple",
   "Aqua Security",
   "Atlassian",
   "Autodesk",
@@ -785,6 +776,7 @@
   "Societe Generale",
   "Commonwealth Bank (CommBank India)",
   "Truist",
+  "Chubb",
   "AXA XL",
   "Swiss Re",
   "Zurich Insurance",
@@ -916,6 +908,7 @@
   "Zerodha": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Adobe": "workday failed (HTTPError 429); page not readable (HTTPError)",
   "ADP": "page not readable (HTTPError); browser found no job list",
+  "Apple": "page not readable (HTTPError); browser failed (TimeoutError)",
   "Aqua Security": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Atlassian": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
   "Autodesk": "page read but no open job system recognised (probably script-only); browser found no job list",
@@ -973,6 +966,7 @@
   "Societe Generale": "page not readable (HTTPError); browser found no job list",
   "Commonwealth Bank (CommBank India)": "workday failed (HTTPError 429); discovery failed (HTTPError)",
   "Truist": "workday failed (HTTPError 429); careers page failed (HTTPError 429)",
+  "Chubb": "; browser failed (TimeoutError)",
   "AXA XL": "no address; browser failed (Error)",
   "Swiss Re": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Zurich Insurance": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
@@ -1066,11 +1060,11 @@
   "EY (GDS India)": "page read but no open job system recognised (probably script-only); browser found no job list"
  },
  "outside_target_new_dropped": 0,
- "run_utc": "2026-12-31T01:44:05.388172",
+ "run_utc": "2026-12-31T03:30:56.780075",
  "first_run_baseline": false,
  "totals": {
-  "companies_read": 138,
-  "open_jobs": 8689,
+  "companies_read": 136,
+  "open_jobs": 8672,
   "open_matching": 37,
   "new": 2,
   "new_this_pull": 0,
