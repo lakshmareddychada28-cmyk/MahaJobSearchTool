@@ -92,7 +92,7 @@
   },
   "Amazon": {
    "feed": "amazon",
-   "open": 46,
+   "open": 47,
    "source": "careers page"
   },
   "Apple": {
@@ -117,7 +117,7 @@
   },
   "Databricks": {
    "feed": "greenhouse",
-   "open": 682,
+   "open": 683,
    "source": "ats slug"
   },
   "Eightfold AI": {
@@ -182,7 +182,7 @@
   },
   "New Relic": {
    "feed": "greenhouse",
-   "open": 34,
+   "open": 35,
    "source": "ats slug"
   },
   "Nutanix": {
@@ -193,6 +193,11 @@
   "Okta": {
    "feed": "greenhouse",
    "open": 307,
+   "source": "ats slug"
+  },
+  "Omnissa": {
+   "feed": "workday",
+   "open": 33,
    "source": "ats slug"
   },
   "Palo Alto Networks": {
@@ -450,11 +455,6 @@
    "open": 68,
    "source": "ats slug"
   },
-  "Hitachi Vantara": {
-   "feed": "browser-links",
-   "open": 8,
-   "source": "careers page"
-  },
   "Kaseya": {
    "feed": "greenhouse",
    "open": 65,
@@ -497,7 +497,7 @@
   },
   "Smartsheet": {
    "feed": "greenhouse",
-   "open": 78,
+   "open": 77,
    "source": "ats slug"
   },
   "Harness": {
@@ -532,7 +532,7 @@
   },
   "Toast": {
    "feed": "greenhouse",
-   "open": 288,
+   "open": 283,
    "source": "ats slug"
   },
   "HubSpot": {
@@ -587,7 +587,7 @@
   },
   "Pocket FM": {
    "feed": "lever",
-   "open": 9,
+   "open": 10,
    "source": "ats slug"
   },
   "Glance (InMobi group)": {
@@ -622,7 +622,7 @@
   },
   "Nasdaq": {
    "feed": "greenhouse",
-   "open": 137,
+   "open": 138,
    "source": "careers page"
   },
   "Moody's": {
@@ -652,7 +652,7 @@
   },
   "Western Union": {
    "feed": "greenhouse",
-   "open": 26,
+   "open": 45,
    "source": "careers page"
   },
   "Warner Bros. Discovery": {
@@ -663,6 +663,11 @@
   "Blue Yonder": {
    "feed": "phenom",
    "open": 34,
+   "source": "careers page"
+  },
+  "Skillsoft (SumTotal)": {
+   "feed": "greenhouse",
+   "open": 6,
    "source": "careers page"
   },
   "MiQ": {
@@ -741,7 +746,6 @@
   "Infor",
   "Intuit",
   "Microsoft",
-  "Omnissa",
   "Oracle",
   "PayPal",
   "Pegasystems",
@@ -806,6 +810,7 @@
   "Ciena",
   "NetScout",
   "Infoblox",
+  "Hitachi Vantara",
   "Zebra Technologies",
   "Siemens Healthineers",
   "Phenom (Phenom People)",
@@ -863,7 +868,6 @@
   "Envestnet",
   "Intel",
   "AMD",
-  "Skillsoft (SumTotal)",
   "Indeed",
   "Ericsson",
   "Nokia",
@@ -929,7 +933,6 @@
   "Infor": "page not readable (HTTPError); browser found no job list",
   "Intuit": "discovery failed (PermissionError); browser failed (TimeoutError)",
   "Microsoft": "page read but no open job system recognised (probably script-only); browser found no job list",
-  "Omnissa": "workday failed (HTTPError 429); discovery failed (HTTPError)",
   "Oracle": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
   "PayPal": "no address; browser failed (Error)",
   "Pegasystems": "page not readable (HTTPError); browser found no job list",
@@ -994,6 +997,7 @@
   "Ciena": "no address; browser failed (Error)",
   "NetScout": "no address; browser failed (Error)",
   "Infoblox": "no address; browser failed (Error)",
+  "Hitachi Vantara": "discovery failed (HTTPError); browser found no job list",
   "Zebra Technologies": "no address; browser failed (Error)",
   "Siemens Healthineers": "discovery failed (JSONDecodeError); browser failed (TimeoutError)",
   "Phenom (Phenom People)": "no address; browser failed (Error)",
@@ -1051,7 +1055,6 @@
   "Envestnet": "no address; browser failed (Error)",
   "Intel": "workday failed (HTTPError 429); careers page failed (HTTPError 429)",
   "AMD": "page not readable (URLError); browser failed (TimeoutError)",
-  "Skillsoft (SumTotal)": "page not readable (HTTPError); browser found no job list",
   "Indeed": "page not readable (HTTPError); browser failed (TimeoutError)",
   "Ericsson": "page not readable (HTTPError); browser found no job list",
   "Nokia": "page read but no open job system recognised (probably script-only); browser found no job list",
@@ -1066,15 +1069,15 @@
   "EY (GDS India)": "page read but no open job system recognised (probably script-only); browser found no job list"
  },
  "outside_target_new_dropped": 0,
- "run_utc": "2026-12-31T17:57:43.067538",
+ "run_utc": "2026-12-31T21:11:42.384009",
  "first_run_baseline": false,
  "totals": {
-  "companies_read": 138,
-  "open_jobs": 9105,
+  "companies_read": 139,
+  "open_jobs": 9154,
   "open_matching": 38,
-  "new": 3,
-  "new_this_pull": 0,
-  "new_with_description": 0,
+  "new": 4,
+  "new_this_pull": 1,
+  "new_with_description": 1,
   "backlog_this_run": 0
  }
 }
