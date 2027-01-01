@@ -52,7 +52,7 @@
   },
   "PhonePe": {
    "feed": "browser-json",
-   "open": 235,
+   "open": 186,
    "source": "careers page"
   },
   "Razorpay": {
@@ -132,7 +132,7 @@
   },
   "Expedia Group": {
    "feed": "workday",
-   "open": 40,
+   "open": 38,
    "source": "ats slug"
   },
   "Experian": {
@@ -195,9 +195,14 @@
    "open": 306,
    "source": "ats slug"
   },
+  "Omnissa": {
+   "feed": "workday",
+   "open": 33,
+   "source": "ats slug"
+  },
   "Palo Alto Networks": {
    "feed": "browser-links",
-   "open": 7,
+   "open": 6,
    "source": "careers page"
   },
   "Poppulo": {
@@ -222,7 +227,7 @@
   },
   "Salesforce": {
    "feed": "workday",
-   "open": 131,
+   "open": 133,
    "source": "ats slug"
   },
   "SAP Labs India": {
@@ -240,6 +245,11 @@
    "open": 6,
    "source": "ats slug"
   },
+  "Sprinklr": {
+   "feed": "workday",
+   "open": 24,
+   "source": "ats slug"
+  },
   "Sumo Logic": {
    "feed": "greenhouse",
    "open": 27,
@@ -254,6 +264,11 @@
    "feed": "ashby",
    "open": 44,
    "source": "ats slug"
+  },
+  "Thomson Reuters": {
+   "feed": "browser-json",
+   "open": 268,
+   "source": "careers page"
   },
   "ThoughtSpot": {
    "feed": "browser-json",
@@ -647,7 +662,7 @@
   },
   "Western Union": {
    "feed": "greenhouse",
-   "open": 53,
+   "open": 57,
    "source": "careers page"
   },
   "Warner Bros. Discovery": {
@@ -741,16 +756,13 @@
   "Infor",
   "Intuit",
   "Microsoft",
-  "Omnissa",
   "Oracle",
   "PayPal",
   "Pegasystems",
   "Postman",
   "Rakuten India",
   "Samsung R&D Institute Bangalore",
-  "Sprinklr",
   "Teradata",
-  "Thomson Reuters",
   "Tricentis",
   "Uber",
   "Walmart Global Tech India",
@@ -929,16 +941,13 @@
   "Infor": "page not readable (HTTPError); browser found no job list",
   "Intuit": "discovery failed (PermissionError); browser failed (TimeoutError)",
   "Microsoft": "page read but no open job system recognised (probably script-only); browser found no job list",
-  "Omnissa": "workday failed (HTTPError 429); discovery failed (HTTPError)",
   "Oracle": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
   "PayPal": "no address; browser failed (Error)",
   "Pegasystems": "page not readable (HTTPError); browser found no job list",
   "Postman": "page not readable (HTTPError); browser found no job list",
   "Rakuten India": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Samsung R&D Institute Bangalore": "discovery failed (HTTPError); browser found no job list",
-  "Sprinklr": "workday failed (HTTPError 429); careers page failed (HTTPError 429)",
   "Teradata": "page not readable (HTTPError); browser found no job list",
-  "Thomson Reuters": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
   "Tricentis": "workday failed (HTTPError 429); discovery failed (HTTPError)",
   "Uber": "page not readable (HTTPError); browser found no job list",
   "Walmart Global Tech India": "page not readable (URLError); browser failed (Error)",
@@ -1066,11 +1075,11 @@
   "EY (GDS India)": "page read but no open job system recognised (probably script-only); browser found no job list"
  },
  "outside_target_new_dropped": 0,
- "run_utc": "2026-12-31T23:18:36.622614",
+ "run_utc": "2027-01-01T02:01:11.982031",
  "first_run_baseline": false,
  "totals": {
-  "companies_read": 138,
-  "open_jobs": 8917,
+  "companies_read": 141,
+  "open_jobs": 9196,
   "open_matching": 39,
   "new": 4,
   "new_this_pull": 0,
