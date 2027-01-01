@@ -82,7 +82,7 @@
   },
   "Zenoti": {
    "feed": "greenhouse",
-   "open": 56,
+   "open": 55,
    "source": "ats slug"
   },
   "Zeta": {
@@ -232,7 +232,7 @@
   },
   "SAP Labs India": {
    "feed": "browser-links",
-   "open": 7,
+   "open": 8,
    "source": "careers page"
   },
   "ServiceNow": {
@@ -259,6 +259,11 @@
    "feed": "ashby",
    "open": 44,
    "source": "ats slug"
+  },
+  "Thomson Reuters": {
+   "feed": "browser-json",
+   "open": 268,
+   "source": "careers page"
   },
   "ThoughtSpot": {
    "feed": "browser-json",
@@ -362,7 +367,7 @@
   },
   "Capital One": {
    "feed": "workday",
-   "open": 210,
+   "open": 211,
    "source": "ats slug"
   },
   "Charles Schwab": {
@@ -432,7 +437,7 @@
   },
   "Elastic": {
    "feed": "greenhouse",
-   "open": 294,
+   "open": 293,
    "source": "careers page"
   },
   "Couchbase": {
@@ -572,7 +577,12 @@
   },
   "Khatabook": {
    "feed": "browser-json",
-   "open": 4,
+   "open": 3,
+   "source": "careers page"
+  },
+  "Cashfree Payments": {
+   "feed": "browser-json",
+   "open": 44,
    "source": "careers page"
   },
   "Porter": {
@@ -749,7 +759,6 @@
   "Samsung R&D Institute Bangalore",
   "Sprinklr",
   "Teradata",
-  "Thomson Reuters",
   "Tricentis",
   "Uber",
   "Walmart Global Tech India",
@@ -829,7 +838,6 @@
   "Cult.fit",
   "Fi Money",
   "Jar",
-  "Cashfree Payments",
   "PayU India",
   "Open Financial",
   "Niyo",
@@ -937,7 +945,6 @@
   "Samsung R&D Institute Bangalore": "discovery failed (HTTPError); browser found no job list",
   "Sprinklr": "workday failed (HTTPError 429); careers page failed (HTTPError 429)",
   "Teradata": "page not readable (HTTPError); browser found no job list",
-  "Thomson Reuters": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
   "Tricentis": "workday failed (HTTPError 429); discovery failed (HTTPError)",
   "Uber": "page not readable (HTTPError); browser found no job list",
   "Walmart Global Tech India": "page not readable (URLError); browser failed (Error)",
@@ -1017,7 +1024,6 @@
   "Cult.fit": "no address; browser failed (Error)",
   "Fi Money": "no address; browser failed (Error)",
   "Jar": "page not readable (HTTPError); browser found no job list",
-  "Cashfree Payments": "page read but no open job system recognised (probably script-only); browser found no job list",
   "PayU India": "page not readable (HTTPError); browser found no job list",
   "Open Financial": "no address; browser failed (Error)",
   "Niyo": "no address; browser failed (Error)",
@@ -1066,12 +1072,12 @@
   "EY (GDS India)": "page read but no open job system recognised (probably script-only); browser found no job list"
  },
  "outside_target_new_dropped": 0,
- "run_utc": "2027-01-01T03:35:35.279293",
+ "run_utc": "2027-01-01T08:02:38.325834",
  "first_run_baseline": false,
  "totals": {
-  "companies_read": 138,
-  "open_jobs": 8860,
-  "open_matching": 37,
+  "companies_read": 140,
+  "open_jobs": 9171,
+  "open_matching": 38,
   "new": 4,
   "new_this_pull": 0,
   "new_with_description": 1,
