@@ -245,11 +245,6 @@
    "open": 6,
    "source": "ats slug"
   },
-  "Sprinklr": {
-   "feed": "workday",
-   "open": 24,
-   "source": "ats slug"
-  },
   "Sumo Logic": {
    "feed": "greenhouse",
    "open": 27,
@@ -264,11 +259,6 @@
    "feed": "ashby",
    "open": 44,
    "source": "ats slug"
-  },
-  "Thomson Reuters": {
-   "feed": "browser-json",
-   "open": 268,
-   "source": "careers page"
   },
   "ThoughtSpot": {
    "feed": "browser-json",
@@ -585,11 +575,6 @@
    "open": 4,
    "source": "careers page"
   },
-  "Cashfree Payments": {
-   "feed": "browser-json",
-   "open": 44,
-   "source": "careers page"
-  },
   "Porter": {
    "feed": "greenhouse",
    "open": 11,
@@ -762,7 +747,9 @@
   "Postman",
   "Rakuten India",
   "Samsung R&D Institute Bangalore",
+  "Sprinklr",
   "Teradata",
+  "Thomson Reuters",
   "Tricentis",
   "Uber",
   "Walmart Global Tech India",
@@ -842,6 +829,7 @@
   "Cult.fit",
   "Fi Money",
   "Jar",
+  "Cashfree Payments",
   "PayU India",
   "Open Financial",
   "Niyo",
@@ -947,7 +935,9 @@
   "Postman": "page not readable (HTTPError); browser found no job list",
   "Rakuten India": "page read but no open job system recognised (probably script-only); browser found no job list",
   "Samsung R&D Institute Bangalore": "discovery failed (HTTPError); browser found no job list",
+  "Sprinklr": "workday failed (HTTPError 429); careers page failed (HTTPError 429)",
   "Teradata": "page not readable (HTTPError); browser found no job list",
+  "Thomson Reuters": "page read but no open job system recognised (probably script-only); browser failed (TimeoutError)",
   "Tricentis": "workday failed (HTTPError 429); discovery failed (HTTPError)",
   "Uber": "page not readable (HTTPError); browser found no job list",
   "Walmart Global Tech India": "page not readable (URLError); browser failed (Error)",
@@ -1027,6 +1017,7 @@
   "Cult.fit": "no address; browser failed (Error)",
   "Fi Money": "no address; browser failed (Error)",
   "Jar": "page not readable (HTTPError); browser found no job list",
+  "Cashfree Payments": "page read but no open job system recognised (probably script-only); browser found no job list",
   "PayU India": "page not readable (HTTPError); browser found no job list",
   "Open Financial": "no address; browser failed (Error)",
   "Niyo": "no address; browser failed (Error)",
@@ -1075,12 +1066,12 @@
   "EY (GDS India)": "page read but no open job system recognised (probably script-only); browser found no job list"
  },
  "outside_target_new_dropped": 0,
- "run_utc": "2027-01-01T02:01:11.982031",
+ "run_utc": "2027-01-01T03:35:35.279293",
  "first_run_baseline": false,
  "totals": {
-  "companies_read": 141,
-  "open_jobs": 9196,
-  "open_matching": 39,
+  "companies_read": 138,
+  "open_jobs": 8860,
+  "open_matching": 37,
   "new": 4,
   "new_this_pull": 0,
   "new_with_description": 1,
